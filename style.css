@@ -34,3 +34,4 @@ footer{background:#eee9dd;padding:20px 16px;font-size:.92rem}footer h2{font-size
 .contact{list-style:none;padding:0}.contact li{margin:.3em 0}
 input[type=search]{font-size:1rem;padding:8px;width:100%;max-width:420px;border:2px solid var(--ink);border-radius:4px}
 @media(max-width:600px){.state ul{columns:1}}
+.badge{display:inline-block;padding:1px 8px;border-radius:10px;font-weight:600;font-size:.9rem;border:1px solid var(--line)}.badge.yes{background:#e6f4ea;color:#14532d}.badge.no{background:#fdecea;color:#7f1d1d}

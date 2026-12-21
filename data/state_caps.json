@@ -1,454 +1,987 @@
 {
+ "as_of": "2026-12-21",
+ "notes": "Every row was checked on 2026-12-21 against the state's own official source: the legislature's statute or session-law page, the enrolled bill, or the state insurance regulator. Rows marked 'unconfirmed' say which part could not be read on an official page and why. State caps reach state-regulated (fully insured) plans; most do not reach self-funded employer plans, which federal ERISA law governs. Medicare Part D and B insulin is capped at $35 a month by federal law.",
  "states": [
   {
    "state": "Alabama",
-   "cap": "$100 per 30-day supply",
-   "covers": "State-regulated commercial health plans (fully insured). Does not reach self-funded employer (ERISA) plans. Some states also cover state employee plans;",
-   "law": "HB 249 (2021)",
+   "status": "cap",
+   "cap": "$100 per 30-day supply of insulin, adjusted each January 1 by the prescription-drug part of the federal Consumer Price Index",
+   "covers": "Prescription insulin drugs. The cap applies regardless of the policy deductible.",
+   "plans": "Health benefit plans that cover insulin: group insurance plans, individual policies and other health care service contracts. Excludes accident-only, specified-disease, hospital indemnity, dental, Medicare supplement, long-term care and disability income coverage. Does not apply where the cap would push a non-grandfathered individual or small-group plan out of federal actuarial-value rules.",
+   "effective": "Act effective October 1, 2021; applies to contracts entered into after that date",
+   "law": "HB 249 (2021 Regular Session), amending Code of Alabama sections 10A-20-6.16 and 27-21A-23",
    "emergency_supply": "",
+   "unconfirmed": "The Code of Alabama section number for the new cap section, and the Act number, were not shown in the pages read. The Alabama Legislature's own site refused automated reading of the enrolled bill, so the enrolled text was read from a LegiScan copy.",
    "sources": [
     {
-     "label": "American Diabetes Association state copay cap list (secondary, not official)",
-     "url": "https://diabetes.org/tools-resources/affordable-insulin/state-insulin-copay-caps"
+     "label": "Alabama Legislature, fiscal note on HB 249 (2021)",
+     "url": "https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2021RS/FiscalNotes/FN-42561.htm",
+     "kind": "official"
+    },
+    {
+     "label": "HB 249 (2021) enrolled text",
+     "url": "https://legiscan.com/AL/text/HB249/id/2360350/Alabama-2021-HB249-Enrolled.pdf",
+     "kind": "official text, third-party copy"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "state": "Alaska",
+   "status": "no_cap",
+   "cap": "No state cap",
+   "places_checked": "akleg.gov (34th Legislature bill records)",
+   "law": "No state insulin cost-sharing law found",
+   "notes": "The Alaska Legislature's 34th Legislature (2025-2026) insurance bill list shows no insulin cost-sharing bill enacted. SB 4 (2025) is a health care prices bill, not an insulin cap.",
+   "sources": [
+    {
+     "label": "Alaska Legislature, 34th Legislature insurance bills",
+     "url": "https://www.akleg.gov/basis/Bill/Subject/34?subject=INSURANCE",
+     "kind": "official"
+    },
+    {
+     "label": "Alaska Legislature, SB 4 (2025)",
+     "url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=SB4",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "state": "Arizona",
+   "status": "no_cap",
+   "cap": "No state cap",
+   "places_checked": "azleg.gov (bill texts)",
+   "law": "No state insulin cost-sharing law found",
+   "notes": "SB 1216 (2023) would have capped insulin at $35 per 30-day supply. SB 1225 (2026) is a drug-rebate bill with no insulin cap.",
+   "unconfirmed": "The final status of SB 1216 (2023) was not read on the Legislature's status page.",
+   "sources": [
+    {
+     "label": "Arizona Legislature, SB 1216 (2023) as introduced",
+     "url": "https://www.azleg.gov/legtext/56leg/1R/bills/SB1216P.pdf",
+     "kind": "official"
+    },
+    {
+     "label": "Arizona Legislature, SB 1225 (2026) as introduced",
+     "url": "https://www.azleg.gov/legtext/57leg/2r/bills/sb1225p.htm",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "state": "Arkansas",
+   "status": "no_cap",
+   "cap": "No state cap",
+   "places_checked": "arkleg.state.ar.us (2025 session search); insurance.arkansas.gov",
+   "law": "No state insulin cost-sharing law found",
+   "notes": "Act 333 of 2023 requires insurers and PBMs to pass drug rebates through to what patients pay at the counter; it sets no insulin dollar cap. A search of the 2025 session found no insulin cap act.",
+   "sources": [
+    {
+     "label": "Arkansas Insurance Department, Bulletin 19-2023 (Act 333 of 2023)",
+     "url": "https://portal.insurance.arkansas.gov/LegalPubsPublic/Documents/Bulletins/bulletin_19-2023.pdf",
+     "kind": "official"
     }
    ],
    "checked": "2026-12-21"
   },
   {
    "state": "California",
-   "cap": "$35 per 30-day supply",
-   "covers": "State-regulated commercial health plans (fully insured). Does not reach self-funded employer (ERISA) plans. Some states also cover state employee plans;",
-   "effective": "Large group: in effect; small group: 2027-01-01 (per ADA; confirm)",
-   "law": "SB 40 (2025-26 session)",
-   "emergency_supply": "ADA: in effect now for large-group plans; small-group plans from Jan 1, 2027",
+   "status": "cap",
+   "cap": "$35 per 30-day supply of insulin, deductible included",
+   "covers": "Prescription insulin. The cap covers copayment, coinsurance and deductible. For high-deductible health plans it applies unless it conflicts with federal HDHP rules. In tiered formularies it applies to Tier 1 and Tier 2 insulin, and at least one insulin of each type must be on Tier 1 or 2.",
+   "plans": "Health plan contracts with prescription drug coverage regulated by the Department of Managed Health Care. Excludes Medi-Cal plans and specialized plans.",
+   "effective": "Large-group contracts issued, amended or renewed on or after January 1, 2026; individual and small-group contracts on or after January 1, 2027",
+   "law": "SB 40 (Wiener), Chapter 737, Statutes of 2025; Health and Safety Code section 1367.51",
+   "emergency_supply": "",
+   "unconfirmed": "The parallel Insurance Code section for insurance policies regulated by the Department of Insurance was not read. The Legislature's bill page (leginfo.legislature.ca.gov) refused automated reading; the regulator's letter was used instead.",
    "sources": [
     {
-     "label": "American Diabetes Association state copay cap list (secondary, not official)",
-     "url": "https://diabetes.org/tools-resources/affordable-insulin/state-insulin-copay-caps"
+     "label": "California Department of Managed Health Care, All Plan Letter 25-020 (newly enacted statutes, Dec. 19, 2025)",
+     "url": "https://www.dmhc.ca.gov/Portals/0/Docs/OPL/APL25-020-NewlyEnactedStatutesImpactingHealth%20Plans(2025LegislativeSession)(12_19_2025).pdf?ver=QlzQUxSj-RRMDJT-1x2cKQ%3D%3D",
+     "kind": "official"
     }
    ],
    "checked": "2026-12-21"
   },
   {
    "state": "Colorado",
-   "cap": "$100 per 30-day supply of insulin",
-   "covers": "State-regulated commercial health plans (fully insured). Does not reach self-funded employer (ERISA) plans. Some states also cover state employee plans;",
-   "law": "HB19-1216, Reduce Insulin Prices",
-   "emergency_supply": "",
+   "status": "cap",
+   "cap": "$100 per 30-day supply for all of a person's covered insulin combined",
+   "covers": "All covered prescription insulin, regardless of the amount or type needed or the number of prescriptions.",
+   "plans": "Health plans offered by carriers (state-regulated)",
+   "effective": "Cap first enacted by HB19-1216 (2019); HB21-1307 (2021) made it apply to a person's entire insulin supply",
+   "law": "C.R.S. 10-16-151(2), from HB19-1216 and HB21-1307",
+   "emergency_supply": "C.R.S. 12-280-140 (from January 1, 2022): one 30-day emergency supply in a 12-month period for no more than $35, for Colorado residents with a valid prescription, less than a 7-day supply on hand, and insulin costs over $100 a month. Insulin affordability program, C.R.S. 12-280-139: up to 12 months of insulin for no more than $50 per 30-day supply for residents not on Medicaid or Medicare and not in coverage that caps insulin at $100.",
    "sources": [
     {
-     "label": "Colorado General Assembly, HB19-1216",
-     "url": "https://leg.colorado.gov/bills/HB19-1216"
+     "label": "Colorado General Assembly, HB21-1307 signed act",
+     "url": "https://content.leg.colorado.gov/sites/default/files/2021a_1307_signed.pdf",
+     "kind": "official"
     },
     {
-     "label": "American Diabetes Association state copay cap list (secondary, not official)",
-     "url": "https://diabetes.org/tools-resources/affordable-insulin/state-insulin-copay-caps"
+     "label": "Colorado General Assembly, HB21-1307 bill page",
+     "url": "https://leg.colorado.gov/node/2199261",
+     "kind": "official"
+    },
+    {
+     "label": "Colorado General Assembly, HB19-1216 bill page",
+     "url": "https://leg.colorado.gov/bills/HB19-1216",
+     "kind": "official"
     }
    ],
-   "checked": "2026-12-21",
-   "effective": "2020-01-01 (session law effective 2019-08-02, ch. 248)"
+   "checked": "2026-12-21"
   },
   {
    "state": "Connecticut",
-   "cap": "$25 per 30-day supply of insulin/other diabetes drugs; $100 for devices/supplies",
-   "covers": "State-regulated commercial health plans (fully insured). Does not reach self-funded employer (ERISA) plans. Some states also cover state employee plans;",
-   "law": "Public Act 20-4 (HB 6003, 2020 special session)",
-   "emergency_supply": "",
+   "status": "cap",
+   "cap": "$25 per 30-day supply of insulin; $25 per 30-day supply of non-insulin diabetes drugs (including glucagon); $100 per 30-day supply for diabetes devices and DKA devices combined",
+   "covers": "Insulin, non-insulin diabetes drugs including glucagon, diabetes devices (including test strips) and diabetic ketoacidosis devices. Applies to high-deductible plans to the extent federal HSA rules allow.",
+   "plans": "Individual policies (C.G.S. 38a-492d) and group policies (C.G.S. 38a-518d)",
+   "effective": "January 1, 2022",
+   "law": "Public Act 20-4 (HB 6003, July 2020 Special Session), sections 13 and 14; C.G.S. 38a-492d and 38a-518d",
+   "emergency_supply": "C.G.S. 20-616(d) (from January 1, 2021): a pharmacist may dispense up to a 30-day emergency supply of insulin, glucagon or a DKA device, plus the devices to use it, once in 12 months, when the patient has less than a 7-day supply. The patient pays no more than their plan's cost-sharing, or the usual charge if uninsured; uninsured patients are referred to a community health center. Plans must cover one emergency supply per policy year.",
    "sources": [
     {
-     "label": "American Diabetes Association state copay cap list (secondary, not official)",
-     "url": "https://diabetes.org/tools-resources/affordable-insulin/state-insulin-copay-caps"
+     "label": "Connecticut General Assembly, Public Act 20-4",
+     "url": "https://prdext3.cga.ct.gov/2020/ACT/PA/pdf/2020PA-00004-R00HB-06003SS1-PA.pdf",
+     "kind": "official"
     }
    ],
    "checked": "2026-12-21"
   },
   {
    "state": "Delaware",
-   "cap": "$100 per 30-day supply (combined); $0 insulin pumps; $35/month other equipment",
-   "covers": "State-regulated commercial health plans (fully insured). Does not reach self-funded employer (ERISA) plans. Some states also cover state employee plans;",
-   "law": "Delaware session law",
+   "status": "cap",
+   "cap": "$100 per month for insulin; $35 per month for diabetes equipment and supplies, each per enrolled person and including the deductible",
+   "covers": "Prescription insulin (Ch. 250). Diabetes equipment and supplies, including insulin pump supplies, glucose meters and strips, urine test strips, syringes and continuous glucose monitors (Ch. 521). At least one insulin must be on the lowest formulary tier. The $35 supply cap does not cover deductibles charged by high-deductible or catastrophic plans.",
+   "plans": "Individual policies (18 Del. C. 3344B, 3344D), group and blanket policies (18 Del. C. 3560A, 3560C) and the state employee plan (29 Del. C. 5212, 5215)",
+   "effective": "Insulin: policies issued or renewed after December 31, 2020. Supplies: policies issued or renewed after December 31, 2023",
+   "law": "82 Del. Laws c. 250 (HB 263, signed July 16, 2020); 83 Del. Laws c. 521 (SB 316, signed October 26, 2022)",
    "emergency_supply": "",
    "sources": [
     {
-     "label": "American Diabetes Association state copay cap list (secondary, not official)",
-     "url": "https://diabetes.org/tools-resources/affordable-insulin/state-insulin-copay-caps"
+     "label": "Delaware General Assembly, Laws of Delaware vol. 82 ch. 250",
+     "url": "https://legis.delaware.gov/SessionLaws/Chapter?id=14809",
+     "kind": "official"
+    },
+    {
+     "label": "Delaware General Assembly, HB 263 (150th GA) bill page",
+     "url": "https://legis.delaware.gov/BillDetail/47925",
+     "kind": "official"
+    },
+    {
+     "label": "Delaware General Assembly, Laws of Delaware vol. 83 ch. 521",
+     "url": "https://legis.delaware.gov/SessionLaws/Chapter?id=41588",
+     "kind": "official"
     }
    ],
    "checked": "2026-12-21"
   },
   {
    "state": "District of Columbia",
-   "cap": "$30 per 30-day supply of insulin; $100 for covered devices",
-   "covers": "State-regulated commercial health plans (fully insured). Does not reach self-funded employer (ERISA) plans. Some states also cover state employee plans;",
-   "law": "D.C. Law 23-252",
+   "status": "cap",
+   "cap": "$30 per 30-day supply of insulin; $100 per 30-day supply of diabetes and DKA devices; both rise each July 1 with the D.C.-area medical-care price index",
+   "covers": "Prescription insulin regardless of quantity or type, and medically necessary diabetes and DKA devices. No deductible applies; what you pay counts toward the deductible and out-of-pocket maximum.",
+   "plans": "Health benefits plans offered by health insurers in D.C.",
+   "effective": "January 1, 2022",
+   "law": "D.C. Code 48-855.02a, added by D.C. Law 23-252 and amended by D.C. Law 24-170",
    "emergency_supply": "",
    "sources": [
     {
-     "label": "American Diabetes Association state copay cap list (secondary, not official)",
-     "url": "https://diabetes.org/tools-resources/affordable-insulin/state-insulin-copay-caps"
+     "label": "D.C. Council, D.C. Code 48-855.02a",
+     "url": "https://code.dccouncil.gov/us/dc/council/code/sections/48-855.02a",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "state": "Florida",
+   "status": "no_cap",
+   "cap": "No state cap",
+   "places_checked": "flsenate.gov",
+   "law": "No state insulin cost-sharing law found",
+   "notes": "SB 222 and HB 367 (2026) would have capped cost-sharing for a 30-day supply of insulin and diabetes supplies. Both died in committee on March 13, 2026.",
+   "sources": [
+    {
+     "label": "Florida Senate, SB 222 (2026)",
+     "url": "https://www.flsenate.gov/Session/Bill/2026/222",
+     "kind": "official"
+    },
+    {
+     "label": "Florida Senate, HB 367 (2026) bill history",
+     "url": "https://www.flsenate.gov/Session/Bill/2026/367/?StartTab=BillHistory",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "state": "Georgia",
+   "status": "no_cap",
+   "cap": "No state cap",
+   "places_checked": "legis.ga.gov (bill pages need JavaScript)",
+   "law": "No state insulin cost-sharing law found",
+   "notes": "The Senate Research Office's summary of 2025 legislation passed lists no insulin cap.",
+   "unconfirmed": "The Georgia General Assembly's bill pages need JavaScript and could not be read automatically; the last part of the 2025 summary was not read, and 2026 enactments were not checked on an official list.",
+   "sources": [
+    {
+     "label": "Georgia Senate Research Office, summary of 2025 legislation passed",
+     "url": "https://www.legis.ga.gov/api/document/docs/default-source/senate-research-office-document-library/july-1-opla-final-passage-doc-pdf.pdf",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "state": "Hawaii",
+   "status": "no_cap",
+   "cap": "No state cap",
+   "places_checked": "capitol.hawaii.gov",
+   "law": "No state insulin cost-sharing law found",
+   "notes": "SB 838 (2025-2026) is a continuous glucose monitor coverage bill with no insulin cap.",
+   "sources": [
+    {
+     "label": "Hawaii State Legislature, SB 838 SD2",
+     "url": "https://data.capitol.hawaii.gov/sessions/session2026/bills/SB838_SD2_.PDF",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "state": "Idaho",
+   "status": "no_cap",
+   "cap": "No state cap",
+   "places_checked": "legislature.idaho.gov",
+   "law": "No state insulin cost-sharing law found",
+   "notes": "House Bills 219 (2025) and 713 (2026) set general cost-sharing rules, not an insulin cap, and were held in the Health and Welfare Committee.",
+   "sources": [
+    {
+     "label": "Idaho Legislature, House Bill 219 (2025)",
+     "url": "https://legislature.idaho.gov/sessioninfo/2025/legislation/h0219/",
+     "kind": "official"
+    },
+    {
+     "label": "Idaho Legislature, House Bill 713 (2026)",
+     "url": "https://legislature.idaho.gov/sessioninfo/2026/legislation/H0713/",
+     "kind": "official"
     }
    ],
    "checked": "2026-12-21"
   },
   {
    "state": "Illinois",
-   "cap": "$35 per 30-day supply (combined)",
-   "covers": "State-regulated commercial health plans (fully insured). Does not reach self-funded employer (ERISA) plans. Some states also cover state employee plans;",
-   "law": "Public Act 103-0429",
+   "status": "cap",
+   "cap": "$35 per 30-day supply of insulin",
+   "covers": "Covered prescription insulin regardless of quantity or type (not insulin given by IV).",
+   "plans": "Group and individual accident and health insurance policies",
+   "effective": "Current $35 figure from P.A. 103-429 (effective July 1, 2025, per the statute's source note); the cap section itself dates to P.A. 101-625 (effective January 1, 2021)",
+   "law": "215 ILCS 5/356z.41",
    "emergency_supply": "",
+   "notes": "P.A. 103-429 (the Access to Affordable Insulin Act) also created a state insulin discount program run by the Department of Central Management Services.",
+   "unconfirmed": "The parallel HMO and state-employee sections were not read.",
    "sources": [
     {
-     "label": "American Diabetes Association state copay cap list (secondary, not official)",
-     "url": "https://diabetes.org/tools-resources/affordable-insulin/state-insulin-copay-caps"
+     "label": "Illinois General Assembly, 215 ILCS 5/356z.41",
+     "url": "https://lig.ilga.gov/legislation/ilcs/documents/021500050K356z.41.htm",
+     "kind": "official"
+    },
+    {
+     "label": "Illinois General Assembly, Public Act 103-0429",
+     "url": "https://ilga.gov/ftp/Public%20Acts/103/103-0429.htm",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "state": "Indiana",
+   "status": "no_cap",
+   "cap": "No state cap",
+   "places_checked": "iga.in.gov (status pages need JavaScript)",
+   "law": "No state insulin cost-sharing law found",
+   "notes": "SB 150 (2026) would cap insulin at $35 per 30-day supply for plans issued after June 30, 2026 (new IC 27-8-14.5-6.5). It was introduced in January 2026 and referred to the Health and Provider Services Committee.",
+   "unconfirmed": "The Indiana General Assembly's status pages need JavaScript; SB 150's final status was not read on an official page.",
+   "sources": [
+    {
+     "label": "Indiana General Assembly, SB 150 (2026) as introduced",
+     "url": "https://iga.in.gov/pdf-documents/124/2026/senate/bills/SB0150/SB0150.01.INTR.pdf",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "state": "Iowa",
+   "status": "no_cap",
+   "cap": "No state cap",
+   "places_checked": "legis.iowa.gov",
+   "law": "No state insulin cost-sharing law found",
+   "notes": "HF 405 (2025), on insurance coverage for prescription insulin, was referred to the Commerce Committee on February 13, 2025 with no later action.",
+   "sources": [
+    {
+     "label": "Iowa Legislature, HF 405 (91st General Assembly) history",
+     "url": "https://www.legis.iowa.gov/legislation/billTracking/billHistory?billName=HF+405&ga=91",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "state": "Kansas",
+   "status": "no_cap",
+   "cap": "No state cap",
+   "places_checked": "kslegislature.gov",
+   "law": "No state insulin cost-sharing law found",
+   "notes": "SB 423 (2025-2026), on counting cost-sharing assistance toward deductibles, died; it was not an insulin cap.",
+   "unconfirmed": "Only bills a search of kslegislature.gov returned were read; the Legislature's history tab did not load.",
+   "sources": [
+    {
+     "label": "Kansas Legislature, SB 423 (2025-2026)",
+     "url": "https://kslegislature.gov/li/b2025_26/measures/sb423",
+     "kind": "official"
     }
    ],
    "checked": "2026-12-21"
   },
   {
    "state": "Kentucky",
-   "cap": "$30 per 30-day supply",
-   "covers": "State-regulated commercial health plans (fully insured). Does not reach self-funded employer (ERISA) plans. Some states also cover state employee plans;",
-   "law": "2021 Ky. Acts",
+   "status": "cap",
+   "cap": "$30 per 30-day supply of each prescription insulin drug",
+   "covers": "Covered prescription insulin. Plans must also cover diabetes equipment, supplies, self-management training and medicines, which stay under the plan's normal cost-sharing.",
+   "plans": "Health benefit plans; not self-insured government plans except as KRS 18A.225 provides",
+   "effective": "Plans issued or renewed on or after January 1, 2022",
+   "law": "KRS 304.17A-148(3)(b), amended by 2021 Ky. Acts ch. 75, sec. 1 (HB 95)",
    "emergency_supply": "",
    "sources": [
     {
-     "label": "American Diabetes Association state copay cap list (secondary, not official)",
-     "url": "https://diabetes.org/tools-resources/affordable-insulin/state-insulin-copay-caps"
+     "label": "Kentucky General Assembly, KRS 304.17A-148",
+     "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=51776",
+     "kind": "official"
     }
    ],
    "checked": "2026-12-21"
   },
   {
    "state": "Louisiana",
-   "cap": "$75 per 30-day supply",
-   "covers": "State-regulated commercial health plans (fully insured). Does not reach self-funded employer (ERISA) plans. Some states also cover state employee plans;",
-   "law": "Louisiana enrolled act",
+   "status": "cap",
+   "cap": "$75 per prescription for a 30-day supply, adjusted each January 1 by the prescription-drug part of the Consumer Price Index",
+   "covers": "Formulary insulin regardless of amount or type (not IV insulin). Plans must include at least one insulin from each therapeutic class.",
+   "plans": "Health coverage plans, including group, self-insured and Office of Group Benefits plans. Excludes excepted benefits, limited-benefit plans, short-term policies under 12 months and plans without drug coverage.",
+   "effective": "Not stated in the statute text read",
+   "law": "La. R.S. 22:1034.1, Acts 2022, No. 724 (HB 677)",
    "emergency_supply": "",
    "sources": [
     {
-     "label": "American Diabetes Association state copay cap list (secondary, not official)",
-     "url": "https://diabetes.org/tools-resources/affordable-insulin/state-insulin-copay-caps"
+     "label": "Louisiana State Legislature, R.S. 22:1034.1",
+     "url": "https://legis.la.gov/Legis/Law.aspx?d=1296615",
+     "kind": "official"
     }
    ],
    "checked": "2026-12-21"
   },
   {
    "state": "Maine",
-   "cap": "$35 per 30-day supply",
-   "covers": "State-regulated commercial health plans (fully insured). Does not reach self-funded employer (ERISA) plans. Some states also cover state employee plans;",
-   "law": "HP 1493",
-   "emergency_supply": "",
+   "status": "cap",
+   "cap": "$35 per prescription for a 30-day supply of insulin",
+   "covers": "Covered prescription insulin, regardless of the amount needed",
+   "plans": "Carriers that cover prescription insulin",
+   "effective": "Not stated in the statute text read",
+   "law": "24-A M.R.S. 4317-C, P.L. 2019, c. 666, Pt. A (LD 2096)",
+   "emergency_supply": "Insulin Safety Net Program, 32 M.R.S. 13725 (P.L. 2021, c. 303): one urgent-need 30-day supply per 12 months for a copayment of up to $35, for Maine residents with less than a 7-day supply who are not on MaineCare or a plan capping insulin at $75 or less. A continuing-need program gives a 90-day supply at no charge (pharmacy fee up to $50) to residents at or under 400% of the federal poverty level. The statute says this section is repealed January 1, 2027.",
    "sources": [
     {
-     "label": "American Diabetes Association state copay cap list (secondary, not official)",
-     "url": "https://diabetes.org/tools-resources/affordable-insulin/state-insulin-copay-caps"
+     "label": "Maine Legislature, 24-A M.R.S. 4317-C",
+     "url": "https://legislature.maine.gov/statutes/24-A/title24-Asec4317-C.html",
+     "kind": "official"
+    },
+    {
+     "label": "Maine Legislature, 32 M.R.S. 13725 (Insulin Safety Net Program)",
+     "url": "https://legislature.maine.gov/legis/statutes/32/title32sec13725.html",
+     "kind": "official"
     }
    ],
    "checked": "2026-12-21"
   },
   {
    "state": "Maryland",
-   "cap": "$30 per 30-day supply",
-   "covers": "State-regulated commercial health plans (fully insured). Does not reach self-funded employer (ERISA) plans. Some states also cover state employee plans;",
-   "law": "HB 1397 (2022), Chapter 405",
+   "status": "cap",
+   "cap": "$30 per 30-day supply of insulin",
+   "covers": "Covered prescription insulin regardless of amount or type. A separate $150 limit (Insurance 15-847.1) applies to a 30-day supply of other drugs for diabetes, HIV or AIDS and rises each July 1.",
+   "plans": "Insurers, nonprofit health service plans and HMOs, including coverage run through a pharmacy benefit manager",
+   "effective": "Policies issued, delivered or renewed on or after January 1, 2023",
+   "law": "Maryland Insurance Article 15-822.1, Chapter 405 of 2022 (HB 1397)",
    "emergency_supply": "",
    "sources": [
     {
-     "label": "American Diabetes Association state copay cap list (secondary, not official)",
-     "url": "https://diabetes.org/tools-resources/affordable-insulin/state-insulin-copay-caps"
+     "label": "Maryland General Assembly, Chapter 405 (2022)",
+     "url": "https://mgaleg.maryland.gov/2022RS/chapters_noln/Ch_405_hb1397T.pdf",
+     "kind": "official"
     }
    ],
    "checked": "2026-12-21"
   },
   {
    "state": "Massachusetts",
-   "cap": "$25 per 30-day supply",
-   "covers": "State-regulated commercial health plans (fully insured). Does not reach self-funded employer (ERISA) plans. Some states also cover state employee plans;",
-   "law": "Acts of 2024, Chapter 342",
+   "status": "cap",
+   "cap": "$25 per 30-day supply of insulin, with no deductible or coinsurance",
+   "covers": "At least one brand-name insulin of each dosage form and type. The state Division of Insurance says insulin counts as a biosimilar, so the law's $0 rule for generic drugs does not apply to it.",
+   "plans": "Fully insured plans from insurers, Blue Cross Blue Shield and HMOs (including Health Connector plans), the Group Insurance Commission and MassHealth. Not self-funded employer plans or Medicare plans.",
+   "effective": "Contracts entered into, renewed or amended on or after July 1, 2025",
+   "law": "Chapter 342 of the Acts of 2024; M.G.L. c. 175 s. 47CCC and parallel sections",
    "emergency_supply": "",
    "sources": [
     {
-     "label": "American Diabetes Association state copay cap list (secondary, not official)",
-     "url": "https://diabetes.org/tools-resources/affordable-insulin/state-insulin-copay-caps"
+     "label": "Massachusetts Legislature, M.G.L. c. 175 s. 47CCC",
+     "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXXII/Chapter175/Section47CCC",
+     "kind": "official"
+    },
+    {
+     "label": "Massachusetts Division of Insurance, Q&A on Chapter 342 of the Acts of 2024",
+     "url": "https://www.mass.gov/info-details/qa-chapter-342-of-the-acts-of-2024-coverage-for-certain-prescription-drugs-to-treat-certain-chronic-conditions",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "state": "Michigan",
+   "status": "no_cap",
+   "cap": "No state cap",
+   "places_checked": "legislature.mi.gov",
+   "law": "No state insulin cost-sharing law found",
+   "notes": "SB 1033 (2026) would end cost-sharing for insulin (new sec. 3406qq of the Insurance Code). It was in the Senate Health Policy Committee as of June 11, 2026.",
+   "sources": [
+    {
+     "label": "Michigan Legislature, Senate Bill 1033 of 2026",
+     "url": "https://www.legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-1033",
+     "kind": "official"
     }
    ],
    "checked": "2026-12-21"
   },
   {
    "state": "Minnesota",
-   "cap": "$25/month for diabetes drugs (incl. insulin); $50/month for supplies (state-regulated plans)",
-   "covers": "State-regulated commercial health plans (fully insured). Does not reach self-funded employer (ERISA) plans. Some states also cover state employee plans;",
-   "law": "Laws 2023, Chapter 57 (copay cap); Alec Smith Insulin Affordability Act, Laws 2020, Ch. 73 (HF 3100), Minn. Stat. 151.74",
-   "emergency_supply": "Alec Smith Insulin Affordability Act (2020): urgent-need program, one 30-day emergency supply per 12 months for no more than $35 at a pharmacy; continuing-need manufacturer program up to a year, max $50 per 90-day supply (per ADA summary; confirm figures in Minn. Stat. 151.74)",
+   "status": "cap",
+   "cap": "$25 per one-month supply for each drug that treats diabetes (insulin included); $50 a month total for related supplies",
+   "covers": "Drugs for diabetes, asthma and allergies needing epinephrine auto-injectors, regardless of amount or type; supplies such as syringes, insulin pens and pumps, test strips, glucometers and continuous glucose monitors. No deductible, except that HSA-qualified and catastrophic plans apply the caps after the deductible.",
+   "plans": "Health plans (state-regulated)",
+   "effective": "Not stated in the statute text read",
+   "law": "Minn. Stat. 62Q.481, Laws 2023, chapter 57, article 2, section 46",
+   "emergency_supply": "Alec Smith Insulin Affordability Act, Minn. Stat. 151.74 (Laws 2020, ch. 73): a 30-day urgent-need supply for a copayment of up to $35, generally once in 12 months, for residents with less than a 7-day supply who are not on Medical Assistance or MinnesotaCare or a plan capping insulin at $75 or less. A continuing-need program gives a 90-day supply (pharmacy fee up to $50) for 12 months, renewable, to residents at or under 400% of the federal poverty level.",
+   "unconfirmed": "The date the 62Q.481 caps first applied was not shown on the statute page.",
    "sources": [
     {
-     "label": "Minn. Stat. 151.74 (Office of the Revisor of Statutes, official)",
-     "url": "https://www.revisor.mn.gov/statutes/?id=151.74"
+     "label": "Minnesota Revisor of Statutes, 62Q.481 (2025)",
+     "url": "https://www.revisor.mn.gov/statutes/2025/2025-10-19%2010:18:17+00:00/cite/62Q.481/pdf",
+     "kind": "official"
     },
     {
-     "label": "Laws 2020, Chapter 73 (official session law)",
-     "url": "https://www.revisor.mn.gov/laws/2020/0/73"
-    },
-    {
-     "label": "American Diabetes Association state copay cap list (secondary, not official)",
-     "url": "https://diabetes.org/tools-resources/affordable-insulin/state-insulin-copay-caps"
+     "label": "Minnesota Revisor of Statutes, 151.74",
+     "url": "https://www.revisor.mn.gov/statutes/?id=151.74",
+     "kind": "official"
     }
    ],
-   "official_source_status": "verified",
+   "checked": "2026-12-21"
+  },
+  {
+   "state": "Mississippi",
+   "status": "no_cap",
+   "cap": "No state cap",
+   "places_checked": "billstatus.ls.state.ms.us",
+   "law": "No state insulin cost-sharing law found",
+   "notes": "A search of the Legislature's 2025 and 2026 bill records found no insulin cap passed. HB 114 (2026) is a coverage expansion bill with no insulin cap.",
+   "unconfirmed": "Only bills a search of the Legislature's site returned were read.",
+   "sources": [
+    {
+     "label": "Mississippi Legislature, HB 114 (2026) as introduced",
+     "url": "https://billstatus.ls.state.ms.us/documents/2026/html/HB/0100-0199/HB0114IN.htm",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "state": "Missouri",
+   "status": "no_cap",
+   "cap": "No state cap",
+   "places_checked": "house.mo.gov; senate.mo.gov (refused automated reading)",
+   "law": "No state insulin cost-sharing law found",
+   "notes": "HB 1195 (2025) would cap insulin at $35 per 30-day supply. Senate bills on insulin coverage were filed in 2025 (SB 175) and 2026 (SB 1156).",
+   "unconfirmed": "The Missouri Senate site refused automated reading, so the final status of SB 175 and SB 1156 was not confirmed.",
+   "sources": [
+    {
+     "label": "Missouri House Oversight Division, fiscal note for HB 1195 (2025)",
+     "url": "https://documents.house.mo.gov/billtracking/bills251/fiscal/fispdf/2629H.01I.ORG.pdf",
+     "kind": "official"
+    }
+   ],
    "checked": "2026-12-21"
   },
   {
    "state": "Montana",
-   "cap": "$35 per 30-day supply",
-   "covers": "State-regulated commercial health plans (fully insured). Does not reach self-funded employer (ERISA) plans. Some states also cover state employee plans;",
-   "law": "Montana Code",
+   "status": "cap",
+   "cap": "$35 for up to a 30-day supply of insulin",
+   "covers": "Formulary insulin regardless of amount or type. No deductible applies, and what you pay counts toward it.",
+   "plans": "Individual disability (health) insurance policies with prescription drug coverage. Excludes disability income, hospital indemnity, Medicare supplement, accident-only, vision, dental, specific-disease and long-term care policies.",
+   "effective": "Not stated in the statute text read",
+   "law": "MCA 33-22-312, enacted by Sec. 1, Ch. 463, L. 2023 (SB 340)",
    "emergency_supply": "",
+   "unconfirmed": "Whether the 2023 act added parallel sections for group and HMO plans was not checked.",
    "sources": [
     {
-     "label": "American Diabetes Association state copay cap list (secondary, not official)",
-     "url": "https://diabetes.org/tools-resources/affordable-insulin/state-insulin-copay-caps"
+     "label": "Montana Legislature, MCA 33-22-312",
+     "url": "https://archive.legmt.gov/bills/MCA/title_0330/chapter_0220/part_0030/section_0120/0330-0220-0030-0120.html",
+     "kind": "official"
     }
    ],
    "checked": "2026-12-21"
   },
   {
    "state": "Nebraska",
-   "cap": "$35 per 30-day supply",
-   "covers": "State-regulated commercial health plans (fully insured). Does not reach self-funded employer (ERISA) plans. Some states also cover state employee plans;",
-   "law": "LB 92",
+   "status": "cap",
+   "cap": "$35 per 30-day supply of insulin",
+   "covers": "Insulin on the lowest brand or generic tier, regardless of amount. If a national shortage blocks the lowest-tier drug, the plan must still provide insulin at the same cap.",
+   "plans": "Individual and group sickness and accident policies and subscriber contracts, and self-funded employee benefit plans to the extent federal law allows. Excludes specified-disease and limited-benefit coverage.",
+   "effective": "January 1, 2024",
+   "law": "Neb. Rev. Stat. 44-790.01, Laws 2023, LB 92, section 86",
    "emergency_supply": "",
    "sources": [
     {
-     "label": "American Diabetes Association state copay cap list (secondary, not official)",
-     "url": "https://diabetes.org/tools-resources/affordable-insulin/state-insulin-copay-caps"
+     "label": "Nebraska Legislature, Neb. Rev. Stat. 44-790.01",
+     "url": "https://www.nebraskalegislature.gov/laws/statutes.php?statute=44-790.01",
+     "kind": "official"
     }
    ],
    "checked": "2026-12-21"
   },
   {
    "state": "Nevada",
-   "cap": "$35 per 30-day supply",
-   "covers": "State-regulated commercial health plans (fully insured). Does not reach self-funded employer (ERISA) plans. Some states also cover state employee plans;",
-   "law": "2025 session bill",
-   "emergency_supply": "New 2025 law",
+   "status": "cap",
+   "cap": "$35 per 30-day supply of insulin",
+   "covers": "Prescription insulin regardless of amount or type",
+   "plans": "Individual and group health insurance, small-employer carriers, fraternal benefit societies, hospital and medical service corporations, HMOs, prepaid limited health service organizations and managed care organizations. HMO and managed-care plans for Medicaid, CHIP, the Public Employees' Benefits Program and local government employees are exempt.",
+   "effective": "Policies and plans issued or renewed on or after October 1, 2025",
+   "law": "AB 555 (83rd Session, 2025), adding sections to NRS chapters 689A, 689B, 689C, 695A, 695B, 695C, 695F and 695G",
+   "emergency_supply": "",
+   "unconfirmed": "The Statutes of Nevada chapter number was blank on the enrolled bill read.",
    "sources": [
     {
-     "label": "American Diabetes Association state copay cap list (secondary, not official)",
-     "url": "https://diabetes.org/tools-resources/affordable-insulin/state-insulin-copay-caps"
+     "label": "Nevada Legislature, AB 555 (2025) enrolled",
+     "url": "https://archive.leg.state.nv.us/Session/83rd2025/Bills/AB/AB555_EN.pdf",
+     "kind": "official"
     }
    ],
    "checked": "2026-12-21"
   },
   {
    "state": "New Hampshire",
-   "cap": "$30 per 30-day supply",
-   "covers": "State-regulated commercial health plans (fully insured). Does not reach self-funded employer (ERISA) plans. Some states also cover state employee plans;",
-   "law": "2020 bill",
+   "status": "cap",
+   "cap": "$30 for each 30-day supply of each insulin prescription",
+   "covers": "Prescription insulin, including first fills, refills and early refills. No deductible applies.",
+   "plans": "Individual accident and health policies that cover insulin",
+   "effective": "September 14, 2020 (amendment adding the cap)",
+   "law": "RSA 415:6-e, as amended by 2020, 13:1 (HB 1280)",
    "emergency_supply": "",
+   "unconfirmed": "The parallel group-policy and HMO sections were not read.",
    "sources": [
     {
-     "label": "American Diabetes Association state copay cap list (secondary, not official)",
-     "url": "https://diabetes.org/tools-resources/affordable-insulin/state-insulin-copay-caps"
+     "label": "New Hampshire General Court, RSA 415:6-e",
+     "url": "https://gc.nh.gov/rsa/html/XXXVII/415/415-6-e.htm",
+     "kind": "official"
     }
    ],
    "checked": "2026-12-21"
   },
   {
    "state": "New Jersey",
-   "cap": "$35 per 30-day supply",
-   "covers": "State-regulated commercial health plans (fully insured). Does not reach self-funded employer (ERISA) plans. Some states also cover state employee plans;",
-   "law": "P.L. 2023, c. 105",
+   "status": "cap",
+   "cap": "$35 per 30-day supply of insulin, with no deductible",
+   "covers": "Short-, intermediate-, rapid- and long-acting and premixed insulin. The same law caps epinephrine auto-injectors at $25 and asthma inhalers at $50 per 30-day supply. Diabetes supplies stay covered like other benefits, with no dollar cap.",
+   "plans": "Hospital, medical and health service corporations, individual and group policies, HMOs, individual and small-employer health benefits plans, the State Health Benefits Program and the School Employees' Health Benefits Program",
+   "effective": "Approved July 10, 2023; the act takes effect on the first day of the seventh month after enactment",
+   "law": "P.L. 2023, c. 105 (S1614), for example N.J.S.A. 17B:27-46.1m (group policies)",
    "emergency_supply": "",
    "sources": [
     {
-     "label": "American Diabetes Association state copay cap list (secondary, not official)",
-     "url": "https://diabetes.org/tools-resources/affordable-insulin/state-insulin-copay-caps"
+     "label": "State of New Jersey, P.L. 2023, c. 105",
+     "url": "https://www.nj.gov/treasury/pensions/documents/laws/ch105-2023.pdf",
+     "kind": "official"
     }
    ],
    "checked": "2026-12-21"
   },
   {
    "state": "New Mexico",
-   "cap": "$25 per 30-day supply",
-   "covers": "State-regulated commercial health plans (fully insured). Does not reach self-funded employer (ERISA) plans. Some states also cover state employee plans;",
-   "law": "HB 292 (2020)",
+   "status": "cap",
+   "cap": "$25 per 30-day supply of insulin",
+   "covers": "A preferred formulary insulin or a medically necessary alternative. Diabetes supplies (meters, strips, lancets, syringes, glucagon kits and more) must be covered, with no dollar cap.",
+   "plans": "Health Care Purchasing Act group coverage, individual and group policies, group and blanket contracts, HMOs and nonprofit health care plans",
+   "effective": "Coverage offered, issued or renewed on or after January 1, 2024 (HB 53); the $25 cap was first set by Laws 2020, chapter 36",
+   "law": "HB 53 (2023), amending NMSA 13-7-25, 59A-22-41 and 59A-46-43",
    "emergency_supply": "",
    "sources": [
     {
-     "label": "American Diabetes Association state copay cap list (secondary, not official)",
-     "url": "https://diabetes.org/tools-resources/affordable-insulin/state-insulin-copay-caps"
+     "label": "New Mexico Legislature, HB 53 (2023) final",
+     "url": "https://www.nmlegis.gov/Sessions/23 Regular/final/HB0053.pdf",
+     "kind": "official"
     }
    ],
    "checked": "2026-12-21"
   },
   {
    "state": "New York",
-   "cap": "$0 cost-sharing for insulin (state-regulated plans, per NY DFS guidance)",
-   "covers": "State-regulated commercial health plans (fully insured). Does not reach self-funded employer (ERISA) plans. Some states also cover state employee plans;",
-   "law": "",
+   "status": "cap",
+   "cap": "$0: no deductible, copayment or coinsurance for insulin",
+   "covers": "Insulin from in-network providers. Applies to high-deductible plans except individual catastrophic plans.",
+   "plans": "Individual, small-group and large-group policies, including grandfathered plans. Not self-funded employer plans; Child Health Plus, Medicaid Managed Care and the Essential Plan follow their own rules.",
+   "effective": "Policies issued or renewed on or after January 1, 2025; before that, a $100 per 30-day cap applied",
+   "law": "Part EE of Chapter 58 of the Laws of 2024; Insurance Law 3216(i)(15-a), 3221(k)(7) and 4303(u)",
    "emergency_supply": "",
    "sources": [
     {
-     "label": "American Diabetes Association state copay cap list (secondary, not official)",
-     "url": "https://diabetes.org/tools-resources/affordable-insulin/state-insulin-copay-caps"
+     "label": "New York State Department of Financial Services, FAQ: Insulin cost-sharing limits",
+     "url": "https://www.dfs.ny.gov/apps_and_licensing/health_insurers/insulin_cost_sharing_qa_guidance",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "state": "North Carolina",
+   "status": "no_cap",
+   "cap": "No state cap",
+   "places_checked": "ncleg.gov",
+   "law": "No state insulin cost-sharing law found",
+   "notes": "Session Law 2025-69 (SB 479) makes cost-sharing for all drugs use the price after rebates from January 1, 2027, but sets no insulin dollar cap.",
+   "sources": [
+    {
+     "label": "North Carolina General Assembly, Session Law 2025-69",
+     "url": "https://www.ncleg.gov/EnactedLegislation/SessionLaws/PDF/2025-2026/SL2025-69.pdf",
+     "kind": "official"
     }
    ],
    "checked": "2026-12-21"
   },
   {
    "state": "North Dakota",
-   "cap": "$25 per 30-day supply of insulin and certain basic supplies",
-   "covers": "State-regulated commercial health plans (fully insured). Does not reach self-funded employer (ERISA) plans. Some states also cover state employee plans;",
-   "law": "",
-   "emergency_supply": "New 2025 law",
+   "status": "cap",
+   "cap": "$25 per 30-day supply of insulin per pharmacy or distributor; $25 per 30-day supply for listed supplies combined",
+   "covers": "Insulin regardless of quantity or type. Supplies: glucose meters and strips, lancets, ketone tests, injectable and nasal glucagon, pen needles and syringes. Insulin pumps, smart pens and continuous glucose monitors are not under the cap. High-deductible plans apply it after the federal minimum deductible.",
+   "plans": "Health benefit plans from insurers, nonprofit health service corporations and HMOs (not Medicare Part D), and the state employee (PERS) plan",
+   "effective": "HB 1114 signed April 2025 (filed with the Secretary of State April 3, 2025)",
+   "law": "HB 1114 (2025), new section in N.D.C.C. chapter 26.1-36 and amended 54-52.1-04.18",
+   "emergency_supply": "",
+   "notes": "A 2023 law (SB 2140) set the same caps for the state employee plan only, July 2023 to July 2025; HB 1114 extended them to other plans.",
+   "unconfirmed": "The effective date and session-law chapter were not stated on the pages read; the bill text read is the final version with vote tallies but blank signature lines.",
    "sources": [
     {
-     "label": "American Diabetes Association state copay cap list (secondary, not official)",
-     "url": "https://diabetes.org/tools-resources/affordable-insulin/state-insulin-copay-caps"
+     "label": "North Dakota Legislative Assembly, HB 1114 (2025) overview",
+     "url": "https://ndlegis.gov/assembly/69-2025/regular/bill-overview/bo1114.html",
+     "kind": "official"
+    },
+    {
+     "label": "North Dakota Legislative Assembly, HB 1114 text (25.0118.03000)",
+     "url": "https://ndlegis.gov/assembly/69-2025/regular/documents/25-0118-03000.pdf",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "state": "Ohio",
+   "status": "no_cap",
+   "cap": "No state cap",
+   "places_checked": "legislature.ohio.gov; ohiohouse.gov",
+   "law": "No state insulin cost-sharing law",
+   "notes": "Ohio, the Heart of America, has no state insulin cap. HB 263 (cap on insulin, diabetes devices and DKA devices) is in House committee; SB 227 (enacting R.C. 3902.65) is in the Senate Financial Institutions, Insurance and Technology Committee.",
+   "sources": [
+    {
+     "label": "Ohio General Assembly, HB 263 (136th General Assembly)",
+     "url": "https://legislature.ohio.gov/legislation/136/hb263",
+     "kind": "official"
+    },
+    {
+     "label": "Ohio House, SB 227 (136th General Assembly)",
+     "url": "https://ohiohouse.gov/legislation/136/sb227",
+     "kind": "official"
     }
    ],
    "checked": "2026-12-21"
   },
   {
    "state": "Oklahoma",
-   "cap": "$30 per 30-day supply; $90 per 90-day supply",
-   "covers": "State-regulated commercial health plans (fully insured). Does not reach self-funded employer (ERISA) plans. Some states also cover state employee plans;",
-   "law": "HB 1019",
+   "status": "cap",
+   "cap": "$30 per 30-day supply or $90 per 90-day supply, per covered insulin prescription",
+   "covers": "Covered insulin regardless of type or amount, whether or not the deductible is met. The cap is per prescription: three insulin prescriptions can cost up to $30 each.",
+   "plans": "Health plans at issue or renewal. The Insurance Department applies it to self-funded ERISA plans to the extent ERISA allows; not Medicare Part D.",
+   "effective": "November 1, 2021",
+   "law": "36 O.S. 6060.2(A)(7), as amended by HB 1019 (2021)",
    "emergency_supply": "",
+   "unconfirmed": "The Legislature's own site refused automated reading of the enrolled bill; the Insurance Department bulletin quoting the statute was used.",
    "sources": [
     {
-     "label": "American Diabetes Association state copay cap list (secondary, not official)",
-     "url": "https://diabetes.org/tools-resources/affordable-insulin/state-insulin-copay-caps"
+     "label": "Oklahoma Insurance Department, Bulletin LH 2021-04",
+     "url": "https://www.oid.ok.gov/bulletin-no-lh-2021-04/",
+     "kind": "official"
     }
    ],
    "checked": "2026-12-21"
   },
   {
    "state": "Oregon",
-   "cap": "$35 cost sharing for insulin under a health benefit plan",
-   "covers": "State-regulated commercial health plans (fully insured). Does not reach self-funded employer (ERISA) plans. Some states also cover state employee plans;",
-   "law": "SB 1508 (2024), Oregon Laws 2024 ch. 18",
+   "status": "cap",
+   "cap": "$35 per 30-day supply or $105 per 90-day supply of insulin, with no deductible",
+   "covers": "Prescription insulin",
+   "plans": "Health benefit plans offered in Oregon (as defined in ORS 743B.005)",
+   "effective": "Plans issued, renewed or extended on or after the 2024 Act's effective date; the earlier caps were $75 and $225 with a yearly adjustment, which SB 1508 removed",
+   "law": "SB 1508 (2024), amending ORS 743A.069",
    "emergency_supply": "",
+   "unconfirmed": "The 2024 Act's effective date and Oregon Laws chapter number were not shown on the enrolled text read.",
    "sources": [
     {
-     "label": "Oregon Legislature OLIS, SB 1508 (2024)",
-     "url": "https://olis.oregonlegislature.gov/liz/2024R1/Measures/Overview/SB1508"
+     "label": "Oregon Legislature, SB 1508 (2024) enrolled",
+     "url": "https://apps.oregonlegislature.gov/liz/2024R1/Downloads/MeasureDocument/SB1508",
+     "kind": "official"
     },
     {
-     "label": "American Diabetes Association state copay cap list (secondary, not official)",
-     "url": "https://diabetes.org/tools-resources/affordable-insulin/state-insulin-copay-caps"
+     "label": "Oregon Legislative Policy and Research Office, 2024 health care legislative summary",
+     "url": "https://www.oregonlegislature.gov/lpro/Publications/Behavioral%20Health%20and%20Health%20Care%20-%20Legislative%20Summary%20Report%202024.pdf",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "state": "Pennsylvania",
+   "status": "no_cap",
+   "cap": "No state cap",
+   "places_checked": "palegis.us",
+   "law": "No state insulin cost-sharing law found",
+   "notes": "HB 305 (2025-2026) would cap insulin cost-sharing at $35. It was re-referred to the House Insurance Committee on October 29, 2025 and has not become law.",
+   "sources": [
+    {
+     "label": "Pennsylvania General Assembly, House Bill 305 (2025-2026)",
+     "url": "https://www.palegis.us/legislation/bills/2025/hb305",
+     "kind": "official"
     }
    ],
    "checked": "2026-12-21"
   },
   {
    "state": "Rhode Island",
-   "cap": "$40 per 30-day supply",
-   "covers": "State-regulated commercial health plans (fully insured). Does not reach self-funded employer (ERISA) plans. Some states also cover state employee plans;",
-   "law": "S 0170 Sub B (2021)",
+   "status": "cap",
+   "cap": "$40 per 30-day supply of insulin, with no deductible",
+   "covers": "Prescription insulin",
+   "plans": "Health plans that cover prescription insulin",
+   "effective": "January 1, 2022",
+   "law": "R.I. Gen. Laws 27-20.8-3, P.L. 2021, ch. 110 and ch. 163",
    "emergency_supply": "",
    "sources": [
     {
-     "label": "American Diabetes Association state copay cap list (secondary, not official)",
-     "url": "https://diabetes.org/tools-resources/affordable-insulin/state-insulin-copay-caps"
+     "label": "Rhode Island General Assembly, R.I. Gen. Laws 27-20.8-3",
+     "url": "https://webserver.rilegislature.gov/Statutes/TITLE27/27-20.8/27-20.8-3.htm",
+     "kind": "official"
     }
    ],
    "checked": "2026-12-21"
   },
   {
+   "state": "South Carolina",
+   "status": "no_cap",
+   "cap": "No state cap",
+   "places_checked": "scstatehouse.gov",
+   "law": "No state insulin cost-sharing law found",
+   "notes": "S. 330 and H. 3934 (2025-2026), titled Cost sharing, would add Code sections 38-71-295 and 38-71-2270; both remain in committee and set no insulin dollar cap.",
+   "sources": [
+    {
+     "label": "South Carolina Legislature, S. 330 (2025-2026)",
+     "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=330&session=126&summary=B&PRINT=1",
+     "kind": "official"
+    },
+    {
+     "label": "South Carolina Legislature, H. 3934 (2025-2026)",
+     "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3934&session=126&summary=B&PRINT=1",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "state": "South Dakota",
+   "status": "no_cap",
+   "cap": "No state cap",
+   "places_checked": "sdlegislature.gov (pages need JavaScript)",
+   "law": "No state insulin cost-sharing law found",
+   "notes": "A search of the Legislature's site for insulin cost-sharing bills found none enacted.",
+   "unconfirmed": "sdlegislature.gov needs JavaScript and could not be read automatically, so no official page confirmed this beyond search results.",
+   "sources": [],
+   "checked": "2026-12-21"
+  },
+  {
+   "state": "Tennessee",
+   "status": "no_cap",
+   "cap": "No state cap",
+   "places_checked": "capitol.tn.gov and wapp.capitol.tn.gov (refused automated reading)",
+   "law": "No state insulin cost-sharing law found",
+   "notes": "News reports say insulin cap bills failed in committee; those are leads, not official confirmation.",
+   "unconfirmed": "The Tennessee General Assembly's site refused automated reading, so no official page confirmed this.",
+   "sources": [],
+   "checked": "2026-12-21"
+  },
+  {
    "state": "Texas",
-   "cap": "$25 per prescription for a 30-day supply, regardless of amount or type of insulin",
-   "covers": "State-regulated commercial health plans (fully insured). Does not reach self-funded employer (ERISA) plans. Some states also cover state employee plans;",
-   "law": "SB 827 (87th Legislature, Regular Session), Insurance Code ch. 1358 subch. C",
+   "status": "cap",
+   "cap": "$25 per prescription for a 30-day supply of insulin",
+   "covers": "Formulary insulin regardless of amount or type (not IV insulin). Plans must include at least one insulin from each therapeutic class.",
+   "plans": "Insurers, group hospital service corporations, fraternal societies, HMOs, MEWAs and similar plans; school district coverage; state employee, retired teacher, school employee and university plans (Insurance Code ch. 1551, 1575, 1579, 1601); CHIP and Medicaid. Excludes limited-benefit, Medicare supplement, most long-term care, county risk pool and workers' compensation coverage.",
+   "effective": "Act effective September 1, 2021; applies to plans issued or renewed on or after January 1, 2022",
+   "law": "SB 827 (87th Legislature, Regular Session), Insurance Code ch. 1358, subch. C (sections 1358.101-1358.104)",
    "emergency_supply": "",
    "sources": [
     {
-     "label": "Texas Legislature, SB 827 enrolled text",
-     "url": "https://capitol.texas.gov/tlodocs/87R/billtext/html/SB00827F.HTM"
-    },
-    {
-     "label": "American Diabetes Association state copay cap list (secondary, not official)",
-     "url": "https://diabetes.org/tools-resources/affordable-insulin/state-insulin-copay-caps"
+     "label": "Texas Legislature, SB 827 (87R) enrolled",
+     "url": "https://capitol.texas.gov/tlodocs/87R/billtext/html/SB00827F.HTM",
+     "kind": "official"
     }
    ],
-   "checked": "2026-12-21",
-   "effective": "Act effective 2021-09-01; applies to plans delivered, issued or renewed on or after 2022-01-01"
+   "checked": "2026-12-21"
   },
   {
    "state": "Utah",
-   "cap": "$30 per 30-day supply",
-   "covers": "State-regulated commercial health plans (fully insured). Does not reach self-funded employer (ERISA) plans. Some states also cover state employee plans;",
-   "law": "",
+   "status": "cap",
+   "cap": "$30 per prescription for a 30-day supply, for at least one insulin in each therapy category, adjusted yearly for inflation",
+   "covers": "Insulin, whether or not the deductible is met. A plan may use a $100 cap instead if it guarantees you won't pay more than the state insulin discount program price. Plans that put at least one insulin per category on the lowest tier with only a copay are exempt.",
+   "plans": "Health benefit plans covering insulin, entered into or renewed on or after January 1, 2021",
+   "effective": "January 1, 2021",
+   "law": "Utah Code 31A-22-626, as amended by HB 207 (2020 General Session); discount program at Utah Code 49-20-420",
    "emergency_supply": "",
    "sources": [
     {
-     "label": "American Diabetes Association state copay cap list (secondary, not official)",
-     "url": "https://diabetes.org/tools-resources/affordable-insulin/state-insulin-copay-caps"
+     "label": "Utah Legislature, Utah Code 31A-22-626",
+     "url": "https://le.utah.gov/xcode/Title31A/Chapter22/C31A-22-S626_2020051220210101.pdf",
+     "kind": "official"
+    },
+    {
+     "label": "Utah Legislature, HB 207 (2020) enrolled",
+     "url": "https://le.utah.gov/~2020/bills/hbillenr/HB0207.htm",
+     "kind": "official"
     }
    ],
    "checked": "2026-12-21"
   },
   {
    "state": "Vermont",
-   "cap": "$100 per 30-day supply (combined)",
-   "covers": "State-regulated commercial health plans (fully insured). Does not reach self-funded employer (ERISA) plans. Some states also cover state employee plans;",
-   "law": "8 V.S.A. 4089i",
+   "status": "cap",
+   "cap": "$100 per 30-day supply for all of a person's insulin combined",
+   "covers": "Insulin regardless of amount, type or number of insulins, and whether or not the deductible is met. A 90-day supply can cost up to $300.",
+   "plans": "Health insurance and other health benefit plans from health insurers and pharmacy benefit managers",
+   "effective": "January 1, 2022",
+   "law": "8 V.S.A. 4089i(h)",
    "emergency_supply": "",
+   "unconfirmed": "The Vermont statute page did not show its text to an automated reader; the Department of Financial Regulation bulletin quoting the statute was used. The enacting Act number was not shown.",
    "sources": [
     {
-     "label": "American Diabetes Association state copay cap list (secondary, not official)",
-     "url": "https://diabetes.org/tools-resources/affordable-insulin/state-insulin-copay-caps"
+     "label": "Vermont Department of Financial Regulation, Insurance Bulletin 220 (insulin cap)",
+     "url": "https://dfr.vermont.gov/doc/sites/finreg/files/regbul/dfr-insurance-bulletin-220-insulin-cap.pdf",
+     "kind": "official"
     }
    ],
    "checked": "2026-12-21"
   },
   {
    "state": "Virginia",
-   "cap": "$35 per 30-day supply (combined); $35/month other equipment",
-   "covers": "State-regulated commercial health plans (fully insured). Does not reach self-funded employer (ERISA) plans. Some states also cover state employee plans;",
-   "law": "2021 Acts, Chapter 881 (and later expansion; ADA press release on a newer Virginia law to review)",
+   "status": "cap",
+   "cap": "$50 per 30-day supply for all insulin combined; drops to $35 for plans issued or renewed on or after January 1, 2027. A new $35 monthly cap on diabetes equipment and supplies starts the same day.",
+   "covers": "Prescription insulin in aggregate, regardless of amount or type. From 2027, diabetes equipment and supplies (Va. Code 38.2-3418.10(E)).",
+   "plans": "Health plans offered by carriers, and provider contracts with pharmacies",
+   "effective": "$50 cap: plans entered into or renewed on or after January 1, 2021. $35 caps: on or after January 1, 2027",
+   "law": "Va. Code 38.2-3407.15:5 (2020 Acts ch. 881; 2026 Acts ch. 752, HB 1214, approved April 13, 2026); 38.2-3418.10",
    "emergency_supply": "",
    "sources": [
     {
-     "label": "American Diabetes Association state copay cap list (secondary, not official)",
-     "url": "https://diabetes.org/tools-resources/affordable-insulin/state-insulin-copay-caps"
+     "label": "Virginia Code, 38.2-3407.15:5",
+     "url": "https://law.lis.virginia.gov/vacode/title38.2/chapter34/section38.2-3407.15:5/",
+     "kind": "official"
+    },
+    {
+     "label": "Virginia Acts of Assembly 2026, Chapter 752 (HB 1214)",
+     "url": "https://lis.blob.core.windows.net/files/1222542.PDF",
+     "kind": "official"
     }
    ],
    "checked": "2026-12-21"
   },
   {
    "state": "Washington",
-   "cap": "$35 per 30-day supply",
-   "covers": "State-regulated commercial health plans (fully insured). Does not reach self-funded employer (ERISA) plans. Some states also cover state employee plans;",
-   "law": "SB 5546 (2021-22)",
+   "status": "cap",
+   "cap": "$35 per 30-day supply of insulin, with no deductible",
+   "covers": "Covered insulin for diabetes. HSA-qualified plans set the minimum cost-sharing that keeps HSA eligibility if federal rules require it.",
+   "plans": "Health plans issued or renewed on or after January 1, 2023",
+   "effective": "January 1, 2023",
+   "law": "RCW 48.43.780 (2020 c 245; 2020 c 346; 2022 c 10, SB 5546; 2023 c 16; 2024 c 226)",
    "emergency_supply": "",
    "sources": [
     {
-     "label": "American Diabetes Association state copay cap list (secondary, not official)",
-     "url": "https://diabetes.org/tools-resources/affordable-insulin/state-insulin-copay-caps"
+     "label": "Washington State Legislature, RCW 48.43.780",
+     "url": "https://apps.leg.wa.gov/RCW/default.aspx?cite=48.43.780",
+     "kind": "official"
     }
    ],
    "checked": "2026-12-21"
   },
   {
    "state": "West Virginia",
-   "cap": "$35 per 30-day supply (combined); $100 for specified equipment/supplies",
-   "covers": "State-regulated commercial health plans (fully insured). Does not reach self-funded employer (ERISA) plans. Some states also cover state employee plans;",
-   "law": "SB 577 (2023 Regular Session)",
+   "status": "cap",
+   "cap": "$35 per 30-day supply of insulin (all insulin combined); $100 per 30-day supply of devices combined",
+   "covers": "Covered prescription insulin and devices, regardless of the deductible. Plans must cover at least one insulin in each of seven categories.",
+   "plans": "Insurers under W. Va. Code chapters 33-15, 33-16, 33-24, 33-25 and 33-25A (policies issued or renewed on or after January 1, 2023), and the Public Employees Insurance Agency plan (W. Va. Code 5-16-7g, on or after January 1, 2024)",
+   "effective": "January 1, 2023 (insurers); January 1, 2024 (state employee plan)",
+   "law": "W. Va. Code 33-59-1 and 5-16-7g (HB 4543 of 2020, HB 4252 of 2022, SB 577 of 2023, HB 4274 of 2024)",
    "emergency_supply": "",
    "sources": [
     {
-     "label": "West Virginia Legislature, SB 577 (2023) bill history",
-     "url": "https://www.wvlegislature.gov/Bill_Status/bills_history.cfm?input=577&year=2023&sessiontype=RS&btype=bill"
+     "label": "West Virginia Legislature, W. Va. Code 33-59-1",
+     "url": "https://code.wvlegislature.gov/33-59-1/",
+     "kind": "official"
     },
     {
-     "label": "American Diabetes Association state copay cap list (secondary, not official)",
-     "url": "https://diabetes.org/tools-resources/affordable-insulin/state-insulin-copay-caps"
+     "label": "West Virginia Legislature, W. Va. Code 5-16-7g",
+     "url": "https://code.wvlegislature.gov/pdf/5-16-7g/",
+     "kind": "official"
     }
    ],
-   "checked": "2026-12-21",
-   "effective": "2024-01-01 (per bill history; cap amount not confirmed on this page)"
+   "checked": "2026-12-21"
+  },
+  {
+   "state": "Wisconsin",
+   "status": "no_cap",
+   "cap": "No state cap",
+   "places_checked": "legis.wisconsin.gov; docs.legis.wisconsin.gov (refused automated reading)",
+   "law": "No state insulin cost-sharing law found",
+   "notes": "On January 16, 2026, Sen. Brad Pfaff and Rep. Jill Billings announced a bill to cap insulin at $35, noting that more than 25 other states have caps.",
+   "unconfirmed": "The bill's number and final status were not confirmed.",
+   "sources": [
+    {
+     "label": "Wisconsin State Legislature, Sen. Pfaff release, January 16, 2026",
+     "url": "https://legis.wisconsin.gov/senate/32/Pfaff/media/s3ufprxd/joint-release-rep-billings-and-sen-pfaff-introduce-bill-to-cap-the-price-of-insulin.pdf",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "state": "Wyoming",
+   "status": "no_cap",
+   "cap": "No state cap",
+   "places_checked": "wyoleg.gov (bill pages need JavaScript)",
+   "law": "No state insulin cost-sharing law found",
+   "notes": "A search of the Legislature's site for insulin cost-sharing bills found none enacted.",
+   "unconfirmed": "wyoleg.gov bill pages need JavaScript and could not be read automatically, so no official page confirmed this beyond search results.",
+   "sources": [],
+   "checked": "2026-12-21"
   }
- ],
- "notes": "Built in a 6-minute pass. Cap amounts, coverage and bill references come from the American Diabetes Association state copay cap page (map image dated Oct 21, 2025; fetched 2026-12-21), an advocacy source, NOT an official one. Only Minnesota has official legislature URLs so far. Not on the ADA list and not checked: Alaska, Arizona, Arkansas, Florida, Georgia, Hawaii, Idaho, Indiana, Iowa, Kansas, Michigan, Mississippi, Missouri, North Carolina, Ohio, Pennsylvania, South Carolina, South Dakota, Tennessee, Wisconsin, Wyoming. Some of these may have 2025-2026 laws or bills. Ohio is the priority to check. Emergency supply: Minnesota's Alec Smith Insulin Affordability Act (2020) is confirmed. Secondary trackers to cross-check: NCSL https://www.ncsl.org/research/health/diabetes-health-coverage-state-laws-and-programs.aspx and KFF https://www.kff.org/private-insurance/issue-brief/exploring-insulin-cost-sharing-caps-for-patients-with-private-coverage/"
+ ]
 }
