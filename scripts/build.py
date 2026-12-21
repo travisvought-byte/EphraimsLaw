@@ -126,6 +126,44 @@ def records():
     return out
 
 
+def capsrcs(items):
+    out = []
+    for s in items or []:
+        if s.get('url'):
+            kind = s.get('kind', '')
+            out.append(f'<a href="{E(s["url"])}">{E(s.get("label") or s["url"])}</a>' + (f' ({E(kind)})' if kind else ''))
+    return ('<p class="src"><span aria-hidden="true">📎</span> Sources: ' + '; '.join(out) + '</p>') if out else ''
+
+
+def slug(s):
+    return re.sub(r'[^a-z0-9]+', '-', s.lower()).strip('-')
+
+
+def statecaps():
+    d = data('state_caps.json', {})
+    rows = d.get('states', [])
+    if not rows:
+        return ''
+    fields = [('cap', 'Cap'), ('covers', 'What it covers'), ('plans', 'Which plans'), ('effective', 'In effect'),
+              ('law', 'Law'), ('emergency_supply', 'Emergency supply'), ('notes', 'Notes'),
+              ('places_checked', 'Official sites checked'), ('unconfirmed', 'Not yet confirmed')]
+    def card(it):
+        lines = ''.join(f'<p><strong>{E(lbl)}:</strong> {E(str(it[k]))}</p>' for k, lbl in fields if it.get(k))
+        badge = ('<span class="badge yes">✅ State cap</span>' if it.get('status') == 'cap'
+                 else '<span class="badge no">❌ No state cap</span>')
+        return (f'<article class="card" id="cap-{slug(it["state"])}"><h3>{E(it["state"])}</h3><p>{badge}</p>{lines}'
+                f'{capsrcs(it.get("sources"))}<p class="src">Checked {E(it.get("checked", ""))}.</p></article>')
+    have = [r for r in rows if r.get('status') == 'cap']
+    none = [r for r in rows if r.get('status') != 'cap']
+    jump = ' · '.join(f'<a href="#cap-{slug(r["state"])}">{E(r["state"])}</a>' for r in rows)
+    out = f'<div role="navigation" aria-label="Jump to a state"><p class="src">Jump to: {jump}</p></div>'
+    if d.get('notes'):
+        out += f'<p>{E(d["notes"])}</p>'
+    out += f'<h3>{len(have)} with a state cap</h3><div class="cards">' + ''.join(card(r) for r in have) + '</div>'
+    out += f'<h3>{len(none)} with no state cap</h3><div class="cards">' + ''.join(card(r) for r in none) + '</div>'
+    return out
+
+
 def expand(body):
     reps = {
         '{{timeline}}': timeline,
@@ -134,8 +172,7 @@ def expand(body):
         '{{senate2022}}': lambda: rollcall('senate_2022_vote314', 'Senate Vote 314 on a $35 insulin cap for private insurance, August 7, 2022'),
         '{{programs}}': lambda: cards(data('help_programs.json', {}).get('programs', []),
                                       ['name', ('run_by', 'Run by'), ('who_qualifies', 'Who qualifies'), ('cost', 'Cost'), ('how', 'How to get it')]),
-        '{{statecaps}}': lambda: cards(data('state_caps.json', {}).get('states', []),
-                                       ['state', ('cap', 'Cap'), ('covers', 'Covers'), ('effective', 'Since'), ('law', 'Law'), ('emergency_supply', 'Emergency supply')]),
+        '{{statecaps}}': statecaps,
         '{{drugs}}': lambda: cards(data('cost_vs_price.json', {}).get('drugs', []),
                                    ['drug', ('use', 'Used for'), ('production_cost', 'Cost to make'), ('us_price', 'U.S. price'), ('price_type', 'Price type'), ('other_countries', 'Other countries'), ('year', 'Year')]),
         '{{cases}}': lambda: cards(data('cases.json', {}).get('cases', []),
