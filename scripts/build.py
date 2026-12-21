@@ -96,8 +96,8 @@ def person_page(p):
         contact += '</ul>'
         contact += ('<div class="callout"><p><strong>What to say:</strong> "I\'m calling about insulin. On ' + E(p['actions'][0]['date']) +
                     ', ' + E(p['name']) + ' ' + ('voted against' if 'vote' in p['actions'][0]['what'].lower()[:12] else 'acted against') +
-                    ' capping what patients pay for insulin. People ration a drug that costs a few dollars to make. I want ' + E(p['name']) +
-                    ' to support a $35 cap for everyone." If you live in their state or district, say so; that counts most.</p></div>')
+                    ' lowering what patients pay for insulin and medication. People ration drugs that cost a few dollars to make. I want ' + E(p['name']) +
+                    ' to support a $35 insulin cap for everyone and lower drug prices." If you live in their state or district, say so; that counts most.</p></div>')
     else:
         contact = '<p class="empty">No longer in office. This record stays.</p>'
     body = (f'<p><a href="../records.html">← All permanent records</a></p><h1>{E(who(p))}</h1>'

@@ -44,9 +44,111 @@
      "url": "https://www.nacionale.com/en/articles/what-bill-did-rand-paul-block-35-insulin-cap-private-insurance-insulin-act"
     }
    ]
+  },
+  {
+   "id": "senate-2022-kennedy-discount-insulin",
+   "date": "2022-08-07",
+   "chamber": "Senate",
+   "what": "Voted no on the Kennedy amendment to the Inflation Reduction Act, which would have offered discounted insulin to low- and middle-income Americans. It was rejected 50-50.",
+   "sources": [
+    {
+     "label": "Senate roll call vote 313, 117th Congress, session 2",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00313.htm"
+    }
+   ]
+  },
+  {
+   "id": "senate-2025-sanders-half-price-drugs",
+   "date": "2025-07-01",
+   "chamber": "Senate",
+   "what": "Voted no on an amendment to cut the price of prescription drugs under Medicare in half. It was rejected 47-53.",
+   "sources": [
+    {
+     "label": "Senate roll call vote 362, 119th Congress, session 1",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00362.htm"
+    }
+   ]
+  },
+  {
+   "id": "senate-2026-sanders-most-favored-nation",
+   "date": "2026-04-23",
+   "chamber": "Senate",
+   "what": "Voted no on waiving budget rules for an amendment to cut U.S. prescription drug prices by matching what other rich countries pay (\"most favored nation\" pricing). It failed 49-49; it needed 60.",
+   "sources": [
+    {
+     "label": "Senate roll call vote 101, 119th Congress, session 2",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00101.htm"
+    }
+   ]
   }
  ],
  "people": [
+  {
+   "bioguide": "S001198",
+   "name": "Dan Sullivan",
+   "party": "Republican",
+   "state": "AK",
+   "chamber": "Senate",
+   "district": null,
+   "in_office": true,
+   "phone": "202-224-3004",
+   "contact_form": "https://www.sullivan.senate.gov/contact/email",
+   "url": "https://www.sullivan.senate.gov",
+   "office": "706 Hart Senate Office Building Washington DC 20510",
+   "actions": [
+    {
+     "id": "senate-2025-sanders-half-price-drugs",
+     "date": "2025-07-01",
+     "chamber": "Senate",
+     "what": "Voted no on an amendment to cut the price of prescription drugs under Medicare in half. It was rejected 47-53.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 362, 119th Congress, session 1",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00362.htm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bioguide": "M001153",
+   "name": "Lisa Murkowski",
+   "party": "Republican",
+   "state": "AK",
+   "chamber": "Senate",
+   "district": null,
+   "in_office": true,
+   "phone": "202-224-6665",
+   "contact_form": "https://www.murkowski.senate.gov/public/index.cfm/contact",
+   "url": "https://www.murkowski.senate.gov",
+   "office": "522 Hart Senate Office Building Washington DC 20510",
+   "actions": [
+    {
+     "id": "senate-2026-sanders-most-favored-nation",
+     "date": "2026-04-23",
+     "chamber": "Senate",
+     "what": "Voted no on waiving budget rules for an amendment to cut U.S. prescription drug prices by matching what other rich countries pay (\"most favored nation\" pricing). It failed 49-49; it needed 60.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 101, 119th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00101.htm"
+      }
+     ]
+    },
+    {
+     "id": "senate-2025-sanders-half-price-drugs",
+     "date": "2025-07-01",
+     "chamber": "Senate",
+     "what": "Voted no on an amendment to cut the price of prescription drugs under Medicare in half. It was rejected 47-53.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 362, 119th Congress, session 1",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00362.htm"
+      }
+     ]
+    }
+   ]
+  },
   {
    "bioguide": "M001212",
    "name": "Barry Moore",
@@ -135,6 +237,45 @@
       {
        "label": "Congress.gov H.R. 6833",
        "url": "https://www.congress.gov/bill/117th-congress/house-bill/6833"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bioguide": "B001319",
+   "name": "Katie Boyd Britt",
+   "party": "Republican",
+   "state": "AL",
+   "chamber": "Senate",
+   "district": null,
+   "in_office": true,
+   "phone": "202-224-5744",
+   "contact_form": "https://www.britt.senate.gov/contact/",
+   "url": "https://www.britt.senate.gov",
+   "office": "416 Russell Senate Office Building Washington DC 20510",
+   "actions": [
+    {
+     "id": "senate-2026-sanders-most-favored-nation",
+     "date": "2026-04-23",
+     "chamber": "Senate",
+     "what": "Voted no on waiving budget rules for an amendment to cut U.S. prescription drug prices by matching what other rich countries pay (\"most favored nation\" pricing). It failed 49-49; it needed 60.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 101, 119th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00101.htm"
+      }
+     ]
+    },
+    {
+     "id": "senate-2025-sanders-half-price-drugs",
+     "date": "2025-07-01",
+     "chamber": "Senate",
+     "what": "Voted no on an amendment to cut the price of prescription drugs under Medicare in half. It was rejected 47-53.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 362, 119th Congress, session 1",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00362.htm"
       }
      ]
     }
@@ -274,6 +415,30 @@
    "office": "455 Russell Senate Office Building Washington DC 20510",
    "actions": [
     {
+     "id": "senate-2026-sanders-most-favored-nation",
+     "date": "2026-04-23",
+     "chamber": "Senate",
+     "what": "Voted no on waiving budget rules for an amendment to cut U.S. prescription drug prices by matching what other rich countries pay (\"most favored nation\" pricing). It failed 49-49; it needed 60.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 101, 119th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00101.htm"
+      }
+     ]
+    },
+    {
+     "id": "senate-2025-sanders-half-price-drugs",
+     "date": "2025-07-01",
+     "chamber": "Senate",
+     "what": "Voted no on an amendment to cut the price of prescription drugs under Medicare in half. It was rejected 47-53.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 362, 119th Congress, session 1",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00362.htm"
+      }
+     ]
+    },
+    {
      "id": "senate-2022-vote-314",
      "date": "2022-08-07",
      "chamber": "Senate",
@@ -394,6 +559,30 @@
    "office": "555 Dirksen Senate Office Building Washington DC 20510",
    "actions": [
     {
+     "id": "senate-2026-sanders-most-favored-nation",
+     "date": "2026-04-23",
+     "chamber": "Senate",
+     "what": "Voted no on waiving budget rules for an amendment to cut U.S. prescription drug prices by matching what other rich countries pay (\"most favored nation\" pricing). It failed 49-49; it needed 60.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 101, 119th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00101.htm"
+      }
+     ]
+    },
+    {
+     "id": "senate-2025-sanders-half-price-drugs",
+     "date": "2025-07-01",
+     "chamber": "Senate",
+     "what": "Voted no on an amendment to cut the price of prescription drugs under Medicare in half. It was rejected 47-53.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 362, 119th Congress, session 1",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00362.htm"
+      }
+     ]
+    },
+    {
      "id": "senate-2022-vote-314",
      "date": "2022-08-07",
      "chamber": "Senate",
@@ -451,6 +640,30 @@
    "url": "https://www.cotton.senate.gov",
    "office": "326 Russell Senate Office Building Washington DC 20510",
    "actions": [
+    {
+     "id": "senate-2026-sanders-most-favored-nation",
+     "date": "2026-04-23",
+     "chamber": "Senate",
+     "what": "Voted no on waiving budget rules for an amendment to cut U.S. prescription drug prices by matching what other rich countries pay (\"most favored nation\" pricing). It failed 49-49; it needed 60.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 101, 119th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00101.htm"
+      }
+     ]
+    },
+    {
+     "id": "senate-2025-sanders-half-price-drugs",
+     "date": "2025-07-01",
+     "chamber": "Senate",
+     "what": "Voted no on an amendment to cut the price of prescription drugs under Medicare in half. It was rejected 47-53.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 362, 119th Congress, session 1",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00362.htm"
+      }
+     ]
+    },
     {
      "id": "senate-2022-vote-314",
      "date": "2022-08-07",
@@ -559,6 +772,60 @@
    ]
   },
   {
+   "bioguide": "S001191",
+   "name": "Kyrsten Sinema",
+   "party": "Independent",
+   "state": "AZ",
+   "chamber": "Senate",
+   "district": null,
+   "in_office": false,
+   "phone": "",
+   "contact_form": "",
+   "url": "",
+   "office": "",
+   "actions": [
+    {
+     "id": "senate-2022-kennedy-discount-insulin",
+     "date": "2022-08-07",
+     "chamber": "Senate",
+     "what": "Voted no on the Kennedy amendment to the Inflation Reduction Act, which would have offered discounted insulin to low- and middle-income Americans. It was rejected 50-50.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 313, 117th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00313.htm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bioguide": "K000377",
+   "name": "Mark Kelly",
+   "party": "Democrat",
+   "state": "AZ",
+   "chamber": "Senate",
+   "district": null,
+   "in_office": true,
+   "phone": "202-224-2235",
+   "contact_form": "https://www.kelly.senate.gov/contact/contact-form/",
+   "url": "https://www.kelly.senate.gov",
+   "office": "516 Hart Senate Office Building Washington DC 20510",
+   "actions": [
+    {
+     "id": "senate-2022-kennedy-discount-insulin",
+     "date": "2022-08-07",
+     "chamber": "Senate",
+     "what": "Voted no on the Kennedy amendment to the Inflation Reduction Act, which would have offered discounted insulin to low- and middle-income Americans. It was rejected 50-50.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 313, 117th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00313.htm"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "bioguide": "G000565",
    "name": "Paul A. Gosar",
    "party": "Republican",
@@ -584,6 +851,33 @@
       {
        "label": "Congress.gov H.R. 6833",
        "url": "https://www.congress.gov/bill/117th-congress/house-bill/6833"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bioguide": "P000145",
+   "name": "Alex Padilla",
+   "party": "Democrat",
+   "state": "CA",
+   "chamber": "Senate",
+   "district": null,
+   "in_office": true,
+   "phone": "202-224-3553",
+   "contact_form": "https://www.padilla.senate.gov/contact/",
+   "url": "https://www.padilla.senate.gov",
+   "office": "331 Hart Senate Office Building Washington DC 20510",
+   "actions": [
+    {
+     "id": "senate-2022-kennedy-discount-insulin",
+     "date": "2022-08-07",
+     "chamber": "Senate",
+     "what": "Voted no on the Kennedy amendment to the Inflation Reduction Act, which would have offered discounted insulin to low- and middle-income Americans. It was rejected 50-50.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 313, 117th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00313.htm"
       }
      ]
     }
@@ -646,6 +940,33 @@
       {
        "label": "Congress.gov H.R. 6833",
        "url": "https://www.congress.gov/bill/117th-congress/house-bill/6833"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bioguide": "F000062",
+   "name": "Dianne Feinstein",
+   "party": "Democrat",
+   "state": "CA",
+   "chamber": "Senate",
+   "district": null,
+   "in_office": false,
+   "phone": "",
+   "contact_form": "",
+   "url": "",
+   "office": "",
+   "actions": [
+    {
+     "id": "senate-2022-kennedy-discount-insulin",
+     "date": "2022-08-07",
+     "chamber": "Senate",
+     "what": "Voted no on the Kennedy amendment to the Inflation Reduction Act, which would have offered discounted insulin to low- and middle-income Americans. It was rejected 50-50.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 313, 117th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00313.htm"
       }
      ]
     }
@@ -931,6 +1252,33 @@
    ]
   },
   {
+   "bioguide": "H000273",
+   "name": "John W. Hickenlooper",
+   "party": "Democrat",
+   "state": "CO",
+   "chamber": "Senate",
+   "district": null,
+   "in_office": true,
+   "phone": "202-224-5941",
+   "contact_form": "https://www.hickenlooper.senate.gov/contact/",
+   "url": "https://www.hickenlooper.senate.gov",
+   "office": "316 Hart Senate Office Building Washington DC 20510",
+   "actions": [
+    {
+     "id": "senate-2022-kennedy-discount-insulin",
+     "date": "2022-08-07",
+     "chamber": "Senate",
+     "what": "Voted no on the Kennedy amendment to the Inflation Reduction Act, which would have offered discounted insulin to low- and middle-income Americans. It was rejected 50-50.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 313, 117th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00313.htm"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "bioguide": "B001297",
    "name": "Ken Buck",
    "party": "Republican",
@@ -987,6 +1335,180 @@
       {
        "label": "Congress.gov H.R. 6833",
        "url": "https://www.congress.gov/bill/117th-congress/house-bill/6833"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bioguide": "B001267",
+   "name": "Michael F. Bennet",
+   "party": "Democrat",
+   "state": "CO",
+   "chamber": "Senate",
+   "district": null,
+   "in_office": true,
+   "phone": "202-224-5852",
+   "contact_form": "https://www.bennet.senate.gov/public/index.cfm/contact",
+   "url": "https://www.bennet.senate.gov",
+   "office": "261 Russell Senate Office Building Washington DC 20510",
+   "actions": [
+    {
+     "id": "senate-2022-kennedy-discount-insulin",
+     "date": "2022-08-07",
+     "chamber": "Senate",
+     "what": "Voted no on the Kennedy amendment to the Inflation Reduction Act, which would have offered discounted insulin to low- and middle-income Americans. It was rejected 50-50.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 313, 117th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00313.htm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bioguide": "M001169",
+   "name": "Christopher Murphy",
+   "party": "Democrat",
+   "state": "CT",
+   "chamber": "Senate",
+   "district": null,
+   "in_office": true,
+   "phone": "202-224-4041",
+   "contact_form": "https://www.murphy.senate.gov/contact",
+   "url": "https://www.murphy.senate.gov",
+   "office": "136 Hart Senate Office Building Washington DC 20510",
+   "actions": [
+    {
+     "id": "senate-2022-kennedy-discount-insulin",
+     "date": "2022-08-07",
+     "chamber": "Senate",
+     "what": "Voted no on the Kennedy amendment to the Inflation Reduction Act, which would have offered discounted insulin to low- and middle-income Americans. It was rejected 50-50.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 313, 117th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00313.htm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bioguide": "B001277",
+   "name": "Richard Blumenthal",
+   "party": "Democrat",
+   "state": "CT",
+   "chamber": "Senate",
+   "district": null,
+   "in_office": true,
+   "phone": "202-224-2823",
+   "contact_form": "https://www.blumenthal.senate.gov/contact/",
+   "url": "https://www.blumenthal.senate.gov",
+   "office": "503 Hart Senate Office Building Washington DC 20510",
+   "actions": [
+    {
+     "id": "senate-2022-kennedy-discount-insulin",
+     "date": "2022-08-07",
+     "chamber": "Senate",
+     "what": "Voted no on the Kennedy amendment to the Inflation Reduction Act, which would have offered discounted insulin to low- and middle-income Americans. It was rejected 50-50.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 313, 117th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00313.htm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bioguide": "C001088",
+   "name": "Christopher A. Coons",
+   "party": "Democrat",
+   "state": "DE",
+   "chamber": "Senate",
+   "district": null,
+   "in_office": true,
+   "phone": "202-224-5042",
+   "contact_form": "https://www.coons.senate.gov/contact",
+   "url": "https://www.coons.senate.gov",
+   "office": "218 Russell Senate Office Building Washington DC 20510",
+   "actions": [
+    {
+     "id": "senate-2022-kennedy-discount-insulin",
+     "date": "2022-08-07",
+     "chamber": "Senate",
+     "what": "Voted no on the Kennedy amendment to the Inflation Reduction Act, which would have offered discounted insulin to low- and middle-income Americans. It was rejected 50-50.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 313, 117th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00313.htm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bioguide": "C000174",
+   "name": "Thomas R. Carper",
+   "party": "Democrat",
+   "state": "DE",
+   "chamber": "Senate",
+   "district": null,
+   "in_office": false,
+   "phone": "",
+   "contact_form": "",
+   "url": "",
+   "office": "",
+   "actions": [
+    {
+     "id": "senate-2022-kennedy-discount-insulin",
+     "date": "2022-08-07",
+     "chamber": "Senate",
+     "what": "Voted no on the Kennedy amendment to the Inflation Reduction Act, which would have offered discounted insulin to low- and middle-income Americans. It was rejected 50-50.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 313, 117th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00313.htm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bioguide": "M001244",
+   "name": "Ashley Moody",
+   "party": "Republican",
+   "state": "FL",
+   "chamber": "Senate",
+   "district": null,
+   "in_office": true,
+   "phone": "202-224-3041",
+   "contact_form": "https://www.moody.senate.gov/contact-us/",
+   "url": "https://www.moody.senate.gov",
+   "office": "387 Russell Senate Office Building Washington DC 20510",
+   "actions": [
+    {
+     "id": "senate-2026-sanders-most-favored-nation",
+     "date": "2026-04-23",
+     "chamber": "Senate",
+     "what": "Voted no on waiving budget rules for an amendment to cut U.S. prescription drug prices by matching what other rich countries pay (\"most favored nation\" pricing). It failed 49-49; it needed 60.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 101, 119th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00101.htm"
+      }
+     ]
+    },
+    {
+     "id": "senate-2025-sanders-half-price-drugs",
+     "date": "2025-07-01",
+     "chamber": "Senate",
+     "what": "Voted no on an amendment to cut the price of prescription drugs under Medicare in half. It was rejected 47-53.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 362, 119th Congress, session 1",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00362.htm"
       }
      ]
     }
@@ -1405,6 +1927,30 @@
    "office": "110 Hart Senate Office Building Washington DC 20510",
    "actions": [
     {
+     "id": "senate-2026-sanders-most-favored-nation",
+     "date": "2026-04-23",
+     "chamber": "Senate",
+     "what": "Voted no on waiving budget rules for an amendment to cut U.S. prescription drug prices by matching what other rich countries pay (\"most favored nation\" pricing). It failed 49-49; it needed 60.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 101, 119th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00101.htm"
+      }
+     ]
+    },
+    {
+     "id": "senate-2025-sanders-half-price-drugs",
+     "date": "2025-07-01",
+     "chamber": "Senate",
+     "what": "Voted no on an amendment to cut the price of prescription drugs under Medicare in half. It was rejected 47-53.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 362, 119th Congress, session 1",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00362.htm"
+      }
+     ]
+    },
+    {
      "id": "senate-2022-vote-314",
      "date": "2022-08-07",
      "chamber": "Senate",
@@ -1698,6 +2244,33 @@
    ]
   },
   {
+   "bioguide": "O000174",
+   "name": "Jon Ossoff",
+   "party": "Democrat",
+   "state": "GA",
+   "chamber": "Senate",
+   "district": null,
+   "in_office": true,
+   "phone": "202-224-3521",
+   "contact_form": "https://www.ossoff.senate.gov/contact-us/",
+   "url": "https://www.ossoff.senate.gov",
+   "office": "317 Hart Senate Office Building Washington DC 20510",
+   "actions": [
+    {
+     "id": "senate-2022-kennedy-discount-insulin",
+     "date": "2022-08-07",
+     "chamber": "Senate",
+     "what": "Voted no on the Kennedy amendment to the Inflation Reduction Act, which would have offered discounted insulin to low- and middle-income Americans. It was rejected 50-50.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 313, 117th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00313.htm"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "bioguide": "G000596",
    "name": "Marjorie Taylor Greene",
    "party": "Republican",
@@ -1729,6 +2302,33 @@
    ]
   },
   {
+   "bioguide": "W000790",
+   "name": "Raphael G. Warnock",
+   "party": "Democrat",
+   "state": "GA",
+   "chamber": "Senate",
+   "district": null,
+   "in_office": true,
+   "phone": "202-224-3643",
+   "contact_form": "https://www.warnock.senate.gov/contact/",
+   "url": "https://www.warnock.senate.gov",
+   "office": "717 Hart Senate Office Building Washington DC 20510",
+   "actions": [
+    {
+     "id": "senate-2022-kennedy-discount-insulin",
+     "date": "2022-08-07",
+     "chamber": "Senate",
+     "what": "Voted no on the Kennedy amendment to the Inflation Reduction Act, which would have offered discounted insulin to low- and middle-income Americans. It was rejected 50-50.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 313, 117th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00313.htm"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "bioguide": "A000372",
    "name": "Rick W. Allen",
    "party": "Republican",
@@ -1754,6 +2354,60 @@
       {
        "label": "Congress.gov H.R. 6833",
        "url": "https://www.congress.gov/bill/117th-congress/house-bill/6833"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bioguide": "S001194",
+   "name": "Brian Schatz",
+   "party": "Democrat",
+   "state": "HI",
+   "chamber": "Senate",
+   "district": null,
+   "in_office": true,
+   "phone": "202-224-3934",
+   "contact_form": "https://www.schatz.senate.gov/contact",
+   "url": "https://www.schatz.senate.gov",
+   "office": "722 Hart Senate Office Building Washington DC 20510",
+   "actions": [
+    {
+     "id": "senate-2022-kennedy-discount-insulin",
+     "date": "2022-08-07",
+     "chamber": "Senate",
+     "what": "Voted no on the Kennedy amendment to the Inflation Reduction Act, which would have offered discounted insulin to low- and middle-income Americans. It was rejected 50-50.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 313, 117th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00313.htm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bioguide": "H001042",
+   "name": "Mazie K. Hirono",
+   "party": "Democrat",
+   "state": "HI",
+   "chamber": "Senate",
+   "district": null,
+   "in_office": true,
+   "phone": "202-224-6361",
+   "contact_form": "https://www.hirono.senate.gov/contact",
+   "url": "https://www.hirono.senate.gov",
+   "office": "109 Hart Senate Office Building Washington DC 20510",
+   "actions": [
+    {
+     "id": "senate-2022-kennedy-discount-insulin",
+     "date": "2022-08-07",
+     "chamber": "Senate",
+     "what": "Voted no on the Kennedy amendment to the Inflation Reduction Act, which would have offered discounted insulin to low- and middle-income Americans. It was rejected 50-50.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 313, 117th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00313.htm"
       }
      ]
     }
@@ -1804,6 +2458,18 @@
    "office": "135 Hart Senate Office Building Washington DC 20510",
    "actions": [
     {
+     "id": "senate-2025-sanders-half-price-drugs",
+     "date": "2025-07-01",
+     "chamber": "Senate",
+     "what": "Voted no on an amendment to cut the price of prescription drugs under Medicare in half. It was rejected 47-53.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 362, 119th Congress, session 1",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00362.htm"
+      }
+     ]
+    },
+    {
      "id": "senate-2022-vote-314",
      "date": "2022-08-07",
      "chamber": "Senate",
@@ -1830,6 +2496,30 @@
    "url": "https://www.ernst.senate.gov",
    "office": "260 Russell Senate Office Building Washington DC 20510",
    "actions": [
+    {
+     "id": "senate-2026-sanders-most-favored-nation",
+     "date": "2026-04-23",
+     "chamber": "Senate",
+     "what": "Voted no on waiving budget rules for an amendment to cut U.S. prescription drug prices by matching what other rich countries pay (\"most favored nation\" pricing). It failed 49-49; it needed 60.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 101, 119th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00101.htm"
+      }
+     ]
+    },
+    {
+     "id": "senate-2025-sanders-half-price-drugs",
+     "date": "2025-07-01",
+     "chamber": "Senate",
+     "what": "Voted no on an amendment to cut the price of prescription drugs under Medicare in half. It was rejected 47-53.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 362, 119th Congress, session 1",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00362.htm"
+      }
+     ]
+    },
     {
      "id": "senate-2022-vote-314",
      "date": "2022-08-07",
@@ -1889,6 +2579,30 @@
    "office": "483 Russell Senate Office Building Washington DC 20510",
    "actions": [
     {
+     "id": "senate-2026-sanders-most-favored-nation",
+     "date": "2026-04-23",
+     "chamber": "Senate",
+     "what": "Voted no on waiving budget rules for an amendment to cut U.S. prescription drug prices by matching what other rich countries pay (\"most favored nation\" pricing). It failed 49-49; it needed 60.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 101, 119th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00101.htm"
+      }
+     ]
+    },
+    {
+     "id": "senate-2025-sanders-half-price-drugs",
+     "date": "2025-07-01",
+     "chamber": "Senate",
+     "what": "Voted no on an amendment to cut the price of prescription drugs under Medicare in half. It was rejected 47-53.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 362, 119th Congress, session 1",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00362.htm"
+      }
+     ]
+    },
+    {
      "id": "senate-2022-vote-314",
      "date": "2022-08-07",
      "chamber": "Senate",
@@ -1946,6 +2660,30 @@
    "url": "https://www.crapo.senate.gov",
    "office": "239 Dirksen Senate Office Building Washington DC 20510",
    "actions": [
+    {
+     "id": "senate-2026-sanders-most-favored-nation",
+     "date": "2026-04-23",
+     "chamber": "Senate",
+     "what": "Voted no on waiving budget rules for an amendment to cut U.S. prescription drug prices by matching what other rich countries pay (\"most favored nation\" pricing). It failed 49-49; it needed 60.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 101, 119th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00101.htm"
+      }
+     ]
+    },
+    {
+     "id": "senate-2025-sanders-half-price-drugs",
+     "date": "2025-07-01",
+     "chamber": "Senate",
+     "what": "Voted no on an amendment to cut the price of prescription drugs under Medicare in half. It was rejected 47-53.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 362, 119th Congress, session 1",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00362.htm"
+      }
+     ]
+    },
     {
      "id": "senate-2022-vote-314",
      "date": "2022-08-07",
@@ -2116,6 +2854,33 @@
    ]
   },
   {
+   "bioguide": "D000563",
+   "name": "Richard J. Durbin",
+   "party": "Democrat",
+   "state": "IL",
+   "chamber": "Senate",
+   "district": null,
+   "in_office": true,
+   "phone": "202-224-2152",
+   "contact_form": "https://www.durbin.senate.gov/contact/",
+   "url": "https://www.durbin.senate.gov",
+   "office": "711 Hart Senate Office Building Washington DC 20510",
+   "actions": [
+    {
+     "id": "senate-2022-kennedy-discount-insulin",
+     "date": "2022-08-07",
+     "chamber": "Senate",
+     "what": "Voted no on the Kennedy amendment to the Inflation Reduction Act, which would have offered discounted insulin to low- and middle-income Americans. It was rejected 50-50.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 313, 117th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00313.htm"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "bioguide": "D000619",
    "name": "Rodney Davis",
    "party": "Republican",
@@ -2141,6 +2906,33 @@
       {
        "label": "Congress.gov H.R. 6833",
        "url": "https://www.congress.gov/bill/117th-congress/house-bill/6833"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bioguide": "D000622",
+   "name": "Tammy Duckworth",
+   "party": "Democrat",
+   "state": "IL",
+   "chamber": "Senate",
+   "district": null,
+   "in_office": true,
+   "phone": "202-224-2854",
+   "contact_form": "https://www.duckworth.senate.gov/content/contact-senator",
+   "url": "https://www.duckworth.senate.gov",
+   "office": "524 Hart Senate Office Building Washington DC 20510",
+   "actions": [
+    {
+     "id": "senate-2022-kennedy-discount-insulin",
+     "date": "2022-08-07",
+     "chamber": "Senate",
+     "what": "Voted no on the Kennedy amendment to the Inflation Reduction Act, which would have offered discounted insulin to low- and middle-income Americans. It was rejected 50-50.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 313, 117th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00313.htm"
       }
      ]
     }
@@ -2253,6 +3045,30 @@
    "office": "303 Hart Senate Office Building Washington DC 20510",
    "actions": [
     {
+     "id": "senate-2026-sanders-most-favored-nation",
+     "date": "2026-04-23",
+     "chamber": "Senate",
+     "what": "Voted no on waiving budget rules for an amendment to cut U.S. prescription drug prices by matching what other rich countries pay (\"most favored nation\" pricing). It failed 49-49; it needed 60.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 101, 119th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00101.htm"
+      }
+     ]
+    },
+    {
+     "id": "senate-2025-sanders-half-price-drugs",
+     "date": "2025-07-01",
+     "chamber": "Senate",
+     "what": "Voted no on an amendment to cut the price of prescription drugs under Medicare in half. It was rejected 47-53.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 362, 119th Congress, session 1",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00362.htm"
+      }
+     ]
+    },
+    {
      "id": "house-2022-affordable-insulin-now",
      "date": "2022-03-31",
      "chamber": "House",
@@ -2341,6 +3157,30 @@
    "url": "https://www.young.senate.gov",
    "office": "185 Dirksen Senate Office Building Washington DC 20510",
    "actions": [
+    {
+     "id": "senate-2026-sanders-most-favored-nation",
+     "date": "2026-04-23",
+     "chamber": "Senate",
+     "what": "Voted no on waiving budget rules for an amendment to cut U.S. prescription drug prices by matching what other rich countries pay (\"most favored nation\" pricing). It failed 49-49; it needed 60.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 101, 119th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00101.htm"
+      }
+     ]
+    },
+    {
+     "id": "senate-2025-sanders-half-price-drugs",
+     "date": "2025-07-01",
+     "chamber": "Senate",
+     "what": "Voted no on an amendment to cut the price of prescription drugs under Medicare in half. It was rejected 47-53.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 362, 119th Congress, session 1",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00362.htm"
+      }
+     ]
+    },
     {
      "id": "senate-2022-vote-314",
      "date": "2022-08-07",
@@ -2462,6 +3302,30 @@
    "office": "521 Dirksen Senate Office Building Washington DC 20510",
    "actions": [
     {
+     "id": "senate-2026-sanders-most-favored-nation",
+     "date": "2026-04-23",
+     "chamber": "Senate",
+     "what": "Voted no on waiving budget rules for an amendment to cut U.S. prescription drug prices by matching what other rich countries pay (\"most favored nation\" pricing). It failed 49-49; it needed 60.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 101, 119th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00101.htm"
+      }
+     ]
+    },
+    {
+     "id": "senate-2025-sanders-half-price-drugs",
+     "date": "2025-07-01",
+     "chamber": "Senate",
+     "what": "Voted no on an amendment to cut the price of prescription drugs under Medicare in half. It was rejected 47-53.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 362, 119th Congress, session 1",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00362.htm"
+      }
+     ]
+    },
+    {
      "id": "senate-2022-vote-314",
      "date": "2022-08-07",
      "chamber": "Senate",
@@ -2488,6 +3352,30 @@
    "url": "https://www.marshall.senate.gov",
    "office": "479A Russell Senate Office Building Washington DC 20510",
    "actions": [
+    {
+     "id": "senate-2026-sanders-most-favored-nation",
+     "date": "2026-04-23",
+     "chamber": "Senate",
+     "what": "Voted no on waiving budget rules for an amendment to cut U.S. prescription drug prices by matching what other rich countries pay (\"most favored nation\" pricing). It failed 49-49; it needed 60.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 101, 119th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00101.htm"
+      }
+     ]
+    },
+    {
+     "id": "senate-2025-sanders-half-price-drugs",
+     "date": "2025-07-01",
+     "chamber": "Senate",
+     "what": "Voted no on an amendment to cut the price of prescription drugs under Medicare in half. It was rejected 47-53.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 362, 119th Congress, session 1",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00362.htm"
+      }
+     ]
+    },
     {
      "id": "senate-2022-vote-314",
      "date": "2022-08-07",
@@ -2702,6 +3590,30 @@
    "office": "317 Russell Senate Office Building Washington DC 20510",
    "actions": [
     {
+     "id": "senate-2026-sanders-most-favored-nation",
+     "date": "2026-04-23",
+     "chamber": "Senate",
+     "what": "Voted no on waiving budget rules for an amendment to cut U.S. prescription drug prices by matching what other rich countries pay (\"most favored nation\" pricing). It failed 49-49; it needed 60.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 101, 119th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00101.htm"
+      }
+     ]
+    },
+    {
+     "id": "senate-2025-sanders-half-price-drugs",
+     "date": "2025-07-01",
+     "chamber": "Senate",
+     "what": "Voted no on an amendment to cut the price of prescription drugs under Medicare in half. It was rejected 47-53.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 362, 119th Congress, session 1",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00362.htm"
+      }
+     ]
+    },
+    {
      "id": "senate-2022-vote-314",
      "date": "2022-08-07",
      "chamber": "Senate",
@@ -2745,6 +3657,30 @@
      ]
     },
     {
+     "id": "senate-2026-sanders-most-favored-nation",
+     "date": "2026-04-23",
+     "chamber": "Senate",
+     "what": "Voted no on waiving budget rules for an amendment to cut U.S. prescription drug prices by matching what other rich countries pay (\"most favored nation\" pricing). It failed 49-49; it needed 60.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 101, 119th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00101.htm"
+      }
+     ]
+    },
+    {
+     "id": "senate-2025-sanders-half-price-drugs",
+     "date": "2025-07-01",
+     "chamber": "Senate",
+     "what": "Voted no on an amendment to cut the price of prescription drugs under Medicare in half. It was rejected 47-53.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 362, 119th Congress, session 1",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00362.htm"
+      }
+     ]
+    },
+    {
      "id": "senate-2022-vote-314",
      "date": "2022-08-07",
      "chamber": "Senate",
@@ -2784,6 +3720,45 @@
       {
        "label": "Congress.gov H.R. 6833",
        "url": "https://www.congress.gov/bill/117th-congress/house-bill/6833"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bioguide": "C001075",
+   "name": "Bill Cassidy",
+   "party": "Republican",
+   "state": "LA",
+   "chamber": "Senate",
+   "district": null,
+   "in_office": true,
+   "phone": "202-224-5824",
+   "contact_form": "https://www.cassidy.senate.gov/contact",
+   "url": "https://www.cassidy.senate.gov",
+   "office": "455 Dirksen Senate Office Building Washington DC 20510",
+   "actions": [
+    {
+     "id": "senate-2026-sanders-most-favored-nation",
+     "date": "2026-04-23",
+     "chamber": "Senate",
+     "what": "Voted no on waiving budget rules for an amendment to cut U.S. prescription drug prices by matching what other rich countries pay (\"most favored nation\" pricing). It failed 49-49; it needed 60.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 101, 119th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00101.htm"
+      }
+     ]
+    },
+    {
+     "id": "senate-2025-sanders-half-price-drugs",
+     "date": "2025-07-01",
+     "chamber": "Senate",
+     "what": "Voted no on an amendment to cut the price of prescription drugs under Medicare in half. It was rejected 47-53.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 362, 119th Congress, session 1",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00362.htm"
       }
      ]
     }
@@ -2846,6 +3821,45 @@
       {
        "label": "Congress.gov H.R. 6833",
        "url": "https://www.congress.gov/bill/117th-congress/house-bill/6833"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bioguide": "K000393",
+   "name": "John Kennedy",
+   "party": "Republican",
+   "state": "LA",
+   "chamber": "Senate",
+   "district": null,
+   "in_office": true,
+   "phone": "202-224-4623",
+   "contact_form": "https://www.kennedy.senate.gov/public/email-me",
+   "url": "https://www.kennedy.senate.gov",
+   "office": "437 Russell Senate Office Building Washington DC 20510",
+   "actions": [
+    {
+     "id": "senate-2026-sanders-most-favored-nation",
+     "date": "2026-04-23",
+     "chamber": "Senate",
+     "what": "Voted no on waiving budget rules for an amendment to cut U.S. prescription drug prices by matching what other rich countries pay (\"most favored nation\" pricing). It failed 49-49; it needed 60.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 101, 119th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00101.htm"
+      }
+     ]
+    },
+    {
+     "id": "senate-2025-sanders-half-price-drugs",
+     "date": "2025-07-01",
+     "chamber": "Senate",
+     "what": "Voted no on an amendment to cut the price of prescription drugs under Medicare in half. It was rejected 47-53.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 362, 119th Congress, session 1",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00362.htm"
       }
      ]
     }
@@ -2945,6 +3959,168 @@
    ]
   },
   {
+   "bioguide": "M000133",
+   "name": "Edward J. Markey",
+   "party": "Democrat",
+   "state": "MA",
+   "chamber": "Senate",
+   "district": null,
+   "in_office": true,
+   "phone": "202-224-2742",
+   "contact_form": "https://www.markey.senate.gov/contact",
+   "url": "https://www.markey.senate.gov",
+   "office": "255 Dirksen Senate Office Building Washington DC 20510",
+   "actions": [
+    {
+     "id": "senate-2022-kennedy-discount-insulin",
+     "date": "2022-08-07",
+     "chamber": "Senate",
+     "what": "Voted no on the Kennedy amendment to the Inflation Reduction Act, which would have offered discounted insulin to low- and middle-income Americans. It was rejected 50-50.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 313, 117th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00313.htm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bioguide": "W000817",
+   "name": "Elizabeth Warren",
+   "party": "Democrat",
+   "state": "MA",
+   "chamber": "Senate",
+   "district": null,
+   "in_office": true,
+   "phone": "202-224-4543",
+   "contact_form": "https://www.warren.senate.gov/contact/",
+   "url": "https://www.warren.senate.gov",
+   "office": "311 Hart Senate Office Building Washington DC 20510",
+   "actions": [
+    {
+     "id": "senate-2022-kennedy-discount-insulin",
+     "date": "2022-08-07",
+     "chamber": "Senate",
+     "what": "Voted no on the Kennedy amendment to the Inflation Reduction Act, which would have offered discounted insulin to low- and middle-income Americans. It was rejected 50-50.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 313, 117th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00313.htm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bioguide": "C000141",
+   "name": "Benjamin L. Cardin",
+   "party": "Democrat",
+   "state": "MD",
+   "chamber": "Senate",
+   "district": null,
+   "in_office": false,
+   "phone": "",
+   "contact_form": "",
+   "url": "",
+   "office": "",
+   "actions": [
+    {
+     "id": "senate-2022-kennedy-discount-insulin",
+     "date": "2022-08-07",
+     "chamber": "Senate",
+     "what": "Voted no on the Kennedy amendment to the Inflation Reduction Act, which would have offered discounted insulin to low- and middle-income Americans. It was rejected 50-50.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 313, 117th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00313.htm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bioguide": "V000128",
+   "name": "Chris Van Hollen",
+   "party": "Democrat",
+   "state": "MD",
+   "chamber": "Senate",
+   "district": null,
+   "in_office": true,
+   "phone": "202-224-4654",
+   "contact_form": "https://www.vanhollen.senate.gov/contact/email",
+   "url": "https://www.vanhollen.senate.gov",
+   "office": "730 Hart Senate Office Building Washington DC 20510",
+   "actions": [
+    {
+     "id": "senate-2022-kennedy-discount-insulin",
+     "date": "2022-08-07",
+     "chamber": "Senate",
+     "what": "Voted no on the Kennedy amendment to the Inflation Reduction Act, which would have offered discounted insulin to low- and middle-income Americans. It was rejected 50-50.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 313, 117th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00313.htm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bioguide": "K000383",
+   "name": "Angus S. King, Jr.",
+   "party": "Independent",
+   "state": "ME",
+   "chamber": "Senate",
+   "district": null,
+   "in_office": true,
+   "phone": "202-224-5344",
+   "contact_form": "https://www.king.senate.gov/contact",
+   "url": "https://www.king.senate.gov",
+   "office": "133 Hart Senate Office Building Washington DC 20510",
+   "actions": [
+    {
+     "id": "senate-2022-kennedy-discount-insulin",
+     "date": "2022-08-07",
+     "chamber": "Senate",
+     "what": "Voted no on the Kennedy amendment to the Inflation Reduction Act, which would have offered discounted insulin to low- and middle-income Americans. It was rejected 50-50.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 313, 117th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00313.htm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bioguide": "C001035",
+   "name": "Susan M. Collins",
+   "party": "Republican",
+   "state": "ME",
+   "chamber": "Senate",
+   "district": null,
+   "in_office": true,
+   "phone": "202-224-2523",
+   "contact_form": "https://www.collins.senate.gov/contact",
+   "url": "https://www.collins.senate.gov",
+   "office": "413 Dirksen Senate Office Building Washington DC 20510",
+   "actions": [
+    {
+     "id": "senate-2025-sanders-half-price-drugs",
+     "date": "2025-07-01",
+     "chamber": "Senate",
+     "what": "Voted no on an amendment to cut the price of prescription drugs under Medicare in half. It was rejected 47-53.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 362, 119th Congress, session 1",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00362.htm"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "bioguide": "H001058",
    "name": "Bill Huizenga",
    "party": "Republican",
@@ -2970,6 +4146,60 @@
       {
        "label": "Congress.gov H.R. 6833",
        "url": "https://www.congress.gov/bill/117th-congress/house-bill/6833"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bioguide": "S000770",
+   "name": "Debbie Stabenow",
+   "party": "Democrat",
+   "state": "MI",
+   "chamber": "Senate",
+   "district": null,
+   "in_office": false,
+   "phone": "",
+   "contact_form": "",
+   "url": "",
+   "office": "",
+   "actions": [
+    {
+     "id": "senate-2022-kennedy-discount-insulin",
+     "date": "2022-08-07",
+     "chamber": "Senate",
+     "what": "Voted no on the Kennedy amendment to the Inflation Reduction Act, which would have offered discounted insulin to low- and middle-income Americans. It was rejected 50-50.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 313, 117th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00313.htm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bioguide": "P000595",
+   "name": "Gary C. Peters",
+   "party": "Democrat",
+   "state": "MI",
+   "chamber": "Senate",
+   "district": null,
+   "in_office": true,
+   "phone": "202-224-6221",
+   "contact_form": "https://www.peters.senate.gov/contact/email-gary",
+   "url": "https://www.peters.senate.gov",
+   "office": "724 Hart Senate Office Building Washington DC 20510",
+   "actions": [
+    {
+     "id": "senate-2022-kennedy-discount-insulin",
+     "date": "2022-08-07",
+     "chamber": "Senate",
+     "what": "Voted no on the Kennedy amendment to the Inflation Reduction Act, which would have offered discounted insulin to low- and middle-income Americans. It was rejected 50-50.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 313, 117th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00313.htm"
       }
      ]
     }
@@ -3131,6 +4361,33 @@
    ]
   },
   {
+   "bioguide": "K000367",
+   "name": "Amy Klobuchar",
+   "party": "Democrat",
+   "state": "MN",
+   "chamber": "Senate",
+   "district": null,
+   "in_office": true,
+   "phone": "202-224-3244",
+   "contact_form": "https://www.klobuchar.senate.gov/public/index.cfm/contact",
+   "url": "https://www.klobuchar.senate.gov",
+   "office": "425 Dirksen Senate Office Building Washington DC 20510",
+   "actions": [
+    {
+     "id": "senate-2022-kennedy-discount-insulin",
+     "date": "2022-08-07",
+     "chamber": "Senate",
+     "what": "Voted no on the Kennedy amendment to the Inflation Reduction Act, which would have offered discounted insulin to low- and middle-income Americans. It was rejected 50-50.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 313, 117th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00313.htm"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "bioguide": "F000470",
    "name": "Michelle Fischbach",
    "party": "Republican",
@@ -3187,6 +4444,33 @@
       {
        "label": "Congress.gov H.R. 6833",
        "url": "https://www.congress.gov/bill/117th-congress/house-bill/6833"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bioguide": "S001203",
+   "name": "Tina Smith",
+   "party": "Democrat",
+   "state": "MN",
+   "chamber": "Senate",
+   "district": null,
+   "in_office": true,
+   "phone": "202-224-5641",
+   "contact_form": "https://www.smith.senate.gov/share-your-opinion/",
+   "url": "https://www.smith.senate.gov",
+   "office": "720 Hart Senate Office Building Washington DC 20510",
+   "actions": [
+    {
+     "id": "senate-2022-kennedy-discount-insulin",
+     "date": "2022-08-07",
+     "chamber": "Senate",
+     "what": "Voted no on the Kennedy amendment to the Inflation Reduction Act, which would have offered discounted insulin to low- and middle-income Americans. It was rejected 50-50.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 313, 117th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00313.htm"
       }
      ]
     }
@@ -3317,6 +4601,45 @@
    ]
   },
   {
+   "bioguide": "S001227",
+   "name": "Eric Schmitt",
+   "party": "Republican",
+   "state": "MO",
+   "chamber": "Senate",
+   "district": null,
+   "in_office": true,
+   "phone": "202-224-5721",
+   "contact_form": "https://www.schmitt.senate.gov/contact/",
+   "url": "https://www.schmitt.senate.gov",
+   "office": "404 Russell Senate Office Building Washington DC 20510",
+   "actions": [
+    {
+     "id": "senate-2026-sanders-most-favored-nation",
+     "date": "2026-04-23",
+     "chamber": "Senate",
+     "what": "Voted no on waiving budget rules for an amendment to cut U.S. prescription drug prices by matching what other rich countries pay (\"most favored nation\" pricing). It failed 49-49; it needed 60.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 101, 119th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00101.htm"
+      }
+     ]
+    },
+    {
+     "id": "senate-2025-sanders-half-price-drugs",
+     "date": "2025-07-01",
+     "chamber": "Senate",
+     "what": "Voted no on an amendment to cut the price of prescription drugs under Medicare in half. It was rejected 47-53.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 362, 119th Congress, session 1",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00362.htm"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "bioguide": "S001195",
    "name": "Jason Smith",
    "party": "Republican",
@@ -3342,6 +4665,33 @@
       {
        "label": "Congress.gov H.R. 6833",
        "url": "https://www.congress.gov/bill/117th-congress/house-bill/6833"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bioguide": "H001089",
+   "name": "Josh Hawley",
+   "party": "Republican",
+   "state": "MO",
+   "chamber": "Senate",
+   "district": null,
+   "in_office": true,
+   "phone": "202-224-6154",
+   "contact_form": "https://www.hawley.senate.gov/contact-senator-hawley",
+   "url": "https://www.hawley.senate.gov",
+   "office": "381 Russell Senate Office Building Washington DC 20510",
+   "actions": [
+    {
+     "id": "senate-2025-sanders-half-price-drugs",
+     "date": "2025-07-01",
+     "chamber": "Senate",
+     "what": "Voted no on an amendment to cut the price of prescription drugs under Medicare in half. It was rejected 47-53.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 362, 119th Congress, session 1",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00362.htm"
       }
      ]
     }
@@ -3406,6 +4756,45 @@
    ]
   },
   {
+   "bioguide": "H001079",
+   "name": "Cindy Hyde-Smith",
+   "party": "Republican",
+   "state": "MS",
+   "chamber": "Senate",
+   "district": null,
+   "in_office": true,
+   "phone": "202-224-5054",
+   "contact_form": "https://www.hydesmith.senate.gov/contact-senator",
+   "url": "https://www.hydesmith.senate.gov",
+   "office": "528 Hart Senate Office Building Washington DC 20510",
+   "actions": [
+    {
+     "id": "senate-2026-sanders-most-favored-nation",
+     "date": "2026-04-23",
+     "chamber": "Senate",
+     "what": "Voted no on waiving budget rules for an amendment to cut U.S. prescription drug prices by matching what other rich countries pay (\"most favored nation\" pricing). It failed 49-49; it needed 60.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 101, 119th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00101.htm"
+      }
+     ]
+    },
+    {
+     "id": "senate-2025-sanders-half-price-drugs",
+     "date": "2025-07-01",
+     "chamber": "Senate",
+     "what": "Voted no on an amendment to cut the price of prescription drugs under Medicare in half. It was rejected 47-53.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 362, 119th Congress, session 1",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00362.htm"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "bioguide": "G000591",
    "name": "Michael Guest",
    "party": "Republican",
@@ -3449,6 +4838,30 @@
    "url": "https://www.wicker.senate.gov",
    "office": "425 Russell Senate Office Building Washington DC 20510",
    "actions": [
+    {
+     "id": "senate-2026-sanders-most-favored-nation",
+     "date": "2026-04-23",
+     "chamber": "Senate",
+     "what": "Voted no on waiving budget rules for an amendment to cut U.S. prescription drug prices by matching what other rich countries pay (\"most favored nation\" pricing). It failed 49-49; it needed 60.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 101, 119th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00101.htm"
+      }
+     ]
+    },
+    {
+     "id": "senate-2025-sanders-half-price-drugs",
+     "date": "2025-07-01",
+     "chamber": "Senate",
+     "what": "Voted no on an amendment to cut the price of prescription drugs under Medicare in half. It was rejected 47-53.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 362, 119th Congress, session 1",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00362.htm"
+      }
+     ]
+    },
     {
      "id": "senate-2022-vote-314",
      "date": "2022-08-07",
@@ -3526,6 +4939,33 @@
    ]
   },
   {
+   "bioguide": "T000464",
+   "name": "Jon Tester",
+   "party": "Democrat",
+   "state": "MT",
+   "chamber": "Senate",
+   "district": null,
+   "in_office": false,
+   "phone": "",
+   "contact_form": "",
+   "url": "",
+   "office": "",
+   "actions": [
+    {
+     "id": "senate-2022-kennedy-discount-insulin",
+     "date": "2022-08-07",
+     "chamber": "Senate",
+     "what": "Voted no on the Kennedy amendment to the Inflation Reduction Act, which would have offered discounted insulin to low- and middle-income Americans. It was rejected 50-50.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 313, 117th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00313.htm"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "bioguide": "R000103",
    "name": "Matthew M. Rosendale, Sr.",
    "party": "Republican",
@@ -3570,6 +5010,30 @@
    "office": "320 Hart Senate Office Building Washington DC 20510",
    "actions": [
     {
+     "id": "senate-2026-sanders-most-favored-nation",
+     "date": "2026-04-23",
+     "chamber": "Senate",
+     "what": "Voted no on waiving budget rules for an amendment to cut U.S. prescription drug prices by matching what other rich countries pay (\"most favored nation\" pricing). It failed 49-49; it needed 60.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 101, 119th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00101.htm"
+      }
+     ]
+    },
+    {
+     "id": "senate-2025-sanders-half-price-drugs",
+     "date": "2025-07-01",
+     "chamber": "Senate",
+     "what": "Voted no on an amendment to cut the price of prescription drugs under Medicare in half. It was rejected 47-53.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 362, 119th Congress, session 1",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00362.htm"
+      }
+     ]
+    },
+    {
      "id": "senate-2022-vote-314",
      "date": "2022-08-07",
      "chamber": "Senate",
@@ -3578,6 +5042,45 @@
       {
        "label": "Senate roll call vote 314, 117th Congress",
        "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00314.htm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bioguide": "S001232",
+   "name": "Tim Sheehy",
+   "party": "Republican",
+   "state": "MT",
+   "chamber": "Senate",
+   "district": null,
+   "in_office": true,
+   "phone": "202-224-2644",
+   "contact_form": "https://www.sheehy.senate.gov/contact/",
+   "url": "https://www.sheehy.senate.gov",
+   "office": "124 Russell Senate Office Building Washington DC 20510",
+   "actions": [
+    {
+     "id": "senate-2026-sanders-most-favored-nation",
+     "date": "2026-04-23",
+     "chamber": "Senate",
+     "what": "Voted no on waiving budget rules for an amendment to cut U.S. prescription drug prices by matching what other rich countries pay (\"most favored nation\" pricing). It failed 49-49; it needed 60.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 101, 119th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00101.htm"
+      }
+     ]
+    },
+    {
+     "id": "senate-2025-sanders-half-price-drugs",
+     "date": "2025-07-01",
+     "chamber": "Senate",
+     "what": "Voted no on an amendment to cut the price of prescription drugs under Medicare in half. It was rejected 47-53.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 362, 119th Congress, session 1",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00362.htm"
       }
      ]
     }
@@ -3779,6 +5282,30 @@
    "office": "354 Russell Senate Office Building Washington DC 20510",
    "actions": [
     {
+     "id": "senate-2026-sanders-most-favored-nation",
+     "date": "2026-04-23",
+     "chamber": "Senate",
+     "what": "Voted no on waiving budget rules for an amendment to cut U.S. prescription drug prices by matching what other rich countries pay (\"most favored nation\" pricing). It failed 49-49; it needed 60.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 101, 119th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00101.htm"
+      }
+     ]
+    },
+    {
+     "id": "senate-2025-sanders-half-price-drugs",
+     "date": "2025-07-01",
+     "chamber": "Senate",
+     "what": "Voted no on an amendment to cut the price of prescription drugs under Medicare in half. It was rejected 47-53.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 362, 119th Congress, session 1",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00362.htm"
+      }
+     ]
+    },
+    {
      "id": "house-2022-affordable-insulin-now",
      "date": "2022-03-31",
      "chamber": "House",
@@ -3809,6 +5336,30 @@
    "url": "https://www.tillis.senate.gov",
    "office": "113 Dirksen Senate Office Building Washington DC 20510",
    "actions": [
+    {
+     "id": "senate-2026-sanders-most-favored-nation",
+     "date": "2026-04-23",
+     "chamber": "Senate",
+     "what": "Voted no on waiving budget rules for an amendment to cut U.S. prescription drug prices by matching what other rich countries pay (\"most favored nation\" pricing). It failed 49-49; it needed 60.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 101, 119th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00101.htm"
+      }
+     ]
+    },
+    {
+     "id": "senate-2025-sanders-half-price-drugs",
+     "date": "2025-07-01",
+     "chamber": "Senate",
+     "what": "Voted no on an amendment to cut the price of prescription drugs under Medicare in half. It was rejected 47-53.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 362, 119th Congress, session 1",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00362.htm"
+      }
+     ]
+    },
     {
      "id": "senate-2022-vote-314",
      "date": "2022-08-07",
@@ -3868,6 +5419,30 @@
    "office": "338 Russell Senate Office Building Washington DC 20510",
    "actions": [
     {
+     "id": "senate-2026-sanders-most-favored-nation",
+     "date": "2026-04-23",
+     "chamber": "Senate",
+     "what": "Voted no on waiving budget rules for an amendment to cut U.S. prescription drug prices by matching what other rich countries pay (\"most favored nation\" pricing). It failed 49-49; it needed 60.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 101, 119th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00101.htm"
+      }
+     ]
+    },
+    {
+     "id": "senate-2025-sanders-half-price-drugs",
+     "date": "2025-07-01",
+     "chamber": "Senate",
+     "what": "Voted no on an amendment to cut the price of prescription drugs under Medicare in half. It was rejected 47-53.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 362, 119th Congress, session 1",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00362.htm"
+      }
+     ]
+    },
+    {
      "id": "senate-2022-vote-314",
      "date": "2022-08-07",
      "chamber": "Senate",
@@ -3894,6 +5469,30 @@
    "url": "https://www.cramer.senate.gov",
    "office": "313 Hart Senate Office Building Washington DC 20510",
    "actions": [
+    {
+     "id": "senate-2026-sanders-most-favored-nation",
+     "date": "2026-04-23",
+     "chamber": "Senate",
+     "what": "Voted no on waiving budget rules for an amendment to cut U.S. prescription drug prices by matching what other rich countries pay (\"most favored nation\" pricing). It failed 49-49; it needed 60.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 101, 119th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00101.htm"
+      }
+     ]
+    },
+    {
+     "id": "senate-2025-sanders-half-price-drugs",
+     "date": "2025-07-01",
+     "chamber": "Senate",
+     "what": "Voted no on an amendment to cut the price of prescription drugs under Medicare in half. It was rejected 47-53.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 362, 119th Congress, session 1",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00362.htm"
+      }
+     ]
+    },
     {
      "id": "senate-2022-vote-314",
      "date": "2022-08-07",
@@ -3980,6 +5579,30 @@
    "office": "448 Russell Senate Office Building Washington DC 20510",
    "actions": [
     {
+     "id": "senate-2026-sanders-most-favored-nation",
+     "date": "2026-04-23",
+     "chamber": "Senate",
+     "what": "Voted no on waiving budget rules for an amendment to cut U.S. prescription drug prices by matching what other rich countries pay (\"most favored nation\" pricing). It failed 49-49; it needed 60.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 101, 119th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00101.htm"
+      }
+     ]
+    },
+    {
+     "id": "senate-2025-sanders-half-price-drugs",
+     "date": "2025-07-01",
+     "chamber": "Senate",
+     "what": "Voted no on an amendment to cut the price of prescription drugs under Medicare in half. It was rejected 47-53.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 362, 119th Congress, session 1",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00362.htm"
+      }
+     ]
+    },
+    {
      "id": "senate-2022-vote-314",
      "date": "2022-08-07",
      "chamber": "Senate",
@@ -3988,6 +5611,126 @@
       {
        "label": "Senate roll call vote 314, 117th Congress",
        "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00314.htm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bioguide": "R000618",
+   "name": "Pete Ricketts",
+   "party": "Republican",
+   "state": "NE",
+   "chamber": "Senate",
+   "district": null,
+   "in_office": true,
+   "phone": "202-224-4224",
+   "contact_form": "https://www.ricketts.senate.gov/contact/",
+   "url": "https://www.ricketts.senate.gov",
+   "office": "139 Russell Senate Office Building Washington DC 20510",
+   "actions": [
+    {
+     "id": "senate-2026-sanders-most-favored-nation",
+     "date": "2026-04-23",
+     "chamber": "Senate",
+     "what": "Voted no on waiving budget rules for an amendment to cut U.S. prescription drug prices by matching what other rich countries pay (\"most favored nation\" pricing). It failed 49-49; it needed 60.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 101, 119th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00101.htm"
+      }
+     ]
+    },
+    {
+     "id": "senate-2025-sanders-half-price-drugs",
+     "date": "2025-07-01",
+     "chamber": "Senate",
+     "what": "Voted no on an amendment to cut the price of prescription drugs under Medicare in half. It was rejected 47-53.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 362, 119th Congress, session 1",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00362.htm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bioguide": "S001181",
+   "name": "Jeanne Shaheen",
+   "party": "Democrat",
+   "state": "NH",
+   "chamber": "Senate",
+   "district": null,
+   "in_office": true,
+   "phone": "202-224-2841",
+   "contact_form": "https://www.shaheen.senate.gov/contact/contact-jeanne",
+   "url": "https://www.shaheen.senate.gov",
+   "office": "506 Hart Senate Office Building Washington DC 20510",
+   "actions": [
+    {
+     "id": "senate-2022-kennedy-discount-insulin",
+     "date": "2022-08-07",
+     "chamber": "Senate",
+     "what": "Voted no on the Kennedy amendment to the Inflation Reduction Act, which would have offered discounted insulin to low- and middle-income Americans. It was rejected 50-50.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 313, 117th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00313.htm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bioguide": "H001076",
+   "name": "Margaret Wood Hassan",
+   "party": "Democrat",
+   "state": "NH",
+   "chamber": "Senate",
+   "district": null,
+   "in_office": true,
+   "phone": "202-224-3324",
+   "contact_form": "https://www.hassan.senate.gov/content/contact-senator",
+   "url": "https://www.hassan.senate.gov",
+   "office": "324 Hart Senate Office Building Washington DC 20510",
+   "actions": [
+    {
+     "id": "senate-2022-kennedy-discount-insulin",
+     "date": "2022-08-07",
+     "chamber": "Senate",
+     "what": "Voted no on the Kennedy amendment to the Inflation Reduction Act, which would have offered discounted insulin to low- and middle-income Americans. It was rejected 50-50.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 313, 117th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00313.htm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bioguide": "B001288",
+   "name": "Cory A. Booker",
+   "party": "Democrat",
+   "state": "NJ",
+   "chamber": "Senate",
+   "district": null,
+   "in_office": true,
+   "phone": "202-224-3224",
+   "contact_form": "https://www.booker.senate.gov/?p=contact",
+   "url": "https://www.booker.senate.gov",
+   "office": "306 Hart Senate Office Building Washington DC 20510",
+   "actions": [
+    {
+     "id": "senate-2022-kennedy-discount-insulin",
+     "date": "2022-08-07",
+     "chamber": "Senate",
+     "what": "Voted no on the Kennedy amendment to the Inflation Reduction Act, which would have offered discounted insulin to low- and middle-income Americans. It was rejected 50-50.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 313, 117th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00313.htm"
       }
      ]
     }
@@ -4025,6 +5768,87 @@
    ]
   },
   {
+   "bioguide": "M000639",
+   "name": "Robert Menendez",
+   "party": "Democrat",
+   "state": "NJ",
+   "chamber": "Senate",
+   "district": null,
+   "in_office": false,
+   "phone": "",
+   "contact_form": "",
+   "url": "",
+   "office": "",
+   "actions": [
+    {
+     "id": "senate-2022-kennedy-discount-insulin",
+     "date": "2022-08-07",
+     "chamber": "Senate",
+     "what": "Voted no on the Kennedy amendment to the Inflation Reduction Act, which would have offered discounted insulin to low- and middle-income Americans. It was rejected 50-50.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 313, 117th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00313.htm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bioguide": "L000570",
+   "name": "Ben Ray Luján",
+   "party": "Democrat",
+   "state": "NM",
+   "chamber": "Senate",
+   "district": null,
+   "in_office": true,
+   "phone": "202-224-6621",
+   "contact_form": "https://www.lujan.senate.gov/contact/",
+   "url": "https://www.lujan.senate.gov",
+   "office": "498 Russell Senate Office Building Washington DC 20510",
+   "actions": [
+    {
+     "id": "senate-2022-kennedy-discount-insulin",
+     "date": "2022-08-07",
+     "chamber": "Senate",
+     "what": "Voted no on the Kennedy amendment to the Inflation Reduction Act, which would have offered discounted insulin to low- and middle-income Americans. It was rejected 50-50.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 313, 117th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00313.htm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bioguide": "H001046",
+   "name": "Martin Heinrich",
+   "party": "Democrat",
+   "state": "NM",
+   "chamber": "Senate",
+   "district": null,
+   "in_office": true,
+   "phone": "202-224-5521",
+   "contact_form": "https://www.heinrich.senate.gov/contact",
+   "url": "https://www.heinrich.senate.gov",
+   "office": "709 Hart Senate Office Building Washington DC 20510",
+   "actions": [
+    {
+     "id": "senate-2022-kennedy-discount-insulin",
+     "date": "2022-08-07",
+     "chamber": "Senate",
+     "what": "Voted no on the Kennedy amendment to the Inflation Reduction Act, which would have offered discounted insulin to low- and middle-income Americans. It was rejected 50-50.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 313, 117th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00313.htm"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "bioguide": "H001084",
    "name": "Yvette Herrell",
    "party": "Republican",
@@ -4050,6 +5874,60 @@
       {
        "label": "Congress.gov H.R. 6833",
        "url": "https://www.congress.gov/bill/117th-congress/house-bill/6833"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bioguide": "C001113",
+   "name": "Catherine Cortez Masto",
+   "party": "Democrat",
+   "state": "NV",
+   "chamber": "Senate",
+   "district": null,
+   "in_office": true,
+   "phone": "202-224-3542",
+   "contact_form": "https://www.cortezmasto.senate.gov/contact",
+   "url": "https://www.cortezmasto.senate.gov",
+   "office": "309 Hart Senate Office Building Washington DC 20510",
+   "actions": [
+    {
+     "id": "senate-2022-kennedy-discount-insulin",
+     "date": "2022-08-07",
+     "chamber": "Senate",
+     "what": "Voted no on the Kennedy amendment to the Inflation Reduction Act, which would have offered discounted insulin to low- and middle-income Americans. It was rejected 50-50.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 313, 117th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00313.htm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bioguide": "R000608",
+   "name": "Jacky Rosen",
+   "party": "Democrat",
+   "state": "NV",
+   "chamber": "Senate",
+   "district": null,
+   "in_office": true,
+   "phone": "202-224-6244",
+   "contact_form": "https://www.rosen.senate.gov/contact_jacky",
+   "url": "https://www.rosen.senate.gov",
+   "office": "713 Hart Senate Office Building Washington DC 20510",
+   "actions": [
+    {
+     "id": "senate-2022-kennedy-discount-insulin",
+     "date": "2022-08-07",
+     "chamber": "Senate",
+     "what": "Voted no on the Kennedy amendment to the Inflation Reduction Act, which would have offered discounted insulin to low- and middle-income Americans. It was rejected 50-50.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 313, 117th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00313.htm"
       }
      ]
     }
@@ -4112,6 +5990,33 @@
       {
        "label": "Congress.gov H.R. 6833",
        "url": "https://www.congress.gov/bill/117th-congress/house-bill/6833"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bioguide": "S000148",
+   "name": "Charles E. Schumer",
+   "party": "Democrat",
+   "state": "NY",
+   "chamber": "Senate",
+   "district": null,
+   "in_office": true,
+   "phone": "202-224-6542",
+   "contact_form": "https://www.schumer.senate.gov/contact/email-chuck",
+   "url": "https://www.schumer.senate.gov",
+   "office": "322 Hart Senate Office Building Washington DC 20510",
+   "actions": [
+    {
+     "id": "senate-2022-kennedy-discount-insulin",
+     "date": "2022-08-07",
+     "chamber": "Senate",
+     "what": "Voted no on the Kennedy amendment to the Inflation Reduction Act, which would have offered discounted insulin to low- and middle-income Americans. It was rejected 50-50.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 313, 117th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00313.htm"
       }
      ]
     }
@@ -4211,6 +6116,33 @@
    ]
   },
   {
+   "bioguide": "G000555",
+   "name": "Kirsten E. Gillibrand",
+   "party": "Democrat",
+   "state": "NY",
+   "chamber": "Senate",
+   "district": null,
+   "in_office": true,
+   "phone": "202-224-4451",
+   "contact_form": "https://www.gillibrand.senate.gov/contact/email-me",
+   "url": "https://www.gillibrand.senate.gov",
+   "office": "478 Russell Senate Office Building Washington DC 20510",
+   "actions": [
+    {
+     "id": "senate-2022-kennedy-discount-insulin",
+     "date": "2022-08-07",
+     "chamber": "Senate",
+     "what": "Voted no on the Kennedy amendment to the Inflation Reduction Act, which would have offered discounted insulin to low- and middle-income Americans. It was rejected 50-50.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 313, 117th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00313.htm"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "bioguide": "Z000017",
    "name": "Lee M. Zeldin",
    "party": "Republican",
@@ -4298,6 +6230,45 @@
       {
        "label": "Congress.gov H.R. 6833",
        "url": "https://www.congress.gov/bill/117th-congress/house-bill/6833"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bioguide": "M001242",
+   "name": "Bernie Moreno",
+   "party": "Republican",
+   "state": "OH",
+   "chamber": "Senate",
+   "district": null,
+   "in_office": true,
+   "phone": "202-224-2315",
+   "contact_form": "https://www.moreno.senate.gov/contact/",
+   "url": "https://www.moreno.senate.gov",
+   "office": "284 Russell Senate Office Building Washington DC 20510",
+   "actions": [
+    {
+     "id": "senate-2026-sanders-most-favored-nation",
+     "date": "2026-04-23",
+     "chamber": "Senate",
+     "what": "Voted no on waiving budget rules for an amendment to cut U.S. prescription drug prices by matching what other rich countries pay (\"most favored nation\" pricing). It failed 49-49; it needed 60.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 101, 119th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00101.htm"
+      }
+     ]
+    },
+    {
+     "id": "senate-2025-sanders-half-price-drugs",
+     "date": "2025-07-01",
+     "chamber": "Senate",
+     "what": "Voted no on an amendment to cut the price of prescription drugs under Medicare in half. It was rejected 47-53.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 362, 119th Congress, session 1",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00362.htm"
       }
      ]
     }
@@ -4459,6 +6430,45 @@
    ]
   },
   {
+   "bioguide": "H001104",
+   "name": "Jon Husted",
+   "party": "Republican",
+   "state": "OH",
+   "chamber": "Senate",
+   "district": null,
+   "in_office": false,
+   "phone": "",
+   "contact_form": "",
+   "url": "",
+   "office": "",
+   "actions": [
+    {
+     "id": "senate-2026-sanders-most-favored-nation",
+     "date": "2026-04-23",
+     "chamber": "Senate",
+     "what": "Voted no on waiving budget rules for an amendment to cut U.S. prescription drug prices by matching what other rich countries pay (\"most favored nation\" pricing). It failed 49-49; it needed 60.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 101, 119th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00101.htm"
+      }
+     ]
+    },
+    {
+     "id": "senate-2025-sanders-half-price-drugs",
+     "date": "2025-07-01",
+     "chamber": "Senate",
+     "what": "Voted no on an amendment to cut the price of prescription drugs under Medicare in half. It was rejected 47-53.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 362, 119th Congress, session 1",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00362.htm"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "bioguide": "T000463",
    "name": "Michael R. Turner",
    "party": "Republican",
@@ -4579,6 +6589,33 @@
    ]
   },
   {
+   "bioguide": "B000944",
+   "name": "Sherrod Brown",
+   "party": "Democrat",
+   "state": "OH",
+   "chamber": "Senate",
+   "district": null,
+   "in_office": true,
+   "phone": "",
+   "contact_form": "",
+   "url": "",
+   "office": "",
+   "actions": [
+    {
+     "id": "senate-2022-kennedy-discount-insulin",
+     "date": "2022-08-07",
+     "chamber": "Senate",
+     "what": "Voted no on the Kennedy amendment to the Inflation Reduction Act, which would have offered discounted insulin to low- and middle-income Americans. It was rejected 50-50.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 313, 117th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00313.htm"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "bioguide": "C000266",
    "name": "Steve Chabot",
    "party": "Republican",
@@ -4672,6 +6709,33 @@
    ]
   },
   {
+   "bioguide": "A000383",
+   "name": "Alan Armstrong",
+   "party": "Republican",
+   "state": "OK",
+   "chamber": "Senate",
+   "district": null,
+   "in_office": false,
+   "phone": "",
+   "contact_form": "",
+   "url": "",
+   "office": "",
+   "actions": [
+    {
+     "id": "senate-2026-sanders-most-favored-nation",
+     "date": "2026-04-23",
+     "chamber": "Senate",
+     "what": "Voted no on waiving budget rules for an amendment to cut U.S. prescription drug prices by matching what other rich countries pay (\"most favored nation\" pricing). It failed 49-49; it needed 60.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 101, 119th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00101.htm"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "bioguide": "L000491",
    "name": "Frank D. Lucas",
    "party": "Republican",
@@ -4715,6 +6779,30 @@
    "url": "https://www.lankford.senate.gov",
    "office": "731 Hart Senate Office Building Washington DC 20510",
    "actions": [
+    {
+     "id": "senate-2026-sanders-most-favored-nation",
+     "date": "2026-04-23",
+     "chamber": "Senate",
+     "what": "Voted no on waiving budget rules for an amendment to cut U.S. prescription drug prices by matching what other rich countries pay (\"most favored nation\" pricing). It failed 49-49; it needed 60.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 101, 119th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00101.htm"
+      }
+     ]
+    },
+    {
+     "id": "senate-2025-sanders-half-price-drugs",
+     "date": "2025-07-01",
+     "chamber": "Senate",
+     "what": "Voted no on an amendment to cut the price of prescription drugs under Medicare in half. It was rejected 47-53.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 362, 119th Congress, session 1",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00362.htm"
+      }
+     ]
+    },
     {
      "id": "senate-2022-vote-314",
      "date": "2022-08-07",
@@ -4800,6 +6888,18 @@
    "url": "",
    "office": "",
    "actions": [
+    {
+     "id": "senate-2025-sanders-half-price-drugs",
+     "date": "2025-07-01",
+     "chamber": "Senate",
+     "what": "Voted no on an amendment to cut the price of prescription drugs under Medicare in half. It was rejected 47-53.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 362, 119th Congress, session 1",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00362.htm"
+      }
+     ]
+    },
     {
      "id": "house-2022-affordable-insulin-now",
      "date": "2022-03-31",
@@ -4906,6 +7006,99 @@
       {
        "label": "Congress.gov H.R. 6833",
        "url": "https://www.congress.gov/bill/117th-congress/house-bill/6833"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bioguide": "M001176",
+   "name": "Jeff Merkley",
+   "party": "Democrat",
+   "state": "OR",
+   "chamber": "Senate",
+   "district": null,
+   "in_office": true,
+   "phone": "202-224-3753",
+   "contact_form": "https://www.merkley.senate.gov/contact/",
+   "url": "https://www.merkley.senate.gov",
+   "office": "531 Hart Senate Office Building Washington DC 20510",
+   "actions": [
+    {
+     "id": "senate-2022-kennedy-discount-insulin",
+     "date": "2022-08-07",
+     "chamber": "Senate",
+     "what": "Voted no on the Kennedy amendment to the Inflation Reduction Act, which would have offered discounted insulin to low- and middle-income Americans. It was rejected 50-50.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 313, 117th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00313.htm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bioguide": "W000779",
+   "name": "Ron Wyden",
+   "party": "Democrat",
+   "state": "OR",
+   "chamber": "Senate",
+   "district": null,
+   "in_office": true,
+   "phone": "202-224-5244",
+   "contact_form": "https://www.wyden.senate.gov/contact/",
+   "url": "https://www.wyden.senate.gov",
+   "office": "221 Dirksen Senate Office Building Washington DC 20510",
+   "actions": [
+    {
+     "id": "senate-2022-kennedy-discount-insulin",
+     "date": "2022-08-07",
+     "chamber": "Senate",
+     "what": "Voted no on the Kennedy amendment to the Inflation Reduction Act, which would have offered discounted insulin to low- and middle-income Americans. It was rejected 50-50.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 313, 117th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00313.htm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bioguide": "M001243",
+   "name": "David McCormick",
+   "party": "Republican",
+   "state": "PA",
+   "chamber": "Senate",
+   "district": null,
+   "in_office": true,
+   "phone": "202-224-6324",
+   "contact_form": "https://www.mccormick.senate.gov/contact/",
+   "url": "https://mccormick.senate.gov",
+   "office": "702 Hart Senate Office Building Washington DC 20510",
+   "actions": [
+    {
+     "id": "senate-2026-sanders-most-favored-nation",
+     "date": "2026-04-23",
+     "chamber": "Senate",
+     "what": "Voted no on waiving budget rules for an amendment to cut U.S. prescription drug prices by matching what other rich countries pay (\"most favored nation\" pricing). It failed 49-49; it needed 60.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 101, 119th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00101.htm"
+      }
+     ]
+    },
+    {
+     "id": "senate-2025-sanders-half-price-drugs",
+     "date": "2025-07-01",
+     "chamber": "Senate",
+     "what": "Voted no on an amendment to cut the price of prescription drugs under Medicare in half. It was rejected 47-53.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 362, 119th Congress, session 1",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00362.htm"
       }
      ]
     }
@@ -5125,6 +7318,33 @@
    ]
   },
   {
+   "bioguide": "C001070",
+   "name": "Robert P. Casey, Jr.",
+   "party": "Democrat",
+   "state": "PA",
+   "chamber": "Senate",
+   "district": null,
+   "in_office": false,
+   "phone": "",
+   "contact_form": "",
+   "url": "",
+   "office": "",
+   "actions": [
+    {
+     "id": "senate-2022-kennedy-discount-insulin",
+     "date": "2022-08-07",
+     "chamber": "Senate",
+     "what": "Voted no on the Kennedy amendment to the Inflation Reduction Act, which would have offered discounted insulin to low- and middle-income Americans. It was rejected 50-50.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 313, 117th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00313.htm"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "bioguide": "P000605",
    "name": "Scott Perry",
    "party": "Republican",
@@ -5150,6 +7370,60 @@
       {
        "label": "Congress.gov H.R. 6833",
        "url": "https://www.congress.gov/bill/117th-congress/house-bill/6833"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bioguide": "R000122",
+   "name": "Jack Reed",
+   "party": "Democrat",
+   "state": "RI",
+   "chamber": "Senate",
+   "district": null,
+   "in_office": true,
+   "phone": "202-224-4642",
+   "contact_form": "https://www.reed.senate.gov/contact/",
+   "url": "https://www.reed.senate.gov",
+   "office": "728 Hart Senate Office Building Washington DC 20510",
+   "actions": [
+    {
+     "id": "senate-2022-kennedy-discount-insulin",
+     "date": "2022-08-07",
+     "chamber": "Senate",
+     "what": "Voted no on the Kennedy amendment to the Inflation Reduction Act, which would have offered discounted insulin to low- and middle-income Americans. It was rejected 50-50.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 313, 117th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00313.htm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bioguide": "W000802",
+   "name": "Sheldon Whitehouse",
+   "party": "Democrat",
+   "state": "RI",
+   "chamber": "Senate",
+   "district": null,
+   "in_office": true,
+   "phone": "202-224-2921",
+   "contact_form": "https://www.whitehouse.senate.gov/contact/email-sheldon",
+   "url": "https://www.whitehouse.senate.gov",
+   "office": "530 Hart Senate Office Building Washington DC 20510",
+   "actions": [
+    {
+     "id": "senate-2022-kennedy-discount-insulin",
+     "date": "2022-08-07",
+     "chamber": "Senate",
+     "what": "Voted no on the Kennedy amendment to the Inflation Reduction Act, which would have offered discounted insulin to low- and middle-income Americans. It was rejected 50-50.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 313, 117th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00313.htm"
       }
      ]
     }
@@ -5230,6 +7504,30 @@
    "url": "",
    "office": "",
    "actions": [
+    {
+     "id": "senate-2026-sanders-most-favored-nation",
+     "date": "2026-04-23",
+     "chamber": "Senate",
+     "what": "Voted no on waiving budget rules for an amendment to cut U.S. prescription drug prices by matching what other rich countries pay (\"most favored nation\" pricing). It failed 49-49; it needed 60.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 101, 119th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00101.htm"
+      }
+     ]
+    },
+    {
+     "id": "senate-2025-sanders-half-price-drugs",
+     "date": "2025-07-01",
+     "chamber": "Senate",
+     "what": "Voted no on an amendment to cut the price of prescription drugs under Medicare in half. It was rejected 47-53.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 362, 119th Congress, session 1",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00362.htm"
+      }
+     ]
+    },
     {
      "id": "senate-2022-vote-314",
      "date": "2022-08-07",
@@ -5319,6 +7617,30 @@
    "url": "https://www.scott.senate.gov",
    "office": "104 Hart Senate Office Building Washington DC 20510",
    "actions": [
+    {
+     "id": "senate-2026-sanders-most-favored-nation",
+     "date": "2026-04-23",
+     "chamber": "Senate",
+     "what": "Voted no on waiving budget rules for an amendment to cut U.S. prescription drug prices by matching what other rich countries pay (\"most favored nation\" pricing). It failed 49-49; it needed 60.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 101, 119th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00101.htm"
+      }
+     ]
+    },
+    {
+     "id": "senate-2025-sanders-half-price-drugs",
+     "date": "2025-07-01",
+     "chamber": "Senate",
+     "what": "Voted no on an amendment to cut the price of prescription drugs under Medicare in half. It was rejected 47-53.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 362, 119th Congress, session 1",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00362.htm"
+      }
+     ]
+    },
     {
      "id": "senate-2022-vote-314",
      "date": "2022-08-07",
@@ -5440,6 +7762,30 @@
    "office": "511 Dirksen Senate Office Building Washington DC 20510",
    "actions": [
     {
+     "id": "senate-2026-sanders-most-favored-nation",
+     "date": "2026-04-23",
+     "chamber": "Senate",
+     "what": "Voted no on waiving budget rules for an amendment to cut U.S. prescription drug prices by matching what other rich countries pay (\"most favored nation\" pricing). It failed 49-49; it needed 60.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 101, 119th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00101.htm"
+      }
+     ]
+    },
+    {
+     "id": "senate-2025-sanders-half-price-drugs",
+     "date": "2025-07-01",
+     "chamber": "Senate",
+     "what": "Voted no on an amendment to cut the price of prescription drugs under Medicare in half. It was rejected 47-53.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 362, 119th Congress, session 1",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00362.htm"
+      }
+     ]
+    },
+    {
      "id": "senate-2022-vote-314",
      "date": "2022-08-07",
      "chamber": "Senate",
@@ -5467,6 +7813,30 @@
    "office": "716 Hart Senate Office Building Washington DC 20510",
    "actions": [
     {
+     "id": "senate-2026-sanders-most-favored-nation",
+     "date": "2026-04-23",
+     "chamber": "Senate",
+     "what": "Voted no on waiving budget rules for an amendment to cut U.S. prescription drug prices by matching what other rich countries pay (\"most favored nation\" pricing). It failed 49-49; it needed 60.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 101, 119th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00101.htm"
+      }
+     ]
+    },
+    {
+     "id": "senate-2025-sanders-half-price-drugs",
+     "date": "2025-07-01",
+     "chamber": "Senate",
+     "what": "Voted no on an amendment to cut the price of prescription drugs under Medicare in half. It was rejected 47-53.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 362, 119th Congress, session 1",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00362.htm"
+      }
+     ]
+    },
+    {
      "id": "senate-2022-vote-314",
      "date": "2022-08-07",
      "chamber": "Senate",
@@ -5493,6 +7863,30 @@
    "url": "https://www.hagerty.senate.gov",
    "office": "251 Russell Senate Office Building Washington DC 20510",
    "actions": [
+    {
+     "id": "senate-2026-sanders-most-favored-nation",
+     "date": "2026-04-23",
+     "chamber": "Senate",
+     "what": "Voted no on waiving budget rules for an amendment to cut U.S. prescription drug prices by matching what other rich countries pay (\"most favored nation\" pricing). It failed 49-49; it needed 60.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 101, 119th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00101.htm"
+      }
+     ]
+    },
+    {
+     "id": "senate-2025-sanders-half-price-drugs",
+     "date": "2025-07-01",
+     "chamber": "Senate",
+     "what": "Voted no on an amendment to cut the price of prescription drugs under Medicare in half. It was rejected 47-53.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 362, 119th Congress, session 1",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00362.htm"
+      }
+     ]
+    },
     {
      "id": "senate-2022-vote-314",
      "date": "2022-08-07",
@@ -5675,6 +8069,30 @@
    "url": "https://www.blackburn.senate.gov",
    "office": "357 Dirksen Senate Office Building Washington DC 20510",
    "actions": [
+    {
+     "id": "senate-2026-sanders-most-favored-nation",
+     "date": "2026-04-23",
+     "chamber": "Senate",
+     "what": "Voted no on waiving budget rules for an amendment to cut U.S. prescription drug prices by matching what other rich countries pay (\"most favored nation\" pricing). It failed 49-49; it needed 60.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 101, 119th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00101.htm"
+      }
+     ]
+    },
+    {
+     "id": "senate-2025-sanders-half-price-drugs",
+     "date": "2025-07-01",
+     "chamber": "Senate",
+     "what": "Voted no on an amendment to cut the price of prescription drugs under Medicare in half. It was rejected 47-53.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 362, 119th Congress, session 1",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00362.htm"
+      }
+     ]
+    },
     {
      "id": "senate-2022-vote-314",
      "date": "2022-08-07",
@@ -5981,6 +8399,30 @@
    "url": "https://www.cornyn.senate.gov",
    "office": "517 Hart Senate Office Building Washington DC 20510",
    "actions": [
+    {
+     "id": "senate-2026-sanders-most-favored-nation",
+     "date": "2026-04-23",
+     "chamber": "Senate",
+     "what": "Voted no on waiving budget rules for an amendment to cut U.S. prescription drug prices by matching what other rich countries pay (\"most favored nation\" pricing). It failed 49-49; it needed 60.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 101, 119th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00101.htm"
+      }
+     ]
+    },
+    {
+     "id": "senate-2025-sanders-half-price-drugs",
+     "date": "2025-07-01",
+     "chamber": "Senate",
+     "what": "Voted no on an amendment to cut the price of prescription drugs under Medicare in half. It was rejected 47-53.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 362, 119th Congress, session 1",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00362.htm"
+      }
+     ]
+    },
     {
      "id": "senate-2022-vote-314",
      "date": "2022-08-07",
@@ -6381,6 +8823,30 @@
    "office": "167 Russell Senate Office Building Washington DC 20510",
    "actions": [
     {
+     "id": "senate-2026-sanders-most-favored-nation",
+     "date": "2026-04-23",
+     "chamber": "Senate",
+     "what": "Voted no on waiving budget rules for an amendment to cut U.S. prescription drug prices by matching what other rich countries pay (\"most favored nation\" pricing). It failed 49-49; it needed 60.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 101, 119th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00101.htm"
+      }
+     ]
+    },
+    {
+     "id": "senate-2025-sanders-half-price-drugs",
+     "date": "2025-07-01",
+     "chamber": "Senate",
+     "what": "Voted no on an amendment to cut the price of prescription drugs under Medicare in half. It was rejected 47-53.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 362, 119th Congress, session 1",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00362.htm"
+      }
+     ]
+    },
+    {
      "id": "senate-2022-vote-314",
      "date": "2022-08-07",
      "chamber": "Senate",
@@ -6594,6 +9060,30 @@
    "office": "502 Hart Senate Office Building Washington DC 20510",
    "actions": [
     {
+     "id": "senate-2026-sanders-most-favored-nation",
+     "date": "2026-04-23",
+     "chamber": "Senate",
+     "what": "Voted no on waiving budget rules for an amendment to cut U.S. prescription drug prices by matching what other rich countries pay (\"most favored nation\" pricing). It failed 49-49; it needed 60.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 101, 119th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00101.htm"
+      }
+     ]
+    },
+    {
+     "id": "senate-2025-sanders-half-price-drugs",
+     "date": "2025-07-01",
+     "chamber": "Senate",
+     "what": "Voted no on an amendment to cut the price of prescription drugs under Medicare in half. It was rejected 47-53.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 362, 119th Congress, session 1",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00362.htm"
+      }
+     ]
+    },
+    {
      "id": "house-2022-affordable-insulin-now",
      "date": "2022-03-31",
      "chamber": "House",
@@ -6624,6 +9114,30 @@
    "url": "https://www.lee.senate.gov",
    "office": "363 Russell Senate Office Building Washington DC 20510",
    "actions": [
+    {
+     "id": "senate-2026-sanders-most-favored-nation",
+     "date": "2026-04-23",
+     "chamber": "Senate",
+     "what": "Voted no on waiving budget rules for an amendment to cut U.S. prescription drug prices by matching what other rich countries pay (\"most favored nation\" pricing). It failed 49-49; it needed 60.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 101, 119th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00101.htm"
+      }
+     ]
+    },
+    {
+     "id": "senate-2025-sanders-half-price-drugs",
+     "date": "2025-07-01",
+     "chamber": "Senate",
+     "what": "Voted no on an amendment to cut the price of prescription drugs under Medicare in half. It was rejected 47-53.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 362, 119th Congress, session 1",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00362.htm"
+      }
+     ]
+    },
     {
      "id": "senate-2022-vote-314",
      "date": "2022-08-07",
@@ -6759,6 +9273,33 @@
    ]
   },
   {
+   "bioguide": "W000805",
+   "name": "Mark R. Warner",
+   "party": "Democrat",
+   "state": "VA",
+   "chamber": "Senate",
+   "district": null,
+   "in_office": true,
+   "phone": "202-224-2023",
+   "contact_form": "https://www.warner.senate.gov/public/index.cfm?p=Contact",
+   "url": "https://www.warner.senate.gov",
+   "office": "703 Hart Senate Office Building Washington DC 20510",
+   "actions": [
+    {
+     "id": "senate-2022-kennedy-discount-insulin",
+     "date": "2022-08-07",
+     "chamber": "Senate",
+     "what": "Voted no on the Kennedy amendment to the Inflation Reduction Act, which would have offered discounted insulin to low- and middle-income Americans. It was rejected 50-50.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 313, 117th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00313.htm"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "bioguide": "W000804",
    "name": "Robert J. Wittman",
    "party": "Republican",
@@ -6784,6 +9325,87 @@
       {
        "label": "Congress.gov H.R. 6833",
        "url": "https://www.congress.gov/bill/117th-congress/house-bill/6833"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bioguide": "K000384",
+   "name": "Tim Kaine",
+   "party": "Democrat",
+   "state": "VA",
+   "chamber": "Senate",
+   "district": null,
+   "in_office": true,
+   "phone": "202-224-4024",
+   "contact_form": "https://www.kaine.senate.gov/contact",
+   "url": "https://www.kaine.senate.gov",
+   "office": "231 Russell Senate Office Building Washington DC 20510",
+   "actions": [
+    {
+     "id": "senate-2022-kennedy-discount-insulin",
+     "date": "2022-08-07",
+     "chamber": "Senate",
+     "what": "Voted no on the Kennedy amendment to the Inflation Reduction Act, which would have offered discounted insulin to low- and middle-income Americans. It was rejected 50-50.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 313, 117th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00313.htm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bioguide": "S000033",
+   "name": "Bernard Sanders",
+   "party": "Independent",
+   "state": "VT",
+   "chamber": "Senate",
+   "district": null,
+   "in_office": true,
+   "phone": "202-224-5141",
+   "contact_form": "https://www.sanders.senate.gov/contact/",
+   "url": "https://www.sanders.senate.gov",
+   "office": "332 Dirksen Senate Office Building Washington DC 20510",
+   "actions": [
+    {
+     "id": "senate-2022-kennedy-discount-insulin",
+     "date": "2022-08-07",
+     "chamber": "Senate",
+     "what": "Voted no on the Kennedy amendment to the Inflation Reduction Act, which would have offered discounted insulin to low- and middle-income Americans. It was rejected 50-50.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 313, 117th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00313.htm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bioguide": "L000174",
+   "name": "Patrick J. Leahy",
+   "party": "Democrat",
+   "state": "VT",
+   "chamber": "Senate",
+   "district": null,
+   "in_office": false,
+   "phone": "",
+   "contact_form": "",
+   "url": "",
+   "office": "",
+   "actions": [
+    {
+     "id": "senate-2022-kennedy-discount-insulin",
+     "date": "2022-08-07",
+     "chamber": "Senate",
+     "what": "Voted no on the Kennedy amendment to the Inflation Reduction Act, which would have offered discounted insulin to low- and middle-income Americans. It was rejected 50-50.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 313, 117th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00313.htm"
       }
      ]
     }
@@ -6846,6 +9468,60 @@
       {
        "label": "Congress.gov H.R. 6833",
        "url": "https://www.congress.gov/bill/117th-congress/house-bill/6833"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bioguide": "C000127",
+   "name": "Maria Cantwell",
+   "party": "Democrat",
+   "state": "WA",
+   "chamber": "Senate",
+   "district": null,
+   "in_office": true,
+   "phone": "202-224-3441",
+   "contact_form": "https://www.cantwell.senate.gov/public/index.cfm/email-maria",
+   "url": "https://www.cantwell.senate.gov",
+   "office": "511 Hart Senate Office Building Washington DC 20510",
+   "actions": [
+    {
+     "id": "senate-2022-kennedy-discount-insulin",
+     "date": "2022-08-07",
+     "chamber": "Senate",
+     "what": "Voted no on the Kennedy amendment to the Inflation Reduction Act, which would have offered discounted insulin to low- and middle-income Americans. It was rejected 50-50.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 313, 117th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00313.htm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bioguide": "M001111",
+   "name": "Patty Murray",
+   "party": "Democrat",
+   "state": "WA",
+   "chamber": "Senate",
+   "district": null,
+   "in_office": true,
+   "phone": "202-224-2621",
+   "contact_form": "https://www.murray.senate.gov/write-to-patty/",
+   "url": "https://www.murray.senate.gov",
+   "office": "154 Russell Senate Office Building Washington DC 20510",
+   "actions": [
+    {
+     "id": "senate-2022-kennedy-discount-insulin",
+     "date": "2022-08-07",
+     "chamber": "Senate",
+     "what": "Voted no on the Kennedy amendment to the Inflation Reduction Act, which would have offered discounted insulin to low- and middle-income Americans. It was rejected 50-50.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 313, 117th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00313.htm"
       }
      ]
     }
@@ -6958,6 +9634,30 @@
    "office": "328 Hart Senate Office Building Washington DC 20510",
    "actions": [
     {
+     "id": "senate-2026-sanders-most-favored-nation",
+     "date": "2026-04-23",
+     "chamber": "Senate",
+     "what": "Voted no on waiving budget rules for an amendment to cut U.S. prescription drug prices by matching what other rich countries pay (\"most favored nation\" pricing). It failed 49-49; it needed 60.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 101, 119th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00101.htm"
+      }
+     ]
+    },
+    {
+     "id": "senate-2025-sanders-half-price-drugs",
+     "date": "2025-07-01",
+     "chamber": "Senate",
+     "what": "Voted no on an amendment to cut the price of prescription drugs under Medicare in half. It was rejected 47-53.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 362, 119th Congress, session 1",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00362.htm"
+      }
+     ]
+    },
+    {
      "id": "senate-2022-vote-314",
      "date": "2022-08-07",
      "chamber": "Senate",
@@ -6997,6 +9697,33 @@
       {
        "label": "Congress.gov H.R. 6833",
        "url": "https://www.congress.gov/bill/117th-congress/house-bill/6833"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bioguide": "B001230",
+   "name": "Tammy Baldwin",
+   "party": "Democrat",
+   "state": "WI",
+   "chamber": "Senate",
+   "district": null,
+   "in_office": true,
+   "phone": "202-224-5653",
+   "contact_form": "https://www.baldwin.senate.gov/feedback",
+   "url": "https://www.baldwin.senate.gov",
+   "office": "141 Hart Senate Office Building Washington DC 20510",
+   "actions": [
+    {
+     "id": "senate-2022-kennedy-discount-insulin",
+     "date": "2022-08-07",
+     "chamber": "Senate",
+     "what": "Voted no on the Kennedy amendment to the Inflation Reduction Act, which would have offered discounted insulin to low- and middle-income Americans. It was rejected 50-50.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 313, 117th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00313.htm"
       }
      ]
     }
@@ -7127,6 +9854,72 @@
    ]
   },
   {
+   "bioguide": "J000312",
+   "name": "James C. Justice",
+   "party": "Republican",
+   "state": "WV",
+   "chamber": "Senate",
+   "district": null,
+   "in_office": true,
+   "phone": "202-224-3954",
+   "contact_form": "https://www.justice.senate.gov/contact/",
+   "url": "https://www.justice.senate.gov",
+   "office": "509 Hart Senate Office Building Washington DC 20510",
+   "actions": [
+    {
+     "id": "senate-2026-sanders-most-favored-nation",
+     "date": "2026-04-23",
+     "chamber": "Senate",
+     "what": "Voted no on waiving budget rules for an amendment to cut U.S. prescription drug prices by matching what other rich countries pay (\"most favored nation\" pricing). It failed 49-49; it needed 60.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 101, 119th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00101.htm"
+      }
+     ]
+    },
+    {
+     "id": "senate-2025-sanders-half-price-drugs",
+     "date": "2025-07-01",
+     "chamber": "Senate",
+     "what": "Voted no on an amendment to cut the price of prescription drugs under Medicare in half. It was rejected 47-53.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 362, 119th Congress, session 1",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00362.htm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bioguide": "M001183",
+   "name": "Joe Manchin, III",
+   "party": "Independent",
+   "state": "WV",
+   "chamber": "Senate",
+   "district": null,
+   "in_office": false,
+   "phone": "",
+   "contact_form": "",
+   "url": "",
+   "office": "",
+   "actions": [
+    {
+     "id": "senate-2022-kennedy-discount-insulin",
+     "date": "2022-08-07",
+     "chamber": "Senate",
+     "what": "Voted no on the Kennedy amendment to the Inflation Reduction Act, which would have offered discounted insulin to low- and middle-income Americans. It was rejected 50-50.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 313, 117th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00313.htm"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "bioguide": "C001047",
    "name": "Shelley Moore Capito",
    "party": "Republican",
@@ -7139,6 +9932,30 @@
    "url": "https://www.capito.senate.gov",
    "office": "170 Russell Senate Office Building Washington DC 20510",
    "actions": [
+    {
+     "id": "senate-2026-sanders-most-favored-nation",
+     "date": "2026-04-23",
+     "chamber": "Senate",
+     "what": "Voted no on waiving budget rules for an amendment to cut U.S. prescription drug prices by matching what other rich countries pay (\"most favored nation\" pricing). It failed 49-49; it needed 60.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 101, 119th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00101.htm"
+      }
+     ]
+    },
+    {
+     "id": "senate-2025-sanders-half-price-drugs",
+     "date": "2025-07-01",
+     "chamber": "Senate",
+     "what": "Voted no on an amendment to cut the price of prescription drugs under Medicare in half. It was rejected 47-53.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 362, 119th Congress, session 1",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00362.htm"
+      }
+     ]
+    },
     {
      "id": "senate-2022-vote-314",
      "date": "2022-08-07",
@@ -7167,6 +9984,30 @@
    "office": "127A Russell Senate Office Building Washington DC 20510",
    "actions": [
     {
+     "id": "senate-2026-sanders-most-favored-nation",
+     "date": "2026-04-23",
+     "chamber": "Senate",
+     "what": "Voted no on waiving budget rules for an amendment to cut U.S. prescription drug prices by matching what other rich countries pay (\"most favored nation\" pricing). It failed 49-49; it needed 60.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 101, 119th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00101.htm"
+      }
+     ]
+    },
+    {
+     "id": "senate-2025-sanders-half-price-drugs",
+     "date": "2025-07-01",
+     "chamber": "Senate",
+     "what": "Voted no on an amendment to cut the price of prescription drugs under Medicare in half. It was rejected 47-53.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 362, 119th Congress, session 1",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00362.htm"
+      }
+     ]
+    },
+    {
      "id": "senate-2022-vote-314",
      "date": "2022-08-07",
      "chamber": "Senate",
@@ -7193,6 +10034,30 @@
    "url": "https://www.barrasso.senate.gov",
    "office": "307 Dirksen Senate Office Building Washington DC 20510",
    "actions": [
+    {
+     "id": "senate-2026-sanders-most-favored-nation",
+     "date": "2026-04-23",
+     "chamber": "Senate",
+     "what": "Voted no on waiving budget rules for an amendment to cut U.S. prescription drug prices by matching what other rich countries pay (\"most favored nation\" pricing). It failed 49-49; it needed 60.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 101, 119th Congress, session 2",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00101.htm"
+      }
+     ]
+    },
+    {
+     "id": "senate-2025-sanders-half-price-drugs",
+     "date": "2025-07-01",
+     "chamber": "Senate",
+     "what": "Voted no on an amendment to cut the price of prescription drugs under Medicare in half. It was rejected 47-53.",
+     "sources": [
+      {
+       "label": "Senate roll call vote 362, 119th Congress, session 1",
+       "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00362.htm"
+      }
+     ]
+    },
     {
      "id": "senate-2022-vote-314",
      "date": "2022-08-07",

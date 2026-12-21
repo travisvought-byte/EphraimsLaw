@@ -36,10 +36,16 @@ actions.append({'id':'senate-2026-insulin-act-objection','date':'2026-12-18','ch
  'members':['P000603']})
 # extra actions from research
 if os.path.exists(f'{R}/actions.json'):
+    TEXT={
+     'senate-2022-kennedy-discount-insulin':'Voted no on the Kennedy amendment to the Inflation Reduction Act, which would have offered discounted insulin to low- and middle-income Americans. It was rejected 50-50.',
+     'senate-2025-sanders-half-price-drugs':'Voted no on an amendment to cut the price of prescription drugs under Medicare in half. It was rejected 47-53.',
+     'senate-2026-sanders-most-favored-nation':'Voted no on waiving budget rules for an amendment to cut U.S. prescription drug prices by matching what other rich countries pay ("most favored nation" pricing). It failed 49-49; it needed 60.'}
     for a in json.load(open(f'{R}/actions.json')).get('actions',[]):
+        if a['id'] not in TEXT: continue
         ids=[m.get('bioguide') for m in a.get('members',[]) if m.get('bioguide')]
-        if ids and a.get('sources'):
-            actions.append({'id':a['id'],'date':a['date'],'chamber':a.get('chamber',''),'what':a['what'],'sources':a['sources'],'members':ids})
+        srcs=[s for s in a.get('sources',[]) if str(s.get('url','')).startswith('http')]
+        if ids and srcs:
+            actions.append({'id':a['id'],'date':a['date'],'chamber':a.get('chamber','Senate'),'what':TEXT[a['id']],'sources':srcs,'members':ids})
 people={}
 missing=[]
 for a in actions:
