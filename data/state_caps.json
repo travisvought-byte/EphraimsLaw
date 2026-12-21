@@ -31,17 +31,22 @@
   },
   {
    "state": "Colorado",
-   "cap": "$100 per 30-day supply (all insulin combined)",
+   "cap": "$100 per 30-day supply of insulin",
    "covers": "State-regulated commercial health plans (fully insured). Does not reach self-funded employer (ERISA) plans. Some states also cover state employee plans;",
-   "law": "HB19-1216 (2019)",
+   "law": "HB19-1216, Reduce Insulin Prices",
    "emergency_supply": "",
    "sources": [
+    {
+     "label": "Colorado General Assembly, HB19-1216",
+     "url": "https://leg.colorado.gov/bills/HB19-1216"
+    },
     {
      "label": "American Diabetes Association state copay cap list (secondary, not official)",
      "url": "https://diabetes.org/tools-resources/affordable-insulin/state-insulin-copay-caps"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "effective": "2020-01-01 (session law effective 2019-08-02, ch. 248)"
   },
   {
    "state": "Connecticut",
@@ -320,11 +325,15 @@
   },
   {
    "state": "Oregon",
-   "cap": "$35 per 30-day supply; $105 per 90-day supply",
+   "cap": "$35 cost sharing for insulin under a health benefit plan",
    "covers": "State-regulated commercial health plans (fully insured). Does not reach self-funded employer (ERISA) plans. Some states also cover state employee plans;",
-   "law": "SB 1508 (2024)",
+   "law": "SB 1508 (2024), Oregon Laws 2024 ch. 18",
    "emergency_supply": "",
    "sources": [
+    {
+     "label": "Oregon Legislature OLIS, SB 1508 (2024)",
+     "url": "https://olis.oregonlegislature.gov/liz/2024R1/Measures/Overview/SB1508"
+    },
     {
      "label": "American Diabetes Association state copay cap list (secondary, not official)",
      "url": "https://diabetes.org/tools-resources/affordable-insulin/state-insulin-copay-caps"
@@ -348,17 +357,22 @@
   },
   {
    "state": "Texas",
-   "cap": "$25 per 30-day supply",
+   "cap": "$25 per prescription for a 30-day supply, regardless of amount or type of insulin",
    "covers": "State-regulated commercial health plans (fully insured). Does not reach self-funded employer (ERISA) plans. Some states also cover state employee plans;",
-   "law": "SB 827 (87th Legislature, 2021)",
+   "law": "SB 827 (87th Legislature, Regular Session), Insurance Code ch. 1358 subch. C",
    "emergency_supply": "",
    "sources": [
+    {
+     "label": "Texas Legislature, SB 827 enrolled text",
+     "url": "https://capitol.texas.gov/tlodocs/87R/billtext/html/SB00827F.HTM"
+    },
     {
      "label": "American Diabetes Association state copay cap list (secondary, not official)",
      "url": "https://diabetes.org/tools-resources/affordable-insulin/state-insulin-copay-caps"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "effective": "Act effective 2021-09-01; applies to plans delivered, issued or renewed on or after 2022-01-01"
   },
   {
    "state": "Utah",
@@ -420,15 +434,20 @@
    "state": "West Virginia",
    "cap": "$35 per 30-day supply (combined); $100 for specified equipment/supplies",
    "covers": "State-regulated commercial health plans (fully insured). Does not reach self-funded employer (ERISA) plans. Some states also cover state employee plans;",
-   "law": "SB 577 (2023)",
+   "law": "SB 577 (2023 Regular Session)",
    "emergency_supply": "",
    "sources": [
+    {
+     "label": "West Virginia Legislature, SB 577 (2023) bill history",
+     "url": "https://www.wvlegislature.gov/Bill_Status/bills_history.cfm?input=577&year=2023&sessiontype=RS&btype=bill"
+    },
     {
      "label": "American Diabetes Association state copay cap list (secondary, not official)",
      "url": "https://diabetes.org/tools-resources/affordable-insulin/state-insulin-copay-caps"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "effective": "2024-01-01 (per bill history; cap amount not confirmed on this page)"
   }
  ],
  "notes": "Built in a 6-minute pass. Cap amounts, coverage and bill references come from the American Diabetes Association state copay cap page (map image dated Oct 21, 2025; fetched 2026-12-21), an advocacy source, NOT an official one. Only Minnesota has official legislature URLs so far. Not on the ADA list and not checked: Alaska, Arizona, Arkansas, Florida, Georgia, Hawaii, Idaho, Indiana, Iowa, Kansas, Michigan, Mississippi, Missouri, North Carolina, Ohio, Pennsylvania, South Carolina, South Dakota, Tennessee, Wisconsin, Wyoming. Some of these may have 2025-2026 laws or bills. Ohio is the priority to check. Emergency supply: Minnesota's Alec Smith Insulin Affordability Act (2020) is confirmed. Secondary trackers to cross-check: NCSL https://www.ncsl.org/research/health/diabetes-health-coverage-state-laws-and-programs.aspx and KFF https://www.kff.org/private-insurance/issue-brief/exploring-insulin-cost-sharing-caps-for-patients-with-private-coverage/"
