@@ -2,13 +2,13 @@
  "contributions": [
   {
    "recipient": "Rand Paul for US Senate (FEC C00496075), Sen. Rand Paul (R-KY)",
-   "contributor": "ELI LILLY AND COMPANY POLITICAL ACTION COMMITTEE (FEC C00082792)",
-   "date": "2022-10-21",
-   "amount": "5000.00",
+   "contributor": "UNITEDHEALTH GROUP INCORPORATED PAC (FEC C00274431)",
+   "date": "2025-12-28",
+   "amount": "2500.00",
    "sources": [
     {
-     "label": "FEC itemized receipts, ELI LILLY AND COMPANY POLITICAL ACTION COMMITTEE to C00496075",
-     "url": "https://www.fec.gov/data/receipts/?committee_id=C00496075&contributor_id=C00082792"
+     "label": "FEC itemized receipts, UNITEDHEALTH GROUP INCORPORATED PAC to C00496075",
+     "url": "https://www.fec.gov/data/receipts/?committee_id=C00496075&contributor_id=C00274431"
     },
     {
      "label": "FEC candidate page, Rand Paul (S0KY00156)",
@@ -34,6 +34,22 @@
   },
   {
    "recipient": "Rand Paul for US Senate (FEC C00496075), Sen. Rand Paul (R-KY)",
+   "contributor": "UNITEDHEALTH GROUP INCORPORATED PAC (FEC C00274431)",
+   "date": "2023-10-13",
+   "amount": "2500.00",
+   "sources": [
+    {
+     "label": "FEC itemized receipts, UNITEDHEALTH GROUP INCORPORATED PAC to C00496075",
+     "url": "https://www.fec.gov/data/receipts/?committee_id=C00496075&contributor_id=C00274431"
+    },
+    {
+     "label": "FEC candidate page, Rand Paul (S0KY00156)",
+     "url": "https://www.fec.gov/data/candidate/S0KY00156/"
+    }
+   ]
+  },
+  {
+   "recipient": "Rand Paul for US Senate (FEC C00496075), Sen. Rand Paul (R-KY)",
    "contributor": "THE CIGNA GROUP EMPLOYEE PAC (FEC C00085316)",
    "date": "2023-09-30",
    "amount": "2500.00",
@@ -50,13 +66,13 @@
   },
   {
    "recipient": "Rand Paul for US Senate (FEC C00496075), Sen. Rand Paul (R-KY)",
-   "contributor": "CIGNA PAC (FEC C00085316)",
-   "date": "2020-10-07",
-   "amount": "1500.00",
+   "contributor": "ELI LILLY AND COMPANY POLITICAL ACTION COMMITTEE (FEC C00082792)",
+   "date": "2022-10-21",
+   "amount": "5000.00",
    "sources": [
     {
-     "label": "FEC itemized receipts, CIGNA PAC to C00496075",
-     "url": "https://www.fec.gov/data/receipts/?committee_id=C00496075&contributor_id=C00085316"
+     "label": "FEC itemized receipts, ELI LILLY AND COMPANY POLITICAL ACTION COMMITTEE to C00496075",
+     "url": "https://www.fec.gov/data/receipts/?committee_id=C00496075&contributor_id=C00082792"
     },
     {
      "label": "FEC candidate page, Rand Paul (S0KY00156)",
@@ -65,50 +81,19 @@
    ]
   },
   {
-   "recipient": "Rand Paul for US Senate (FEC C00496075), Sen. Rand Paul (R-KY)",
-   "contributor": "CIGNA PAC (FEC C00085316)",
-   "date": "2015-10-21",
-   "amount": "1000.00",
+   "recipient": "Sen. Rand Paul (R-Ky.)",
+   "contributor": "Merck & Co., Inc. Employees PAC (Merck PAC, C00097485)",
+   "date": "2022-09-30",
+   "amount": "$1,500",
+   "election": "General",
    "sources": [
     {
-     "label": "FEC itemized receipts, CIGNA PAC to C00496075",
-     "url": "https://www.fec.gov/data/receipts/?committee_id=C00496075&contributor_id=C00085316"
+     "label": "FEC receipts, Rand Paul for US Senate (C00496075), processed data, checked 2026-12-21",
+     "url": "https://www.fec.gov/data/receipts/?committee_id=C00496075&contributor_name=C00016683&contributor_name=C00097485&contributor_name=C00021972&data_type=processed"
     },
     {
-     "label": "FEC candidate page, Rand Paul (S0KY00156)",
-     "url": "https://www.fec.gov/data/candidate/S0KY00156/"
-    }
-   ]
-  },
-  {
-   "recipient": "Rand Paul for US Senate (FEC C00496075), Sen. Rand Paul (R-KY)",
-   "contributor": "UNITEDHEALTH GROUP INCORPORATED PAC (FEC C00274431)",
-   "date": "2025-12-28",
-   "amount": "2500.00",
-   "sources": [
-    {
-     "label": "FEC itemized receipts, UNITEDHEALTH GROUP INCORPORATED PAC to C00496075",
-     "url": "https://www.fec.gov/data/receipts/?committee_id=C00496075&contributor_id=C00274431"
-    },
-    {
-     "label": "FEC candidate page, Rand Paul (S0KY00156)",
-     "url": "https://www.fec.gov/data/candidate/S0KY00156/"
-    }
-   ]
-  },
-  {
-   "recipient": "Rand Paul for US Senate (FEC C00496075), Sen. Rand Paul (R-KY)",
-   "contributor": "UNITEDHEALTH GROUP INCORPORATED PAC (FEC C00274431)",
-   "date": "2023-10-13",
-   "amount": "2500.00",
-   "sources": [
-    {
-     "label": "FEC itemized receipts, UNITEDHEALTH GROUP INCORPORATED PAC to C00496075",
-     "url": "https://www.fec.gov/data/receipts/?committee_id=C00496075&contributor_id=C00274431"
-    },
-    {
-     "label": "FEC candidate page, Rand Paul (S0KY00156)",
-     "url": "https://www.fec.gov/data/candidate/S0KY00156/"
+     "label": "FEC committee page for contributor",
+     "url": "https://www.fec.gov/data/committee/C00097485/"
     }
    ]
   },
@@ -129,6 +114,40 @@
    ]
   },
   {
+   "recipient": "Sen. Rand Paul (R-Ky.)",
+   "contributor": "Pfizer Inc. PAC (C00016683)",
+   "date": "2022-05-17",
+   "amount": "$2,500",
+   "election": "General",
+   "sources": [
+    {
+     "label": "FEC receipts, Rand Paul for US Senate (C00496075), processed data, checked 2026-12-21",
+     "url": "https://www.fec.gov/data/receipts/?committee_id=C00496075&contributor_name=C00016683&contributor_name=C00097485&contributor_name=C00021972&data_type=processed"
+    },
+    {
+     "label": "FEC committee page for contributor",
+     "url": "https://www.fec.gov/data/committee/C00016683/"
+    }
+   ]
+  },
+  {
+   "recipient": "Sen. Rand Paul (R-Ky.)",
+   "contributor": "Merck & Co., Inc. Employees PAC (Merck PAC, C00097485)",
+   "date": "2022-05-17",
+   "amount": "$1,000",
+   "election": "Primary",
+   "sources": [
+    {
+     "label": "FEC receipts, Rand Paul for US Senate (C00496075), processed data, checked 2026-12-21",
+     "url": "https://www.fec.gov/data/receipts/?committee_id=C00496075&contributor_name=C00016683&contributor_name=C00097485&contributor_name=C00021972&data_type=processed"
+    },
+    {
+     "label": "FEC committee page for contributor",
+     "url": "https://www.fec.gov/data/committee/C00097485/"
+    }
+   ]
+  },
+  {
    "recipient": "Rand Paul for US Senate (FEC C00496075), Sen. Rand Paul (R-KY)",
    "contributor": "UNITEDHEALTH GROUP INCORPORATED PAC (FEC C00274431)",
    "date": "2022-04-14",
@@ -137,6 +156,157 @@
     {
      "label": "FEC itemized receipts, UNITEDHEALTH GROUP INCORPORATED PAC to C00496075",
      "url": "https://www.fec.gov/data/receipts/?committee_id=C00496075&contributor_id=C00274431"
+    },
+    {
+     "label": "FEC candidate page, Rand Paul (S0KY00156)",
+     "url": "https://www.fec.gov/data/candidate/S0KY00156/"
+    }
+   ]
+  },
+  {
+   "recipient": "Sen. Rand Paul (R-Ky.)",
+   "contributor": "Pharmaceutical Research & Manufacturers of America Better Government Committee (PhRMA PAC, C00021972)",
+   "date": "2021-10-13",
+   "amount": "$1,000",
+   "election": "Primary",
+   "sources": [
+    {
+     "label": "FEC receipts, Rand Paul for US Senate (C00496075), processed data, checked 2026-12-21",
+     "url": "https://www.fec.gov/data/receipts/?committee_id=C00496075&contributor_name=C00016683&contributor_name=C00097485&contributor_name=C00021972&data_type=processed"
+    },
+    {
+     "label": "FEC committee page for contributor",
+     "url": "https://www.fec.gov/data/committee/C00021972/"
+    }
+   ]
+  },
+  {
+   "recipient": "Sen. Rand Paul (R-Ky.)",
+   "contributor": "Pfizer Inc. PAC (C00016683)",
+   "date": "2021-09-30",
+   "amount": "$2,000",
+   "election": "Primary",
+   "sources": [
+    {
+     "label": "FEC receipts, Rand Paul for US Senate (C00496075), processed data, checked 2026-12-21",
+     "url": "https://www.fec.gov/data/receipts/?committee_id=C00496075&contributor_name=C00016683&contributor_name=C00097485&contributor_name=C00021972&data_type=processed"
+    },
+    {
+     "label": "FEC committee page for contributor",
+     "url": "https://www.fec.gov/data/committee/C00016683/"
+    }
+   ]
+  },
+  {
+   "recipient": "Sen. Rand Paul (R-Ky.)",
+   "contributor": "Pharmaceutical Research & Manufacturers of America Better Government Committee (PhRMA PAC, C00021972)",
+   "date": "2021-07-17",
+   "amount": "$2,500",
+   "election": "Primary",
+   "sources": [
+    {
+     "label": "FEC receipts, Rand Paul for US Senate (C00496075), processed data, checked 2026-12-21",
+     "url": "https://www.fec.gov/data/receipts/?committee_id=C00496075&contributor_name=C00016683&contributor_name=C00097485&contributor_name=C00021972&data_type=processed"
+    },
+    {
+     "label": "FEC committee page for contributor",
+     "url": "https://www.fec.gov/data/committee/C00021972/"
+    }
+   ]
+  },
+  {
+   "recipient": "Sen. Rand Paul (R-Ky.)",
+   "contributor": "Pfizer Inc. PAC (C00016683)",
+   "date": "2021-06-30",
+   "amount": "$3,000",
+   "election": "Primary",
+   "sources": [
+    {
+     "label": "FEC receipts, Rand Paul for US Senate (C00496075), processed data, checked 2026-12-21",
+     "url": "https://www.fec.gov/data/receipts/?committee_id=C00496075&contributor_name=C00016683&contributor_name=C00097485&contributor_name=C00021972&data_type=processed"
+    },
+    {
+     "label": "FEC committee page for contributor",
+     "url": "https://www.fec.gov/data/committee/C00016683/"
+    }
+   ]
+  },
+  {
+   "recipient": "Sen. Rand Paul (R-Ky.)",
+   "contributor": "Merck & Co., Inc. Employees PAC (Merck PAC, C00097485)",
+   "date": "2021-06-30",
+   "amount": "$2,500",
+   "election": "Primary",
+   "sources": [
+    {
+     "label": "FEC receipts, Rand Paul for US Senate (C00496075), processed data, checked 2026-12-21",
+     "url": "https://www.fec.gov/data/receipts/?committee_id=C00496075&contributor_name=C00016683&contributor_name=C00097485&contributor_name=C00021972&data_type=processed"
+    },
+    {
+     "label": "FEC committee page for contributor",
+     "url": "https://www.fec.gov/data/committee/C00097485/"
+    }
+   ]
+  },
+  {
+   "recipient": "Rand Paul for US Senate (FEC C00496075), Sen. Rand Paul (R-KY)",
+   "contributor": "CIGNA PAC (FEC C00085316)",
+   "date": "2020-10-07",
+   "amount": "1500.00",
+   "sources": [
+    {
+     "label": "FEC itemized receipts, CIGNA PAC to C00496075",
+     "url": "https://www.fec.gov/data/receipts/?committee_id=C00496075&contributor_id=C00085316"
+    },
+    {
+     "label": "FEC candidate page, Rand Paul (S0KY00156)",
+     "url": "https://www.fec.gov/data/candidate/S0KY00156/"
+    }
+   ]
+  },
+  {
+   "recipient": "Sen. Rand Paul (R-Ky.)",
+   "contributor": "CVS Health PAC (C00384818)",
+   "date": "2016-09-30",
+   "amount": "$1,000",
+   "election": "General",
+   "sources": [
+    {
+     "label": "FEC receipts, Rand Paul for US Senate (C00496075), processed data, checked 2026-12-21",
+     "url": "https://www.fec.gov/data/receipts/?committee_id=C00496075&contributor_name=novo+nordisk&contributor_name=sanofi&contributor_name=cvs&contributor_name=express+scripts&data_type=processed"
+    },
+    {
+     "label": "FEC committee page for contributor",
+     "url": "https://www.fec.gov/data/committee/C00384818/"
+    }
+   ]
+  },
+  {
+   "recipient": "Sen. Rand Paul (R-Ky.)",
+   "contributor": "Pfizer Inc. PAC (C00016683)",
+   "date": "2016-03-31",
+   "amount": "$5,000",
+   "election": "Primary",
+   "sources": [
+    {
+     "label": "FEC receipts, Rand Paul for US Senate (C00496075), processed data, checked 2026-12-21",
+     "url": "https://www.fec.gov/data/receipts/?committee_id=C00496075&contributor_name=C00016683&contributor_name=C00097485&contributor_name=C00021972&data_type=processed"
+    },
+    {
+     "label": "FEC committee page for contributor",
+     "url": "https://www.fec.gov/data/committee/C00016683/"
+    }
+   ]
+  },
+  {
+   "recipient": "Rand Paul for US Senate (FEC C00496075), Sen. Rand Paul (R-KY)",
+   "contributor": "CIGNA PAC (FEC C00085316)",
+   "date": "2015-10-21",
+   "amount": "1000.00",
+   "sources": [
+    {
+     "label": "FEC itemized receipts, CIGNA PAC to C00496075",
+     "url": "https://www.fec.gov/data/receipts/?committee_id=C00496075&contributor_id=C00085316"
     },
     {
      "label": "FEC candidate page, Rand Paul (S0KY00156)",
