@@ -1,0 +1,158 @@
+{
+ "drugs": [
+  {
+   "drug": "Insulin biosimilars (human, NPH, glargine, lispro, aspart, glulisine, detemir, degludec)",
+   "use": "Type 1 and type 2 diabetes",
+   "production_cost": "Estimated cost-based price per 10 mL (1000-unit) vial: regular human $3.29-4.86; NPH $3.35-4.93; glargine $5.32-7.38; lispro $6.51-8.87; aspart $6.50-8.86; glulisine $6.44-8.80; detemir $19.40-24.99; degludec $6.71-9.13. Per patient per year (40 units/day): human $48-71, NPH $49-72, glargine $78-108, lispro $95-130, aspart $95-129, detemir $283-365, degludec $98-133. Figures include a profit margin.",
+   "us_price": "No US-specific dollar figure in the paper's text (US procurement prices shown only in a figure).",
+   "price_type": "Cost-based price estimate (production cost plus margin)",
+   "other_countries": "Median current prices across countries were 1.2-1.8x the estimate for human insulin, 5.6-7.8x for glargine, 2.7-3.7x for lispro, 2.6-3.5x for aspart.",
+   "year": "2018",
+   "sources": [
+    {
+     "label": "Gotham D, Barber MJ, Hill A. Production costs and potential prices for biosimilars of human insulin and insulin analogues. BMJ Global Health 2018;3(5):e000850",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6157569"
+    }
+   ]
+  },
+  {
+   "drug": "Insulin (2024 update, vial and pen)",
+   "use": "Type 1 and type 2 diabetes",
+   "production_cost": "Cost-based price per person per year incl. syringes/devices: NPH once daily $55-189; glargine once daily $77-232; glargine + aspart basal-bolus $158-589; NPH + regular basal-bolus $157-656; reusable pen with cartridges as low as $61-138. Per vial-month (50 U/day): regular human $2.37-5.94, aspart $4.86-10.59, glargine $4.25-9.46.",
+   "us_price": "Paper reports US prices were the highest of the countries studied; Yale summary says biosimilar makers could profitably sell insulin about 97% below current US market prices.",
+   "price_type": "Market price (paper does not say list vs net)",
+   "other_countries": "Lowest market price across 12 countries for glargine once daily: $378-1,852 per year; NPH once daily $149-2,528; annual insulin prices ranged $98-1,300 across 13 countries (Yale summary).",
+   "year": "2024",
+   "sources": [
+    {
+     "label": "Barber MJ, Gotham D, Bygrave H, Cepuch C. Estimated Sustainable Cost-Based Prices for Diabetes Medicines. JAMA Netw Open 2024;7(3):e243474",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10973901"
+    },
+    {
+     "label": "Yale School of Medicine news summary, 2024",
+     "url": "https://medicine.yale.edu/news-article/prices-of-expensive-diabetes-medicines-and-weight-loss-drugs-are-drastically-higher-than-production-costs"
+    }
+   ]
+  },
+  {
+   "drug": "Semaglutide, injectable (Ozempic, Wegovy)",
+   "use": "Type 2 diabetes; weight loss (Wegovy)",
+   "production_cost": "Cost-based price $0.89-4.73 per month (0.77 mg weekly, WHO daily dose basis)",
+   "us_price": "$968.52 per month",
+   "price_type": "US list price as cited in the Yale summary of the study",
+   "other_countries": "Lowest market price across countries studied: $38.21-353.74 per month",
+   "year": "2024",
+   "sources": [
+    {
+     "label": "Barber MJ et al. JAMA Netw Open 2024;7(3):e243474",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10973901"
+    },
+    {
+     "label": "Yale School of Medicine news summary, 2024",
+     "url": "https://medicine.yale.edu/news-article/prices-of-expensive-diabetes-medicines-and-weight-loss-drugs-are-drastically-higher-than-production-costs"
+    }
+   ]
+  },
+  {
+   "drug": "Semaglutide, oral (Rybelsus)",
+   "use": "Type 2 diabetes",
+   "production_cost": "Cost-based price $38.62-72.49 per month (10.5 mg daily)",
+   "us_price": "Not given separately",
+   "price_type": "",
+   "other_countries": "Lowest market price across countries studied: $71.15-643.04 per month",
+   "year": "2024",
+   "sources": [
+    {
+     "label": "Barber MJ et al. JAMA Netw Open 2024;7(3):e243474",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10973901"
+    }
+   ]
+  },
+  {
+   "drug": "Liraglutide (Victoza, Saxenda)",
+   "use": "Type 2 diabetes; weight loss",
+   "production_cost": "Cost-based price $21.56-50.32 per month (1.5 mg daily)",
+   "us_price": "Not given separately",
+   "price_type": "",
+   "other_countries": "Lowest market price across countries studied: $78.54-851.40 per month",
+   "year": "2024",
+   "sources": [
+    {
+     "label": "Barber MJ et al. JAMA Netw Open 2024;7(3):e243474",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10973901"
+    }
+   ]
+  },
+  {
+   "drug": "Dulaglutide (Trulicity)",
+   "use": "Type 2 diabetes",
+   "production_cost": "Cost-based price $7.05-17.40 per month",
+   "us_price": "Not given separately",
+   "price_type": "",
+   "other_countries": "Lowest market price across countries studied: $22.20-227.25 per month",
+   "year": "2024",
+   "sources": [
+    {
+     "label": "Barber MJ et al. JAMA Netw Open 2024;7(3):e243474",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10973901"
+    }
+   ]
+  },
+  {
+   "drug": "Dapagliflozin (Farxiga) and empagliflozin (Jardiance), SGLT2 inhibitors",
+   "use": "Type 2 diabetes; heart failure; kidney disease",
+   "production_cost": "Cost-based price per month: dapagliflozin $1.30-2.32; empagliflozin $1.88-3.45",
+   "us_price": "Not given separately",
+   "price_type": "",
+   "other_countries": "Lowest market price across countries studied per month: dapagliflozin $3.85-526.80; empagliflozin $6.08-383.04",
+   "year": "2024",
+   "sources": [
+    {
+     "label": "Barber MJ et al. JAMA Netw Open 2024;7(3):e243474",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10973901"
+    }
+   ]
+  }
+ ],
+ "international": [
+  {
+   "finding": "Insulin, 2022 data: US manufacturer gross prices per 100 units averaged 9.71x the OECD comparison countries (4.57x Mexico to 37.99x Turkey). After estimated rebates and discounts, US net prices were 2.33x. Ratios fairly constant 2017-2022.",
+   "sources": [
+    {
+     "label": "RAND press release, Feb 1, 2024",
+     "url": "https://rand.org/news/press/2024/02/01/index1.html"
+    },
+    {
+     "label": "RAND report RRA788-2, Comparing Insulin Prices in the United States to Other Countries",
+     "url": "https://rand.org/pubs/research_reports/RRA788-2.html"
+    }
+   ]
+  },
+  {
+   "finding": "All prescription drugs, 2022 data: US prices averaged 2.78x those in 33 OECD countries; brand-name drugs 4.22x; unbranded generics about 67% of comparison-country prices. Brand-name prices stay more than 3x higher after adjusting for US rebates. Range 1.72x Mexico to 10.28x Turkey.",
+   "sources": [
+    {
+     "label": "RAND press release, Feb 1, 2024",
+     "url": "https://rand.org/news/press/2024/02/01.html"
+    },
+    {
+     "label": "RAND report RRA788-3, International Prescription Drug Price Comparisons",
+     "url": "https://www.rand.org/pubs/research_reports/RRA788-3.html"
+    }
+   ]
+  },
+  {
+   "finding": "All prescription drugs, 2018 data (published 2021): US prices averaged 2.56x those in 32 OECD comparison countries; brand-name drugs about 3.44x.",
+   "sources": [
+    {
+     "label": "RAND press release, Jan 28, 2021",
+     "url": "https://www.rand.org/news/press/2021/01/28.html"
+    },
+    {
+     "label": "RAND report RR2956",
+     "url": "https://www.rand.org/pubs/research_reports/RR2956.html"
+    }
+   ]
+  }
+ ]
+}

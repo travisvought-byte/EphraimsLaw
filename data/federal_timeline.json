@@ -1,0 +1,3290 @@
+{
+ "events": [
+  {
+   "date": "2022-03-31",
+   "title": "House passes the Affordable Insulin Now Act (H.R. 6833)",
+   "what": "Bill to cap insulin cost-sharing at $35 a month for Medicare Part D and private group/individual plans.",
+   "outcome": "Passed the House 232-193 (6 not voting), roll call 102. Did not get a Senate vote.",
+   "sources": [
+    {
+     "label": "House Clerk roll call 102 (2022)",
+     "url": "https://clerk.house.gov/Votes/2022102"
+    },
+    {
+     "label": "Clerk roll call XML",
+     "url": "https://clerk.house.gov/evs/2022/roll102.xml"
+    },
+    {
+     "label": "Congress.gov H.R. 6833",
+     "url": "https://www.congress.gov/bill/117th-congress/house-bill/6833"
+    }
+   ]
+  },
+  {
+   "date": "2022-08-07",
+   "title": "Senate Vote 314: $35 insulin cap for private insurance stripped from the Inflation Reduction Act",
+   "what": "Motion to waive budget rules for amendment No. 5194 (insulin) to H.R. 5376, which would have kept the $35 cap for private insurance in the bill.",
+   "outcome": "Motion rejected 57-43; 60 votes (3/5) required. The private-insurance cap was dropped from the bill.",
+   "sources": [
+    {
+     "label": "Senate roll call vote 314, 117th Congress, 2nd session",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00314.htm"
+    },
+    {
+     "label": "Senate vote XML",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00314.xml"
+    }
+   ]
+  },
+  {
+   "date": "2022-08-16",
+   "title": "Inflation Reduction Act signed: $35 insulin cap for Medicare",
+   "what": "H.R. 5376 became Public Law 117-169. It caps insulin cost-sharing for Medicare beneficiaries at $35 a month (from 2023) and lets Medicare negotiate some drug prices.",
+   "outcome": "Enacted. Medicare cap in law; private insurance not covered.",
+   "sources": [
+    {
+     "label": "Congress.gov H.R. 5376 (P.L. 117-169)",
+     "url": "https://www.congress.gov/bill/117th-congress/house-bill/5376"
+    }
+   ]
+  },
+  {
+   "date": "2026-03-25",
+   "title": "INSULIN Act introduced in the Senate (S. 4189, 119th Congress)",
+   "what": "Improving Needed Safeguards for Users of Lifesaving Insulin Now Act of 2026. Sponsor Sen. Shaheen with Collins, Warnock, Kennedy, Rosen, Tuberville, King, Murkowski and others.",
+   "outcome": "Referred to committee.",
+   "sources": [
+    {
+     "label": "GovInfo S. 4189 introduced text",
+     "url": "https://www.govinfo.gov/content/pkg/BILLS-119s4189is/xml/BILLS-119s4189is.xml"
+    },
+    {
+     "label": "Shaheen press release",
+     "url": "https://www.shaheen.senate.gov/news/press/senators-shaheen-collins-warnock-kennedy-unveil-bipartisan-bill-to-cap-cost-of-insulin-at-35-per-month"
+    }
+   ]
+  },
+  {
+   "date": "2026-07-22",
+   "title": "Senate HELP Committee advances the INSULIN Act",
+   "what": "Caps out-of-pocket insulin at $35 a month for private/employer insurance, bars PBM prior authorization on capped insulin, 10-state $35 pilot for the uninsured, generic and biosimilar competition, insulin resource center and hotline.",
+   "outcome": "Reported out of HELP by a 17-5 vote; headed to the Senate floor.",
+   "sources": [
+    {
+     "label": "Sen. Collins press release",
+     "url": "https://www.collins.senate.gov/newsroom/senator-collins-bipartisan-insulin-act-advances-out-of-committee"
+    },
+    {
+     "label": "HELP Committee markup agenda, July 22, 2026",
+     "url": "https://www.help.senate.gov/hearings/the-following-agenda-to-be-considered-07-22-2026"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Sen. Rand Paul objects to passing the INSULIN Act by unanimous consent",
+   "what": "Sens. Collins and Shaheen asked unanimous consent to pass the INSULIN Act. Paul (R-KY) objected, saying: \"This legislation, while well-intended, misdiagnoses the root causes of high prices with more unnecessary intervention.\"",
+   "outcome": "Blocked; the bill did not pass by unanimous consent.",
+   "sources": [
+    {
+     "label": "The Hill (via Yahoo News), Dec 18, 2026",
+     "url": "https://www.yahoo.com/news/politics/articles/rand-paul-blocks-bipartisan-effort-230055884.html"
+    },
+    {
+     "label": "The Hill (original)",
+     "url": "https://thehill.com/policy/healthcare/6292114-rand-paul-blocks-insulin-act/"
+    }
+   ]
+  }
+ ],
+ "house_2022_rollcall": [
+  {
+   "name": "Adams",
+   "party": "D",
+   "state": "NC",
+   "vote": "Yea"
+  },
+  {
+   "name": "Aderholt",
+   "party": "R",
+   "state": "AL",
+   "vote": "Nay"
+  },
+  {
+   "name": "Aguilar",
+   "party": "D",
+   "state": "CA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Allen",
+   "party": "R",
+   "state": "GA",
+   "vote": "Nay"
+  },
+  {
+   "name": "Allred",
+   "party": "D",
+   "state": "TX",
+   "vote": "Yea"
+  },
+  {
+   "name": "Amodei",
+   "party": "R",
+   "state": "NV",
+   "vote": "Nay"
+  },
+  {
+   "name": "Armstrong",
+   "party": "R",
+   "state": "ND",
+   "vote": "Not Voting"
+  },
+  {
+   "name": "Arrington",
+   "party": "R",
+   "state": "TX",
+   "vote": "Nay"
+  },
+  {
+   "name": "Auchincloss",
+   "party": "D",
+   "state": "MA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Axne",
+   "party": "D",
+   "state": "IA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Babin",
+   "party": "R",
+   "state": "TX",
+   "vote": "Nay"
+  },
+  {
+   "name": "Bacon",
+   "party": "R",
+   "state": "NE",
+   "vote": "Yea"
+  },
+  {
+   "name": "Baird",
+   "party": "R",
+   "state": "IN",
+   "vote": "Nay"
+  },
+  {
+   "name": "Balderson",
+   "party": "R",
+   "state": "OH",
+   "vote": "Nay"
+  },
+  {
+   "name": "Banks",
+   "party": "R",
+   "state": "IN",
+   "vote": "Nay"
+  },
+  {
+   "name": "Barr",
+   "party": "R",
+   "state": "KY",
+   "vote": "Nay"
+  },
+  {
+   "name": "Barragan",
+   "party": "D",
+   "state": "CA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Bass",
+   "party": "D",
+   "state": "CA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Beatty",
+   "party": "D",
+   "state": "OH",
+   "vote": "Yea"
+  },
+  {
+   "name": "Bentz",
+   "party": "R",
+   "state": "OR",
+   "vote": "Nay"
+  },
+  {
+   "name": "Bera",
+   "party": "D",
+   "state": "CA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Bergman",
+   "party": "R",
+   "state": "MI",
+   "vote": "Nay"
+  },
+  {
+   "name": "Beyer",
+   "party": "D",
+   "state": "VA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Bice (OK)",
+   "party": "R",
+   "state": "OK",
+   "vote": "Nay"
+  },
+  {
+   "name": "Biggs",
+   "party": "R",
+   "state": "AZ",
+   "vote": "Nay"
+  },
+  {
+   "name": "Bilirakis",
+   "party": "R",
+   "state": "FL",
+   "vote": "Nay"
+  },
+  {
+   "name": "Bishop (GA)",
+   "party": "D",
+   "state": "GA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Bishop (NC)",
+   "party": "R",
+   "state": "NC",
+   "vote": "Nay"
+  },
+  {
+   "name": "Blumenauer",
+   "party": "D",
+   "state": "OR",
+   "vote": "Yea"
+  },
+  {
+   "name": "Blunt Rochester",
+   "party": "D",
+   "state": "DE",
+   "vote": "Yea"
+  },
+  {
+   "name": "Boebert",
+   "party": "R",
+   "state": "CO",
+   "vote": "Nay"
+  },
+  {
+   "name": "Bonamici",
+   "party": "D",
+   "state": "OR",
+   "vote": "Yea"
+  },
+  {
+   "name": "Bost",
+   "party": "R",
+   "state": "IL",
+   "vote": "Nay"
+  },
+  {
+   "name": "Bourdeaux",
+   "party": "D",
+   "state": "GA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Bowman",
+   "party": "D",
+   "state": "NY",
+   "vote": "Yea"
+  },
+  {
+   "name": "Boyle, Brendan F.",
+   "party": "D",
+   "state": "PA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Brady",
+   "party": "R",
+   "state": "TX",
+   "vote": "Not Voting"
+  },
+  {
+   "name": "Brooks",
+   "party": "R",
+   "state": "AL",
+   "vote": "Nay"
+  },
+  {
+   "name": "Brown (MD)",
+   "party": "D",
+   "state": "MD",
+   "vote": "Yea"
+  },
+  {
+   "name": "Brown (OH)",
+   "party": "D",
+   "state": "OH",
+   "vote": "Yea"
+  },
+  {
+   "name": "Brownley",
+   "party": "D",
+   "state": "CA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Buchanan",
+   "party": "R",
+   "state": "FL",
+   "vote": "Nay"
+  },
+  {
+   "name": "Buck",
+   "party": "R",
+   "state": "CO",
+   "vote": "Nay"
+  },
+  {
+   "name": "Bucshon",
+   "party": "R",
+   "state": "IN",
+   "vote": "Nay"
+  },
+  {
+   "name": "Budd",
+   "party": "R",
+   "state": "NC",
+   "vote": "Nay"
+  },
+  {
+   "name": "Burchett",
+   "party": "R",
+   "state": "TN",
+   "vote": "Nay"
+  },
+  {
+   "name": "Burgess",
+   "party": "R",
+   "state": "TX",
+   "vote": "Nay"
+  },
+  {
+   "name": "Bush",
+   "party": "D",
+   "state": "MO",
+   "vote": "Yea"
+  },
+  {
+   "name": "Bustos",
+   "party": "D",
+   "state": "IL",
+   "vote": "Not Voting"
+  },
+  {
+   "name": "Butterfield",
+   "party": "D",
+   "state": "NC",
+   "vote": "Yea"
+  },
+  {
+   "name": "Calvert",
+   "party": "R",
+   "state": "CA",
+   "vote": "Nay"
+  },
+  {
+   "name": "Cammack",
+   "party": "R",
+   "state": "FL",
+   "vote": "Nay"
+  },
+  {
+   "name": "Carbajal",
+   "party": "D",
+   "state": "CA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Cardenas",
+   "party": "D",
+   "state": "CA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Carey",
+   "party": "R",
+   "state": "OH",
+   "vote": "Nay"
+  },
+  {
+   "name": "Carl",
+   "party": "R",
+   "state": "AL",
+   "vote": "Nay"
+  },
+  {
+   "name": "Carson",
+   "party": "D",
+   "state": "IN",
+   "vote": "Yea"
+  },
+  {
+   "name": "Carter (GA)",
+   "party": "R",
+   "state": "GA",
+   "vote": "Nay"
+  },
+  {
+   "name": "Carter (LA)",
+   "party": "D",
+   "state": "LA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Carter (TX)",
+   "party": "R",
+   "state": "TX",
+   "vote": "Nay"
+  },
+  {
+   "name": "Cartwright",
+   "party": "D",
+   "state": "PA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Case",
+   "party": "D",
+   "state": "HI",
+   "vote": "Yea"
+  },
+  {
+   "name": "Casten",
+   "party": "D",
+   "state": "IL",
+   "vote": "Yea"
+  },
+  {
+   "name": "Castor (FL)",
+   "party": "D",
+   "state": "FL",
+   "vote": "Yea"
+  },
+  {
+   "name": "Castro (TX)",
+   "party": "D",
+   "state": "TX",
+   "vote": "Yea"
+  },
+  {
+   "name": "Cawthorn",
+   "party": "R",
+   "state": "NC",
+   "vote": "Nay"
+  },
+  {
+   "name": "Chabot",
+   "party": "R",
+   "state": "OH",
+   "vote": "Nay"
+  },
+  {
+   "name": "Cheney",
+   "party": "R",
+   "state": "WY",
+   "vote": "Not Voting"
+  },
+  {
+   "name": "Cherfilus-McCormick",
+   "party": "D",
+   "state": "FL",
+   "vote": "Yea"
+  },
+  {
+   "name": "Chu",
+   "party": "D",
+   "state": "CA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Cicilline",
+   "party": "D",
+   "state": "RI",
+   "vote": "Yea"
+  },
+  {
+   "name": "Clark (MA)",
+   "party": "D",
+   "state": "MA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Clarke (NY)",
+   "party": "D",
+   "state": "NY",
+   "vote": "Yea"
+  },
+  {
+   "name": "Cleaver",
+   "party": "D",
+   "state": "MO",
+   "vote": "Yea"
+  },
+  {
+   "name": "Cline",
+   "party": "R",
+   "state": "VA",
+   "vote": "Nay"
+  },
+  {
+   "name": "Cloud",
+   "party": "R",
+   "state": "TX",
+   "vote": "Nay"
+  },
+  {
+   "name": "Clyburn",
+   "party": "D",
+   "state": "SC",
+   "vote": "Yea"
+  },
+  {
+   "name": "Clyde",
+   "party": "R",
+   "state": "GA",
+   "vote": "Nay"
+  },
+  {
+   "name": "Cohen",
+   "party": "D",
+   "state": "TN",
+   "vote": "Yea"
+  },
+  {
+   "name": "Cole",
+   "party": "R",
+   "state": "OK",
+   "vote": "Nay"
+  },
+  {
+   "name": "Comer",
+   "party": "R",
+   "state": "KY",
+   "vote": "Nay"
+  },
+  {
+   "name": "Connolly",
+   "party": "D",
+   "state": "VA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Cooper",
+   "party": "D",
+   "state": "TN",
+   "vote": "Yea"
+  },
+  {
+   "name": "Correa",
+   "party": "D",
+   "state": "CA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Costa",
+   "party": "D",
+   "state": "CA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Courtney",
+   "party": "D",
+   "state": "CT",
+   "vote": "Yea"
+  },
+  {
+   "name": "Craig",
+   "party": "D",
+   "state": "MN",
+   "vote": "Yea"
+  },
+  {
+   "name": "Crawford",
+   "party": "R",
+   "state": "AR",
+   "vote": "Nay"
+  },
+  {
+   "name": "Crenshaw",
+   "party": "R",
+   "state": "TX",
+   "vote": "Nay"
+  },
+  {
+   "name": "Crist",
+   "party": "D",
+   "state": "FL",
+   "vote": "Yea"
+  },
+  {
+   "name": "Crow",
+   "party": "D",
+   "state": "CO",
+   "vote": "Yea"
+  },
+  {
+   "name": "Cuellar",
+   "party": "D",
+   "state": "TX",
+   "vote": "Yea"
+  },
+  {
+   "name": "Curtis",
+   "party": "R",
+   "state": "UT",
+   "vote": "Nay"
+  },
+  {
+   "name": "Davids (KS)",
+   "party": "D",
+   "state": "KS",
+   "vote": "Yea"
+  },
+  {
+   "name": "Davidson",
+   "party": "R",
+   "state": "OH",
+   "vote": "Nay"
+  },
+  {
+   "name": "Davis, Danny K.",
+   "party": "D",
+   "state": "IL",
+   "vote": "Yea"
+  },
+  {
+   "name": "Davis, Rodney",
+   "party": "R",
+   "state": "IL",
+   "vote": "Nay"
+  },
+  {
+   "name": "Dean",
+   "party": "D",
+   "state": "PA",
+   "vote": "Yea"
+  },
+  {
+   "name": "DeFazio",
+   "party": "D",
+   "state": "OR",
+   "vote": "Yea"
+  },
+  {
+   "name": "DeGette",
+   "party": "D",
+   "state": "CO",
+   "vote": "Yea"
+  },
+  {
+   "name": "DeLauro",
+   "party": "D",
+   "state": "CT",
+   "vote": "Yea"
+  },
+  {
+   "name": "DelBene",
+   "party": "D",
+   "state": "WA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Delgado",
+   "party": "D",
+   "state": "NY",
+   "vote": "Yea"
+  },
+  {
+   "name": "Demings",
+   "party": "D",
+   "state": "FL",
+   "vote": "Yea"
+  },
+  {
+   "name": "DeSaulnier",
+   "party": "D",
+   "state": "CA",
+   "vote": "Yea"
+  },
+  {
+   "name": "DesJarlais",
+   "party": "R",
+   "state": "TN",
+   "vote": "Nay"
+  },
+  {
+   "name": "Deutch",
+   "party": "D",
+   "state": "FL",
+   "vote": "Yea"
+  },
+  {
+   "name": "Diaz-Balart",
+   "party": "R",
+   "state": "FL",
+   "vote": "Nay"
+  },
+  {
+   "name": "Dingell",
+   "party": "D",
+   "state": "MI",
+   "vote": "Yea"
+  },
+  {
+   "name": "Doggett",
+   "party": "D",
+   "state": "TX",
+   "vote": "Yea"
+  },
+  {
+   "name": "Donalds",
+   "party": "R",
+   "state": "FL",
+   "vote": "Nay"
+  },
+  {
+   "name": "Doyle, Michael F.",
+   "party": "D",
+   "state": "PA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Duncan",
+   "party": "R",
+   "state": "SC",
+   "vote": "Nay"
+  },
+  {
+   "name": "Dunn",
+   "party": "R",
+   "state": "FL",
+   "vote": "Nay"
+  },
+  {
+   "name": "Ellzey",
+   "party": "R",
+   "state": "TX",
+   "vote": "Nay"
+  },
+  {
+   "name": "Emmer",
+   "party": "R",
+   "state": "MN",
+   "vote": "Nay"
+  },
+  {
+   "name": "Escobar",
+   "party": "D",
+   "state": "TX",
+   "vote": "Yea"
+  },
+  {
+   "name": "Eshoo",
+   "party": "D",
+   "state": "CA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Espaillat",
+   "party": "D",
+   "state": "NY",
+   "vote": "Yea"
+  },
+  {
+   "name": "Estes",
+   "party": "R",
+   "state": "KS",
+   "vote": "Nay"
+  },
+  {
+   "name": "Evans",
+   "party": "D",
+   "state": "PA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Fallon",
+   "party": "R",
+   "state": "TX",
+   "vote": "Nay"
+  },
+  {
+   "name": "Feenstra",
+   "party": "R",
+   "state": "IA",
+   "vote": "Nay"
+  },
+  {
+   "name": "Ferguson",
+   "party": "R",
+   "state": "GA",
+   "vote": "Nay"
+  },
+  {
+   "name": "Fischbach",
+   "party": "R",
+   "state": "MN",
+   "vote": "Nay"
+  },
+  {
+   "name": "Fitzgerald",
+   "party": "R",
+   "state": "WI",
+   "vote": "Nay"
+  },
+  {
+   "name": "Fitzpatrick",
+   "party": "R",
+   "state": "PA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Fleischmann",
+   "party": "R",
+   "state": "TN",
+   "vote": "Nay"
+  },
+  {
+   "name": "Fletcher",
+   "party": "D",
+   "state": "TX",
+   "vote": "Yea"
+  },
+  {
+   "name": "Fortenberry",
+   "party": "R",
+   "state": "NE",
+   "vote": "Not Voting"
+  },
+  {
+   "name": "Foster",
+   "party": "D",
+   "state": "IL",
+   "vote": "Yea"
+  },
+  {
+   "name": "Foxx",
+   "party": "R",
+   "state": "NC",
+   "vote": "Nay"
+  },
+  {
+   "name": "Frankel, Lois",
+   "party": "D",
+   "state": "FL",
+   "vote": "Yea"
+  },
+  {
+   "name": "Franklin, C. Scott",
+   "party": "R",
+   "state": "FL",
+   "vote": "Nay"
+  },
+  {
+   "name": "Fulcher",
+   "party": "R",
+   "state": "ID",
+   "vote": "Nay"
+  },
+  {
+   "name": "Gaetz",
+   "party": "R",
+   "state": "FL",
+   "vote": "Nay"
+  },
+  {
+   "name": "Gallagher",
+   "party": "R",
+   "state": "WI",
+   "vote": "Nay"
+  },
+  {
+   "name": "Gallego",
+   "party": "D",
+   "state": "AZ",
+   "vote": "Yea"
+  },
+  {
+   "name": "Garamendi",
+   "party": "D",
+   "state": "CA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Garbarino",
+   "party": "R",
+   "state": "NY",
+   "vote": "Nay"
+  },
+  {
+   "name": "Garcia (CA)",
+   "party": "R",
+   "state": "CA",
+   "vote": "Nay"
+  },
+  {
+   "name": "Garcia (IL)",
+   "party": "D",
+   "state": "IL",
+   "vote": "Yea"
+  },
+  {
+   "name": "Garcia (TX)",
+   "party": "D",
+   "state": "TX",
+   "vote": "Yea"
+  },
+  {
+   "name": "Gibbs",
+   "party": "R",
+   "state": "OH",
+   "vote": "Nay"
+  },
+  {
+   "name": "Gimenez",
+   "party": "R",
+   "state": "FL",
+   "vote": "Nay"
+  },
+  {
+   "name": "Gohmert",
+   "party": "R",
+   "state": "TX",
+   "vote": "Nay"
+  },
+  {
+   "name": "Golden",
+   "party": "D",
+   "state": "ME",
+   "vote": "Yea"
+  },
+  {
+   "name": "Gomez",
+   "party": "D",
+   "state": "CA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Gonzales, Tony",
+   "party": "R",
+   "state": "TX",
+   "vote": "Nay"
+  },
+  {
+   "name": "Gonzalez (OH)",
+   "party": "R",
+   "state": "OH",
+   "vote": "Nay"
+  },
+  {
+   "name": "Gonzalez, Vicente",
+   "party": "D",
+   "state": "TX",
+   "vote": "Yea"
+  },
+  {
+   "name": "Good (VA)",
+   "party": "R",
+   "state": "VA",
+   "vote": "Nay"
+  },
+  {
+   "name": "Gooden (TX)",
+   "party": "R",
+   "state": "TX",
+   "vote": "Nay"
+  },
+  {
+   "name": "Gosar",
+   "party": "R",
+   "state": "AZ",
+   "vote": "Nay"
+  },
+  {
+   "name": "Gottheimer",
+   "party": "D",
+   "state": "NJ",
+   "vote": "Yea"
+  },
+  {
+   "name": "Granger",
+   "party": "R",
+   "state": "TX",
+   "vote": "Nay"
+  },
+  {
+   "name": "Graves (LA)",
+   "party": "R",
+   "state": "LA",
+   "vote": "Nay"
+  },
+  {
+   "name": "Graves (MO)",
+   "party": "R",
+   "state": "MO",
+   "vote": "Nay"
+  },
+  {
+   "name": "Green (TN)",
+   "party": "R",
+   "state": "TN",
+   "vote": "Nay"
+  },
+  {
+   "name": "Green, Al (TX)",
+   "party": "D",
+   "state": "TX",
+   "vote": "Yea"
+  },
+  {
+   "name": "Greene (GA)",
+   "party": "R",
+   "state": "GA",
+   "vote": "Nay"
+  },
+  {
+   "name": "Griffith",
+   "party": "R",
+   "state": "VA",
+   "vote": "Nay"
+  },
+  {
+   "name": "Grijalva",
+   "party": "D",
+   "state": "AZ",
+   "vote": "Yea"
+  },
+  {
+   "name": "Grothman",
+   "party": "R",
+   "state": "WI",
+   "vote": "Nay"
+  },
+  {
+   "name": "Guest",
+   "party": "R",
+   "state": "MS",
+   "vote": "Nay"
+  },
+  {
+   "name": "Guthrie",
+   "party": "R",
+   "state": "KY",
+   "vote": "Nay"
+  },
+  {
+   "name": "Harder (CA)",
+   "party": "D",
+   "state": "CA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Harris",
+   "party": "R",
+   "state": "MD",
+   "vote": "Yea"
+  },
+  {
+   "name": "Harshbarger",
+   "party": "R",
+   "state": "TN",
+   "vote": "Nay"
+  },
+  {
+   "name": "Hartzler",
+   "party": "R",
+   "state": "MO",
+   "vote": "Not Voting"
+  },
+  {
+   "name": "Hayes",
+   "party": "D",
+   "state": "CT",
+   "vote": "Yea"
+  },
+  {
+   "name": "Hern",
+   "party": "R",
+   "state": "OK",
+   "vote": "Nay"
+  },
+  {
+   "name": "Herrell",
+   "party": "R",
+   "state": "NM",
+   "vote": "Nay"
+  },
+  {
+   "name": "Herrera Beutler",
+   "party": "R",
+   "state": "WA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Hice (GA)",
+   "party": "R",
+   "state": "GA",
+   "vote": "Nay"
+  },
+  {
+   "name": "Higgins (LA)",
+   "party": "R",
+   "state": "LA",
+   "vote": "Nay"
+  },
+  {
+   "name": "Higgins (NY)",
+   "party": "D",
+   "state": "NY",
+   "vote": "Yea"
+  },
+  {
+   "name": "Hill",
+   "party": "R",
+   "state": "AR",
+   "vote": "Nay"
+  },
+  {
+   "name": "Himes",
+   "party": "D",
+   "state": "CT",
+   "vote": "Yea"
+  },
+  {
+   "name": "Hinson",
+   "party": "R",
+   "state": "IA",
+   "vote": "Nay"
+  },
+  {
+   "name": "Hollingsworth",
+   "party": "R",
+   "state": "IN",
+   "vote": "Nay"
+  },
+  {
+   "name": "Horsford",
+   "party": "D",
+   "state": "NV",
+   "vote": "Yea"
+  },
+  {
+   "name": "Houlahan",
+   "party": "D",
+   "state": "PA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Hoyer",
+   "party": "D",
+   "state": "MD",
+   "vote": "Yea"
+  },
+  {
+   "name": "Hudson",
+   "party": "R",
+   "state": "NC",
+   "vote": "Yea"
+  },
+  {
+   "name": "Huffman",
+   "party": "D",
+   "state": "CA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Huizenga",
+   "party": "R",
+   "state": "MI",
+   "vote": "Nay"
+  },
+  {
+   "name": "Issa",
+   "party": "R",
+   "state": "CA",
+   "vote": "Nay"
+  },
+  {
+   "name": "Jackson",
+   "party": "R",
+   "state": "TX",
+   "vote": "Nay"
+  },
+  {
+   "name": "Jackson Lee",
+   "party": "D",
+   "state": "TX",
+   "vote": "Yea"
+  },
+  {
+   "name": "Jacobs (CA)",
+   "party": "D",
+   "state": "CA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Jacobs (NY)",
+   "party": "R",
+   "state": "NY",
+   "vote": "Nay"
+  },
+  {
+   "name": "Jayapal",
+   "party": "D",
+   "state": "WA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Jeffries",
+   "party": "D",
+   "state": "NY",
+   "vote": "Yea"
+  },
+  {
+   "name": "Johnson (GA)",
+   "party": "D",
+   "state": "GA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Johnson (LA)",
+   "party": "R",
+   "state": "LA",
+   "vote": "Nay"
+  },
+  {
+   "name": "Johnson (OH)",
+   "party": "R",
+   "state": "OH",
+   "vote": "Nay"
+  },
+  {
+   "name": "Johnson (SD)",
+   "party": "R",
+   "state": "SD",
+   "vote": "Nay"
+  },
+  {
+   "name": "Johnson (TX)",
+   "party": "D",
+   "state": "TX",
+   "vote": "Yea"
+  },
+  {
+   "name": "Jones",
+   "party": "D",
+   "state": "NY",
+   "vote": "Yea"
+  },
+  {
+   "name": "Jordan",
+   "party": "R",
+   "state": "OH",
+   "vote": "Nay"
+  },
+  {
+   "name": "Joyce (OH)",
+   "party": "R",
+   "state": "OH",
+   "vote": "Nay"
+  },
+  {
+   "name": "Joyce (PA)",
+   "party": "R",
+   "state": "PA",
+   "vote": "Nay"
+  },
+  {
+   "name": "Kahele",
+   "party": "D",
+   "state": "HI",
+   "vote": "Yea"
+  },
+  {
+   "name": "Kaptur",
+   "party": "D",
+   "state": "OH",
+   "vote": "Yea"
+  },
+  {
+   "name": "Katko",
+   "party": "R",
+   "state": "NY",
+   "vote": "Yea"
+  },
+  {
+   "name": "Keating",
+   "party": "D",
+   "state": "MA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Keller",
+   "party": "R",
+   "state": "PA",
+   "vote": "Nay"
+  },
+  {
+   "name": "Kelly (IL)",
+   "party": "D",
+   "state": "IL",
+   "vote": "Yea"
+  },
+  {
+   "name": "Kelly (MS)",
+   "party": "R",
+   "state": "MS",
+   "vote": "Nay"
+  },
+  {
+   "name": "Kelly (PA)",
+   "party": "R",
+   "state": "PA",
+   "vote": "Nay"
+  },
+  {
+   "name": "Khanna",
+   "party": "D",
+   "state": "CA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Kildee",
+   "party": "D",
+   "state": "MI",
+   "vote": "Yea"
+  },
+  {
+   "name": "Kilmer",
+   "party": "D",
+   "state": "WA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Kim (CA)",
+   "party": "R",
+   "state": "CA",
+   "vote": "Nay"
+  },
+  {
+   "name": "Kim (NJ)",
+   "party": "D",
+   "state": "NJ",
+   "vote": "Yea"
+  },
+  {
+   "name": "Kind",
+   "party": "D",
+   "state": "WI",
+   "vote": "Yea"
+  },
+  {
+   "name": "Kinzinger",
+   "party": "R",
+   "state": "IL",
+   "vote": "Nay"
+  },
+  {
+   "name": "Kirkpatrick",
+   "party": "D",
+   "state": "AZ",
+   "vote": "Yea"
+  },
+  {
+   "name": "Krishnamoorthi",
+   "party": "D",
+   "state": "IL",
+   "vote": "Yea"
+  },
+  {
+   "name": "Kuster",
+   "party": "D",
+   "state": "NH",
+   "vote": "Yea"
+  },
+  {
+   "name": "Kustoff",
+   "party": "R",
+   "state": "TN",
+   "vote": "Nay"
+  },
+  {
+   "name": "LaHood",
+   "party": "R",
+   "state": "IL",
+   "vote": "Nay"
+  },
+  {
+   "name": "LaMalfa",
+   "party": "R",
+   "state": "CA",
+   "vote": "Nay"
+  },
+  {
+   "name": "Lamb",
+   "party": "D",
+   "state": "PA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Lamborn",
+   "party": "R",
+   "state": "CO",
+   "vote": "Nay"
+  },
+  {
+   "name": "Langevin",
+   "party": "D",
+   "state": "RI",
+   "vote": "Yea"
+  },
+  {
+   "name": "Larsen (WA)",
+   "party": "D",
+   "state": "WA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Larson (CT)",
+   "party": "D",
+   "state": "CT",
+   "vote": "Yea"
+  },
+  {
+   "name": "Latta",
+   "party": "R",
+   "state": "OH",
+   "vote": "Nay"
+  },
+  {
+   "name": "LaTurner",
+   "party": "R",
+   "state": "KS",
+   "vote": "Nay"
+  },
+  {
+   "name": "Lawrence",
+   "party": "D",
+   "state": "MI",
+   "vote": "Yea"
+  },
+  {
+   "name": "Lawson (FL)",
+   "party": "D",
+   "state": "FL",
+   "vote": "Yea"
+  },
+  {
+   "name": "Lee (CA)",
+   "party": "D",
+   "state": "CA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Lee (NV)",
+   "party": "D",
+   "state": "NV",
+   "vote": "Yea"
+  },
+  {
+   "name": "Leger Fernandez",
+   "party": "D",
+   "state": "NM",
+   "vote": "Yea"
+  },
+  {
+   "name": "Lesko",
+   "party": "R",
+   "state": "AZ",
+   "vote": "Nay"
+  },
+  {
+   "name": "Letlow",
+   "party": "R",
+   "state": "LA",
+   "vote": "Nay"
+  },
+  {
+   "name": "Levin (CA)",
+   "party": "D",
+   "state": "CA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Levin (MI)",
+   "party": "D",
+   "state": "MI",
+   "vote": "Yea"
+  },
+  {
+   "name": "Lieu",
+   "party": "D",
+   "state": "CA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Lofgren",
+   "party": "D",
+   "state": "CA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Long",
+   "party": "R",
+   "state": "MO",
+   "vote": "Nay"
+  },
+  {
+   "name": "Loudermilk",
+   "party": "R",
+   "state": "GA",
+   "vote": "Nay"
+  },
+  {
+   "name": "Lowenthal",
+   "party": "D",
+   "state": "CA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Lucas",
+   "party": "R",
+   "state": "OK",
+   "vote": "Nay"
+  },
+  {
+   "name": "Luetkemeyer",
+   "party": "R",
+   "state": "MO",
+   "vote": "Nay"
+  },
+  {
+   "name": "Luria",
+   "party": "D",
+   "state": "VA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Lynch",
+   "party": "D",
+   "state": "MA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Mace",
+   "party": "R",
+   "state": "SC",
+   "vote": "Nay"
+  },
+  {
+   "name": "Malinowski",
+   "party": "D",
+   "state": "NJ",
+   "vote": "Yea"
+  },
+  {
+   "name": "Malliotakis",
+   "party": "R",
+   "state": "NY",
+   "vote": "Yea"
+  },
+  {
+   "name": "Maloney, Carolyn B.",
+   "party": "D",
+   "state": "NY",
+   "vote": "Yea"
+  },
+  {
+   "name": "Maloney, Sean",
+   "party": "D",
+   "state": "NY",
+   "vote": "Yea"
+  },
+  {
+   "name": "Mann",
+   "party": "R",
+   "state": "KS",
+   "vote": "Nay"
+  },
+  {
+   "name": "Manning",
+   "party": "D",
+   "state": "NC",
+   "vote": "Yea"
+  },
+  {
+   "name": "Massie",
+   "party": "R",
+   "state": "KY",
+   "vote": "Nay"
+  },
+  {
+   "name": "Mast",
+   "party": "R",
+   "state": "FL",
+   "vote": "Nay"
+  },
+  {
+   "name": "Matsui",
+   "party": "D",
+   "state": "CA",
+   "vote": "Yea"
+  },
+  {
+   "name": "McBath",
+   "party": "D",
+   "state": "GA",
+   "vote": "Yea"
+  },
+  {
+   "name": "McCarthy",
+   "party": "R",
+   "state": "CA",
+   "vote": "Nay"
+  },
+  {
+   "name": "McCaul",
+   "party": "R",
+   "state": "TX",
+   "vote": "Nay"
+  },
+  {
+   "name": "McClain",
+   "party": "R",
+   "state": "MI",
+   "vote": "Nay"
+  },
+  {
+   "name": "McClintock",
+   "party": "R",
+   "state": "CA",
+   "vote": "Nay"
+  },
+  {
+   "name": "McCollum",
+   "party": "D",
+   "state": "MN",
+   "vote": "Yea"
+  },
+  {
+   "name": "McEachin",
+   "party": "D",
+   "state": "VA",
+   "vote": "Yea"
+  },
+  {
+   "name": "McGovern",
+   "party": "D",
+   "state": "MA",
+   "vote": "Yea"
+  },
+  {
+   "name": "McHenry",
+   "party": "R",
+   "state": "NC",
+   "vote": "Nay"
+  },
+  {
+   "name": "McKinley",
+   "party": "R",
+   "state": "WV",
+   "vote": "Nay"
+  },
+  {
+   "name": "McNerney",
+   "party": "D",
+   "state": "CA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Meeks",
+   "party": "D",
+   "state": "NY",
+   "vote": "Yea"
+  },
+  {
+   "name": "Meijer",
+   "party": "R",
+   "state": "MI",
+   "vote": "Nay"
+  },
+  {
+   "name": "Meng",
+   "party": "D",
+   "state": "NY",
+   "vote": "Yea"
+  },
+  {
+   "name": "Meuser",
+   "party": "R",
+   "state": "PA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Mfume",
+   "party": "D",
+   "state": "MD",
+   "vote": "Yea"
+  },
+  {
+   "name": "Miller (IL)",
+   "party": "R",
+   "state": "IL",
+   "vote": "Nay"
+  },
+  {
+   "name": "Miller (WV)",
+   "party": "R",
+   "state": "WV",
+   "vote": "Nay"
+  },
+  {
+   "name": "Miller-Meeks",
+   "party": "R",
+   "state": "IA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Moolenaar",
+   "party": "R",
+   "state": "MI",
+   "vote": "Nay"
+  },
+  {
+   "name": "Mooney",
+   "party": "R",
+   "state": "WV",
+   "vote": "Nay"
+  },
+  {
+   "name": "Moore (AL)",
+   "party": "R",
+   "state": "AL",
+   "vote": "Nay"
+  },
+  {
+   "name": "Moore (UT)",
+   "party": "R",
+   "state": "UT",
+   "vote": "Nay"
+  },
+  {
+   "name": "Moore (WI)",
+   "party": "D",
+   "state": "WI",
+   "vote": "Yea"
+  },
+  {
+   "name": "Morelle",
+   "party": "D",
+   "state": "NY",
+   "vote": "Yea"
+  },
+  {
+   "name": "Moulton",
+   "party": "D",
+   "state": "MA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Mrvan",
+   "party": "D",
+   "state": "IN",
+   "vote": "Yea"
+  },
+  {
+   "name": "Mullin",
+   "party": "R",
+   "state": "OK",
+   "vote": "Nay"
+  },
+  {
+   "name": "Murphy (FL)",
+   "party": "D",
+   "state": "FL",
+   "vote": "Yea"
+  },
+  {
+   "name": "Murphy (NC)",
+   "party": "R",
+   "state": "NC",
+   "vote": "Nay"
+  },
+  {
+   "name": "Nadler",
+   "party": "D",
+   "state": "NY",
+   "vote": "Yea"
+  },
+  {
+   "name": "Napolitano",
+   "party": "D",
+   "state": "CA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Neal",
+   "party": "D",
+   "state": "MA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Neguse",
+   "party": "D",
+   "state": "CO",
+   "vote": "Yea"
+  },
+  {
+   "name": "Nehls",
+   "party": "R",
+   "state": "TX",
+   "vote": "Nay"
+  },
+  {
+   "name": "Newhouse",
+   "party": "R",
+   "state": "WA",
+   "vote": "Nay"
+  },
+  {
+   "name": "Newman",
+   "party": "D",
+   "state": "IL",
+   "vote": "Yea"
+  },
+  {
+   "name": "Norcross",
+   "party": "D",
+   "state": "NJ",
+   "vote": "Yea"
+  },
+  {
+   "name": "Norman",
+   "party": "R",
+   "state": "SC",
+   "vote": "Nay"
+  },
+  {
+   "name": "O'Halleran",
+   "party": "D",
+   "state": "AZ",
+   "vote": "Yea"
+  },
+  {
+   "name": "Obernolte",
+   "party": "R",
+   "state": "CA",
+   "vote": "Nay"
+  },
+  {
+   "name": "Ocasio-Cortez",
+   "party": "D",
+   "state": "NY",
+   "vote": "Yea"
+  },
+  {
+   "name": "Omar",
+   "party": "D",
+   "state": "MN",
+   "vote": "Yea"
+  },
+  {
+   "name": "Owens",
+   "party": "R",
+   "state": "UT",
+   "vote": "Nay"
+  },
+  {
+   "name": "Palazzo",
+   "party": "R",
+   "state": "MS",
+   "vote": "Nay"
+  },
+  {
+   "name": "Pallone",
+   "party": "D",
+   "state": "NJ",
+   "vote": "Yea"
+  },
+  {
+   "name": "Palmer",
+   "party": "R",
+   "state": "AL",
+   "vote": "Nay"
+  },
+  {
+   "name": "Panetta",
+   "party": "D",
+   "state": "CA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Pappas",
+   "party": "D",
+   "state": "NH",
+   "vote": "Yea"
+  },
+  {
+   "name": "Pascrell",
+   "party": "D",
+   "state": "NJ",
+   "vote": "Yea"
+  },
+  {
+   "name": "Payne",
+   "party": "D",
+   "state": "NJ",
+   "vote": "Yea"
+  },
+  {
+   "name": "Pence",
+   "party": "R",
+   "state": "IN",
+   "vote": "Nay"
+  },
+  {
+   "name": "Perlmutter",
+   "party": "D",
+   "state": "CO",
+   "vote": "Yea"
+  },
+  {
+   "name": "Perry",
+   "party": "R",
+   "state": "PA",
+   "vote": "Nay"
+  },
+  {
+   "name": "Peters",
+   "party": "D",
+   "state": "CA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Pfluger",
+   "party": "R",
+   "state": "TX",
+   "vote": "Nay"
+  },
+  {
+   "name": "Phillips",
+   "party": "D",
+   "state": "MN",
+   "vote": "Yea"
+  },
+  {
+   "name": "Pingree",
+   "party": "D",
+   "state": "ME",
+   "vote": "Yea"
+  },
+  {
+   "name": "Pocan",
+   "party": "D",
+   "state": "WI",
+   "vote": "Yea"
+  },
+  {
+   "name": "Porter",
+   "party": "D",
+   "state": "CA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Posey",
+   "party": "R",
+   "state": "FL",
+   "vote": "Yea"
+  },
+  {
+   "name": "Pressley",
+   "party": "D",
+   "state": "MA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Price (NC)",
+   "party": "D",
+   "state": "NC",
+   "vote": "Yea"
+  },
+  {
+   "name": "Quigley",
+   "party": "D",
+   "state": "IL",
+   "vote": "Yea"
+  },
+  {
+   "name": "Raskin",
+   "party": "D",
+   "state": "MD",
+   "vote": "Yea"
+  },
+  {
+   "name": "Reed",
+   "party": "R",
+   "state": "NY",
+   "vote": "Nay"
+  },
+  {
+   "name": "Reschenthaler",
+   "party": "R",
+   "state": "PA",
+   "vote": "Nay"
+  },
+  {
+   "name": "Rice (NY)",
+   "party": "D",
+   "state": "NY",
+   "vote": "Yea"
+  },
+  {
+   "name": "Rice (SC)",
+   "party": "R",
+   "state": "SC",
+   "vote": "Nay"
+  },
+  {
+   "name": "Rodgers (WA)",
+   "party": "R",
+   "state": "WA",
+   "vote": "Nay"
+  },
+  {
+   "name": "Rogers (AL)",
+   "party": "R",
+   "state": "AL",
+   "vote": "Nay"
+  },
+  {
+   "name": "Rogers (KY)",
+   "party": "R",
+   "state": "KY",
+   "vote": "Nay"
+  },
+  {
+   "name": "Rose",
+   "party": "R",
+   "state": "TN",
+   "vote": "Nay"
+  },
+  {
+   "name": "Rosendale",
+   "party": "R",
+   "state": "MT",
+   "vote": "Nay"
+  },
+  {
+   "name": "Ross",
+   "party": "D",
+   "state": "NC",
+   "vote": "Yea"
+  },
+  {
+   "name": "Rouzer",
+   "party": "R",
+   "state": "NC",
+   "vote": "Nay"
+  },
+  {
+   "name": "Roy",
+   "party": "R",
+   "state": "TX",
+   "vote": "Nay"
+  },
+  {
+   "name": "Roybal-Allard",
+   "party": "D",
+   "state": "CA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Ruiz",
+   "party": "D",
+   "state": "CA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Ruppersberger",
+   "party": "D",
+   "state": "MD",
+   "vote": "Yea"
+  },
+  {
+   "name": "Rush",
+   "party": "D",
+   "state": "IL",
+   "vote": "Yea"
+  },
+  {
+   "name": "Rutherford",
+   "party": "R",
+   "state": "FL",
+   "vote": "Nay"
+  },
+  {
+   "name": "Ryan",
+   "party": "D",
+   "state": "OH",
+   "vote": "Yea"
+  },
+  {
+   "name": "Salazar",
+   "party": "R",
+   "state": "FL",
+   "vote": "Nay"
+  },
+  {
+   "name": "Sanchez",
+   "party": "D",
+   "state": "CA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Sarbanes",
+   "party": "D",
+   "state": "MD",
+   "vote": "Yea"
+  },
+  {
+   "name": "Scalise",
+   "party": "R",
+   "state": "LA",
+   "vote": "Nay"
+  },
+  {
+   "name": "Scanlon",
+   "party": "D",
+   "state": "PA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Schakowsky",
+   "party": "D",
+   "state": "IL",
+   "vote": "Yea"
+  },
+  {
+   "name": "Schiff",
+   "party": "D",
+   "state": "CA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Schneider",
+   "party": "D",
+   "state": "IL",
+   "vote": "Yea"
+  },
+  {
+   "name": "Schrader",
+   "party": "D",
+   "state": "OR",
+   "vote": "Yea"
+  },
+  {
+   "name": "Schrier",
+   "party": "D",
+   "state": "WA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Schweikert",
+   "party": "R",
+   "state": "AZ",
+   "vote": "Nay"
+  },
+  {
+   "name": "Scott (VA)",
+   "party": "D",
+   "state": "VA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Scott, Austin",
+   "party": "R",
+   "state": "GA",
+   "vote": "Nay"
+  },
+  {
+   "name": "Scott, David",
+   "party": "D",
+   "state": "GA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Sessions",
+   "party": "R",
+   "state": "TX",
+   "vote": "Nay"
+  },
+  {
+   "name": "Sewell",
+   "party": "D",
+   "state": "AL",
+   "vote": "Yea"
+  },
+  {
+   "name": "Sherman",
+   "party": "D",
+   "state": "CA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Sherrill",
+   "party": "D",
+   "state": "NJ",
+   "vote": "Yea"
+  },
+  {
+   "name": "Simpson",
+   "party": "R",
+   "state": "ID",
+   "vote": "Nay"
+  },
+  {
+   "name": "Sires",
+   "party": "D",
+   "state": "NJ",
+   "vote": "Yea"
+  },
+  {
+   "name": "Slotkin",
+   "party": "D",
+   "state": "MI",
+   "vote": "Yea"
+  },
+  {
+   "name": "Smith (MO)",
+   "party": "R",
+   "state": "MO",
+   "vote": "Nay"
+  },
+  {
+   "name": "Smith (NE)",
+   "party": "R",
+   "state": "NE",
+   "vote": "Nay"
+  },
+  {
+   "name": "Smith (NJ)",
+   "party": "R",
+   "state": "NJ",
+   "vote": "Yea"
+  },
+  {
+   "name": "Smith (WA)",
+   "party": "D",
+   "state": "WA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Smucker",
+   "party": "R",
+   "state": "PA",
+   "vote": "Nay"
+  },
+  {
+   "name": "Soto",
+   "party": "D",
+   "state": "FL",
+   "vote": "Yea"
+  },
+  {
+   "name": "Spanberger",
+   "party": "D",
+   "state": "VA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Spartz",
+   "party": "R",
+   "state": "IN",
+   "vote": "Nay"
+  },
+  {
+   "name": "Speier",
+   "party": "D",
+   "state": "CA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Stansbury",
+   "party": "D",
+   "state": "NM",
+   "vote": "Yea"
+  },
+  {
+   "name": "Stanton",
+   "party": "D",
+   "state": "AZ",
+   "vote": "Yea"
+  },
+  {
+   "name": "Stauber",
+   "party": "R",
+   "state": "MN",
+   "vote": "Nay"
+  },
+  {
+   "name": "Steel",
+   "party": "R",
+   "state": "CA",
+   "vote": "Nay"
+  },
+  {
+   "name": "Stefanik",
+   "party": "R",
+   "state": "NY",
+   "vote": "Nay"
+  },
+  {
+   "name": "Steil",
+   "party": "R",
+   "state": "WI",
+   "vote": "Nay"
+  },
+  {
+   "name": "Steube",
+   "party": "R",
+   "state": "FL",
+   "vote": "Nay"
+  },
+  {
+   "name": "Stevens",
+   "party": "D",
+   "state": "MI",
+   "vote": "Yea"
+  },
+  {
+   "name": "Stewart",
+   "party": "R",
+   "state": "UT",
+   "vote": "Nay"
+  },
+  {
+   "name": "Strickland",
+   "party": "D",
+   "state": "WA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Suozzi",
+   "party": "D",
+   "state": "NY",
+   "vote": "Yea"
+  },
+  {
+   "name": "Swalwell",
+   "party": "D",
+   "state": "CA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Takano",
+   "party": "D",
+   "state": "CA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Taylor",
+   "party": "R",
+   "state": "TX",
+   "vote": "Nay"
+  },
+  {
+   "name": "Tenney",
+   "party": "R",
+   "state": "NY",
+   "vote": "Nay"
+  },
+  {
+   "name": "Thompson (CA)",
+   "party": "D",
+   "state": "CA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Thompson (MS)",
+   "party": "D",
+   "state": "MS",
+   "vote": "Yea"
+  },
+  {
+   "name": "Thompson (PA)",
+   "party": "R",
+   "state": "PA",
+   "vote": "Nay"
+  },
+  {
+   "name": "Tiffany",
+   "party": "R",
+   "state": "WI",
+   "vote": "Nay"
+  },
+  {
+   "name": "Timmons",
+   "party": "R",
+   "state": "SC",
+   "vote": "Nay"
+  },
+  {
+   "name": "Titus",
+   "party": "D",
+   "state": "NV",
+   "vote": "Yea"
+  },
+  {
+   "name": "Tlaib",
+   "party": "D",
+   "state": "MI",
+   "vote": "Yea"
+  },
+  {
+   "name": "Tonko",
+   "party": "D",
+   "state": "NY",
+   "vote": "Yea"
+  },
+  {
+   "name": "Torres (CA)",
+   "party": "D",
+   "state": "CA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Torres (NY)",
+   "party": "D",
+   "state": "NY",
+   "vote": "Yea"
+  },
+  {
+   "name": "Trahan",
+   "party": "D",
+   "state": "MA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Trone",
+   "party": "D",
+   "state": "MD",
+   "vote": "Yea"
+  },
+  {
+   "name": "Turner",
+   "party": "R",
+   "state": "OH",
+   "vote": "Nay"
+  },
+  {
+   "name": "Underwood",
+   "party": "D",
+   "state": "IL",
+   "vote": "Yea"
+  },
+  {
+   "name": "Upton",
+   "party": "R",
+   "state": "MI",
+   "vote": "Yea"
+  },
+  {
+   "name": "Valadao",
+   "party": "R",
+   "state": "CA",
+   "vote": "Nay"
+  },
+  {
+   "name": "Van Drew",
+   "party": "R",
+   "state": "NJ",
+   "vote": "Nay"
+  },
+  {
+   "name": "Van Duyne",
+   "party": "R",
+   "state": "TX",
+   "vote": "Nay"
+  },
+  {
+   "name": "Vargas",
+   "party": "D",
+   "state": "CA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Veasey",
+   "party": "D",
+   "state": "TX",
+   "vote": "Yea"
+  },
+  {
+   "name": "Vela",
+   "party": "D",
+   "state": "TX",
+   "vote": "Yea"
+  },
+  {
+   "name": "Velazquez",
+   "party": "D",
+   "state": "NY",
+   "vote": "Yea"
+  },
+  {
+   "name": "Wagner",
+   "party": "R",
+   "state": "MO",
+   "vote": "Nay"
+  },
+  {
+   "name": "Walberg",
+   "party": "R",
+   "state": "MI",
+   "vote": "Nay"
+  },
+  {
+   "name": "Walorski",
+   "party": "R",
+   "state": "IN",
+   "vote": "Nay"
+  },
+  {
+   "name": "Waltz",
+   "party": "R",
+   "state": "FL",
+   "vote": "Nay"
+  },
+  {
+   "name": "Wasserman Schultz",
+   "party": "D",
+   "state": "FL",
+   "vote": "Yea"
+  },
+  {
+   "name": "Waters",
+   "party": "D",
+   "state": "CA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Watson Coleman",
+   "party": "D",
+   "state": "NJ",
+   "vote": "Yea"
+  },
+  {
+   "name": "Weber (TX)",
+   "party": "R",
+   "state": "TX",
+   "vote": "Nay"
+  },
+  {
+   "name": "Webster (FL)",
+   "party": "R",
+   "state": "FL",
+   "vote": "Nay"
+  },
+  {
+   "name": "Welch",
+   "party": "D",
+   "state": "VT",
+   "vote": "Yea"
+  },
+  {
+   "name": "Wenstrup",
+   "party": "R",
+   "state": "OH",
+   "vote": "Nay"
+  },
+  {
+   "name": "Westerman",
+   "party": "R",
+   "state": "AR",
+   "vote": "Nay"
+  },
+  {
+   "name": "Wexton",
+   "party": "D",
+   "state": "VA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Wild",
+   "party": "D",
+   "state": "PA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Williams (GA)",
+   "party": "D",
+   "state": "GA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Williams (TX)",
+   "party": "R",
+   "state": "TX",
+   "vote": "Nay"
+  },
+  {
+   "name": "Wilson (FL)",
+   "party": "D",
+   "state": "FL",
+   "vote": "Yea"
+  },
+  {
+   "name": "Wilson (SC)",
+   "party": "R",
+   "state": "SC",
+   "vote": "Nay"
+  },
+  {
+   "name": "Wittman",
+   "party": "R",
+   "state": "VA",
+   "vote": "Nay"
+  },
+  {
+   "name": "Womack",
+   "party": "R",
+   "state": "AR",
+   "vote": "Nay"
+  },
+  {
+   "name": "Yarmuth",
+   "party": "D",
+   "state": "KY",
+   "vote": "Yea"
+  },
+  {
+   "name": "Zeldin",
+   "party": "R",
+   "state": "NY",
+   "vote": "Nay"
+  }
+ ],
+ "senate_2022_vote314": [
+  {
+   "name": "Tammy Baldwin",
+   "party": "D",
+   "state": "WI",
+   "vote": "Yea"
+  },
+  {
+   "name": "John Barrasso",
+   "party": "R",
+   "state": "WY",
+   "vote": "Nay"
+  },
+  {
+   "name": "Michael Bennet",
+   "party": "D",
+   "state": "CO",
+   "vote": "Yea"
+  },
+  {
+   "name": "Marsha Blackburn",
+   "party": "R",
+   "state": "TN",
+   "vote": "Nay"
+  },
+  {
+   "name": "Richard Blumenthal",
+   "party": "D",
+   "state": "CT",
+   "vote": "Yea"
+  },
+  {
+   "name": "Roy Blunt",
+   "party": "R",
+   "state": "MO",
+   "vote": "Nay"
+  },
+  {
+   "name": "Cory Booker",
+   "party": "D",
+   "state": "NJ",
+   "vote": "Yea"
+  },
+  {
+   "name": "John Boozman",
+   "party": "R",
+   "state": "AR",
+   "vote": "Nay"
+  },
+  {
+   "name": "Mike Braun",
+   "party": "R",
+   "state": "IN",
+   "vote": "Nay"
+  },
+  {
+   "name": "Sherrod  Brown",
+   "party": "D",
+   "state": "OH",
+   "vote": "Yea"
+  },
+  {
+   "name": "Richard Burr",
+   "party": "R",
+   "state": "NC",
+   "vote": "Nay"
+  },
+  {
+   "name": "Maria Cantwell",
+   "party": "D",
+   "state": "WA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Shelley Capito",
+   "party": "R",
+   "state": "WV",
+   "vote": "Nay"
+  },
+  {
+   "name": "Ben Cardin",
+   "party": "D",
+   "state": "MD",
+   "vote": "Yea"
+  },
+  {
+   "name": "Thomas Carper",
+   "party": "D",
+   "state": "DE",
+   "vote": "Yea"
+  },
+  {
+   "name": "Bob Casey",
+   "party": "D",
+   "state": "PA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Bill Cassidy",
+   "party": "R",
+   "state": "LA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Susan Collins",
+   "party": "R",
+   "state": "ME",
+   "vote": "Yea"
+  },
+  {
+   "name": "Christopher Coons",
+   "party": "D",
+   "state": "DE",
+   "vote": "Yea"
+  },
+  {
+   "name": "John Cornyn",
+   "party": "R",
+   "state": "TX",
+   "vote": "Nay"
+  },
+  {
+   "name": "Catherine Cortez Masto",
+   "party": "D",
+   "state": "NV",
+   "vote": "Yea"
+  },
+  {
+   "name": "Tom Cotton",
+   "party": "R",
+   "state": "AR",
+   "vote": "Nay"
+  },
+  {
+   "name": "Kevin Cramer",
+   "party": "R",
+   "state": "ND",
+   "vote": "Nay"
+  },
+  {
+   "name": "Mike Crapo",
+   "party": "R",
+   "state": "ID",
+   "vote": "Nay"
+  },
+  {
+   "name": "Ted Cruz",
+   "party": "R",
+   "state": "TX",
+   "vote": "Nay"
+  },
+  {
+   "name": "Steve Daines",
+   "party": "R",
+   "state": "MT",
+   "vote": "Nay"
+  },
+  {
+   "name": "Tammy Duckworth",
+   "party": "D",
+   "state": "IL",
+   "vote": "Yea"
+  },
+  {
+   "name": "Richard Durbin",
+   "party": "D",
+   "state": "IL",
+   "vote": "Yea"
+  },
+  {
+   "name": "Joni Ernst",
+   "party": "R",
+   "state": "IA",
+   "vote": "Nay"
+  },
+  {
+   "name": "Dianne Feinstein",
+   "party": "D",
+   "state": "CA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Deb Fischer",
+   "party": "R",
+   "state": "NE",
+   "vote": "Nay"
+  },
+  {
+   "name": "Kirsten Gillibrand",
+   "party": "D",
+   "state": "NY",
+   "vote": "Yea"
+  },
+  {
+   "name": "Lindsey Graham",
+   "party": "R",
+   "state": "SC",
+   "vote": "Nay"
+  },
+  {
+   "name": "Charles Grassley",
+   "party": "R",
+   "state": "IA",
+   "vote": "Nay"
+  },
+  {
+   "name": "Bill Hagerty",
+   "party": "R",
+   "state": "TN",
+   "vote": "Nay"
+  },
+  {
+   "name": "Maggie Hassan",
+   "party": "D",
+   "state": "NH",
+   "vote": "Yea"
+  },
+  {
+   "name": "Josh Hawley",
+   "party": "R",
+   "state": "MO",
+   "vote": "Yea"
+  },
+  {
+   "name": "Martin Heinrich",
+   "party": "D",
+   "state": "NM",
+   "vote": "Yea"
+  },
+  {
+   "name": "John Hickenlooper",
+   "party": "D",
+   "state": "CO",
+   "vote": "Yea"
+  },
+  {
+   "name": "Mazie Hirono",
+   "party": "D",
+   "state": "HI",
+   "vote": "Yea"
+  },
+  {
+   "name": "John Hoeven",
+   "party": "R",
+   "state": "ND",
+   "vote": "Nay"
+  },
+  {
+   "name": "Cindy Hyde-Smith",
+   "party": "R",
+   "state": "MS",
+   "vote": "Yea"
+  },
+  {
+   "name": "Jim Inhofe",
+   "party": "R",
+   "state": "OK",
+   "vote": "Nay"
+  },
+  {
+   "name": "Ron Johnson",
+   "party": "R",
+   "state": "WI",
+   "vote": "Nay"
+  },
+  {
+   "name": "Timothy Kaine",
+   "party": "D",
+   "state": "VA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Mark Kelly",
+   "party": "D",
+   "state": "AZ",
+   "vote": "Yea"
+  },
+  {
+   "name": "John Kennedy",
+   "party": "R",
+   "state": "LA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Angus King",
+   "party": "I",
+   "state": "ME",
+   "vote": "Yea"
+  },
+  {
+   "name": "Amy Klobuchar",
+   "party": "D",
+   "state": "MN",
+   "vote": "Yea"
+  },
+  {
+   "name": "James Lankford",
+   "party": "R",
+   "state": "OK",
+   "vote": "Nay"
+  },
+  {
+   "name": "Patrick Leahy",
+   "party": "D",
+   "state": "VT",
+   "vote": "Yea"
+  },
+  {
+   "name": "Mike Lee",
+   "party": "R",
+   "state": "UT",
+   "vote": "Nay"
+  },
+  {
+   "name": "Ben Lujan",
+   "party": "D",
+   "state": "NM",
+   "vote": "Yea"
+  },
+  {
+   "name": "Cynthia Lummis",
+   "party": "R",
+   "state": "WY",
+   "vote": "Nay"
+  },
+  {
+   "name": "Joseph Manchin",
+   "party": "D",
+   "state": "WV",
+   "vote": "Yea"
+  },
+  {
+   "name": "Edward Markey",
+   "party": "D",
+   "state": "MA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Roger Marshall",
+   "party": "R",
+   "state": "KS",
+   "vote": "Nay"
+  },
+  {
+   "name": "Mitch McConnell",
+   "party": "R",
+   "state": "KY",
+   "vote": "Nay"
+  },
+  {
+   "name": "Robert Menendez",
+   "party": "D",
+   "state": "NJ",
+   "vote": "Yea"
+  },
+  {
+   "name": "Jeff Merkley",
+   "party": "D",
+   "state": "OR",
+   "vote": "Yea"
+  },
+  {
+   "name": "Jerry Moran",
+   "party": "R",
+   "state": "KS",
+   "vote": "Nay"
+  },
+  {
+   "name": "Lisa Murkowski",
+   "party": "R",
+   "state": "AK",
+   "vote": "Yea"
+  },
+  {
+   "name": "Christopher Murphy",
+   "party": "D",
+   "state": "CT",
+   "vote": "Yea"
+  },
+  {
+   "name": "Patty Murray",
+   "party": "D",
+   "state": "WA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Jon Ossoff",
+   "party": "D",
+   "state": "GA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Alex Padilla",
+   "party": "D",
+   "state": "CA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Rand Paul",
+   "party": "R",
+   "state": "KY",
+   "vote": "Nay"
+  },
+  {
+   "name": "Gary Peters",
+   "party": "D",
+   "state": "MI",
+   "vote": "Yea"
+  },
+  {
+   "name": "Rob Portman",
+   "party": "R",
+   "state": "OH",
+   "vote": "Nay"
+  },
+  {
+   "name": "John Reed",
+   "party": "D",
+   "state": "RI",
+   "vote": "Yea"
+  },
+  {
+   "name": "James  Risch",
+   "party": "R",
+   "state": "ID",
+   "vote": "Nay"
+  },
+  {
+   "name": "Mitt Romney",
+   "party": "R",
+   "state": "UT",
+   "vote": "Nay"
+  },
+  {
+   "name": "Jacklyn Rosen",
+   "party": "D",
+   "state": "NV",
+   "vote": "Yea"
+  },
+  {
+   "name": "Mike Rounds",
+   "party": "R",
+   "state": "SD",
+   "vote": "Nay"
+  },
+  {
+   "name": "Marco Rubio",
+   "party": "R",
+   "state": "FL",
+   "vote": "Nay"
+  },
+  {
+   "name": "Bernard Sanders",
+   "party": "I",
+   "state": "VT",
+   "vote": "Yea"
+  },
+  {
+   "name": "Ben Sasse",
+   "party": "R",
+   "state": "NE",
+   "vote": "Nay"
+  },
+  {
+   "name": "Brian Schatz",
+   "party": "D",
+   "state": "HI",
+   "vote": "Yea"
+  },
+  {
+   "name": "Charles Schumer",
+   "party": "D",
+   "state": "NY",
+   "vote": "Yea"
+  },
+  {
+   "name": "Rick Scott",
+   "party": "R",
+   "state": "FL",
+   "vote": "Nay"
+  },
+  {
+   "name": "Tim Scott",
+   "party": "R",
+   "state": "SC",
+   "vote": "Nay"
+  },
+  {
+   "name": "Jeanne Shaheen",
+   "party": "D",
+   "state": "NH",
+   "vote": "Yea"
+  },
+  {
+   "name": "Richard Shelby",
+   "party": "R",
+   "state": "AL",
+   "vote": "Nay"
+  },
+  {
+   "name": "Kyrsten Sinema",
+   "party": "D",
+   "state": "AZ",
+   "vote": "Yea"
+  },
+  {
+   "name": "Tina Smith",
+   "party": "D",
+   "state": "MN",
+   "vote": "Yea"
+  },
+  {
+   "name": "Debbie Stabenow",
+   "party": "D",
+   "state": "MI",
+   "vote": "Yea"
+  },
+  {
+   "name": "Dan Sullivan",
+   "party": "R",
+   "state": "AK",
+   "vote": "Yea"
+  },
+  {
+   "name": "Jon Tester",
+   "party": "D",
+   "state": "MT",
+   "vote": "Yea"
+  },
+  {
+   "name": "John Thune",
+   "party": "R",
+   "state": "SD",
+   "vote": "Nay"
+  },
+  {
+   "name": "Thomas Tillis",
+   "party": "R",
+   "state": "NC",
+   "vote": "Nay"
+  },
+  {
+   "name": "Patrick Toomey",
+   "party": "R",
+   "state": "PA",
+   "vote": "Nay"
+  },
+  {
+   "name": "Tommy Tuberville",
+   "party": "R",
+   "state": "AL",
+   "vote": "Nay"
+  },
+  {
+   "name": "Chris Van Hollen",
+   "party": "D",
+   "state": "MD",
+   "vote": "Yea"
+  },
+  {
+   "name": "Mark Warner",
+   "party": "D",
+   "state": "VA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Raphael Warnock",
+   "party": "D",
+   "state": "GA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Elizabeth Warren",
+   "party": "D",
+   "state": "MA",
+   "vote": "Yea"
+  },
+  {
+   "name": "Sheldon Whitehouse",
+   "party": "D",
+   "state": "RI",
+   "vote": "Yea"
+  },
+  {
+   "name": "Roger Wicker",
+   "party": "R",
+   "state": "MS",
+   "vote": "Nay"
+  },
+  {
+   "name": "Ron Wyden",
+   "party": "D",
+   "state": "OR",
+   "vote": "Yea"
+  },
+  {
+   "name": "Todd Young",
+   "party": "R",
+   "state": "IN",
+   "vote": "Nay"
+  }
+ ]
+}

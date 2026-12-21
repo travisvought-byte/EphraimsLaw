@@ -1,0 +1,127 @@
+{
+ "note": "Allegations in lawsuits and complaints are accusations, not findings.",
+ "cases": [
+  {
+   "name": "FTC v. Caremark, Express Scripts and OptumRx (insulin, administrative case, Matter 221-0114)",
+   "brought_by": "Federal Trade Commission",
+   "against": "Caremark Rx and Zinc Health Services (CVS); Express Scripts and Ascent Health Services (Cigna); OptumRx and Emisar Pharma Services (UnitedHealth)",
+   "alleged": "FTC alleges the three PBMs built a rebate system that artificially inflated insulin list prices, keeping rebates and list-price-based fees while patients' out-of-pocket costs, tied to list price, rose.",
+   "filed": "September 2024",
+   "status": "Express Scripts settled February 2026. Caremark settled July 14, 2026 (proposed consent order: pass rebates through at point of sale, delink fees from list price, cap insulin out-of-pocket costs in affordability programs, stop disfavoring low-list-price versions, monitor). Optum withdrawn from adjudication (Mar 2026 joint motion) so the FTC can consider a proposed consent agreement; not settled as of check.",
+   "sources": [
+    {
+     "label": "FTC press release, Caremark settlement (Jul 14, 2026)",
+     "url": "https://www.ftc.gov/news-events/news/press-releases/2026/07/ftc-secures-major-settlement-caremark-resolving-antitrust-case-against-second-drug-middleman"
+    },
+    {
+     "label": "FTC joint motion to withdraw Caremark from adjudication (Mar 23, 2026)",
+     "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/615086.2026.03.23_joint_motion_to_withdraw_caremark_from_adjudication_public.pdf"
+    },
+    {
+     "label": "Goodwin alert: Express Scripts settles (Feb 2026, news)",
+     "url": "https://www.goodwinlaw.com/en/insights/publications/2026/02/alerts-lifesciences-antc-express-scripts-settles-pbm-ftc-action"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "name": "In re Insulin Pricing Litigation, MDL No. 3080 (D.N.J., 2:23-md-03080)",
+   "brought_by": "Consolidated plaintiffs: states, cities and counties, health plans/payers, and individuals (e.g. City of Philadelphia direct-filed Dec 2025)",
+   "against": "Eli Lilly, Novo Nordisk, Sanofi, CVS Caremark, Express Scripts, OptumRx",
+   "alleged": "Plaintiffs allege manufacturers and PBMs coordinated to raise insulin list prices in exchange for rebates and formulary placement, overcharging payers and patients.",
+   "filed": "MDL created 2023",
+   "status": "Pending; court continues issuing case management orders (CMO 24-26 posted). No global resolution found.",
+   "sources": [
+    {
+     "label": "D.N.J. Initial CMO",
+     "url": "https://www.njd.uscourts.gov/sites/njd/files/MDL3080_InitialCMO.pdf"
+    },
+    {
+     "label": "D.N.J. CMO 26",
+     "url": "https://www.njd.uscourts.gov/sites/njd/files/MDL3080_CMO26.pdf"
+    },
+    {
+     "label": "City of Philadelphia direct-filed complaint",
+     "url": "https://www.phila.gov/media/20251223124600/City-of-Phila.-v.-Eli-Lilly-and-Company-et-al.-Direct-Filed-Complaint.pdf"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "name": "Minnesota v. Eli Lilly, Novo Nordisk, Sanofi (insulin pricing)",
+   "brought_by": "Minnesota Attorney General Keith Ellison",
+   "against": "Eli Lilly, Novo Nordisk, Sanofi",
+   "alleged": "State alleged price-gouging and deceptive insulin list pricing.",
+   "filed": "",
+   "status": "Settled with all three: Eli Lilly Feb 7, 2024; Sanofi Jul 23, 2024; Novo Nordisk Jan 27, 2025 -- $35/month insulin for Minnesotans.",
+   "sources": [
+    {
+     "label": "MN AG: Eli Lilly settlement",
+     "url": "https://ag.state.mn.us/Office/Communications/2024/02/07_EliLilly.asp"
+    },
+    {
+     "label": "MN AG: Sanofi settlement",
+     "url": "https://www.ag.state.mn.us/Office/Communications/2024/07/23_Sanofi.asp"
+    },
+    {
+     "label": "MN AG: Novo Nordisk settlement",
+     "url": "https://www.ag.state.mn.us/Office/Communications/2025/01/27_NovoNordisk.asp"
+    },
+    {
+     "label": "MN AG $35 insulin page",
+     "url": "https://ag.state.mn.us/MNinsulin35/"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "name": "Delaware v. Eli Lilly et al. (insulin)",
+   "brought_by": "Delaware Attorney General Kathy Jennings",
+   "against": "Eli Lilly, Novo Nordisk, Sanofi, CVS Caremark, Express Scripts, OptumRx",
+   "alleged": "State alleges PBMs used control of pricing, dispensing and reimbursement to coordinate with manufacturers and illegally raise insulin prices.",
+   "filed": "2026-01-13 (Delaware Court of Chancery)",
+   "status": "Pending (no resolution found).",
+   "sources": [
+    {
+     "label": "Delaware DOJ announcement (Jan 14, 2026)",
+     "url": "https://news.delaware.gov/2026/01/14/ag-jennings-sues-big-pharma-over-insulin-price-hikes/"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "name": "Iowa v. Eli Lilly et al. (insulin)",
+   "brought_by": "Iowa Attorney General Brenna Bird",
+   "against": "Eli Lilly, Novo Nordisk, Sanofi, Express Scripts entities (incl. Evernorth, Medco), CVS/Caremark entities, UnitedHealth/Optum/OptumRx entities (18 defendants)",
+   "alleged": "State alleges an unlawful insulin pricing scheme that overcharged Iowa diabetics and pushed out lower-priced insulin; seeks injunction, restitution, damages.",
+   "filed": "2026-01-29 (court not stated on release)",
+   "status": "Pending (no resolution found).",
+   "sources": [
+    {
+     "label": "Iowa AG announcement",
+     "url": "https://www.iowaattorneygeneral.gov/newsroom/attorney-general-brenna-bird-sues-pharmacy-benefit-managers-and-insulin-manufacturers-over-unlawful"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "name": "Senate Finance Committee insulin investigation (Grassley-Wyden report, S. Prt. 116-51)",
+   "brought_by": "U.S. Senate Finance Committee (Sens. Grassley and Wyden)",
+   "against": "Eli Lilly, Novo Nordisk, Sanofi, CVS Caremark, Express Scripts, OptumRx (investigated, not sued)",
+   "alleged": "Report found business practices between manufacturers and PBMs that keep insulin prices high (congressional finding, not a court finding).",
+   "filed": "Report released 2021-01-14",
+   "status": "Complete (report published).",
+   "sources": [
+    {
+     "label": "Senate Finance release",
+     "url": "https://www.finance.senate.gov/chairmans-news/grassley-wyden-release-insulin-investigation-uncovering-business-practices-between-drug-companies-and-pbms-that-keep-prices-high"
+    },
+    {
+     "label": "Committee print PDF",
+     "url": "https://www.finance.senate.gov/imo/media/doc/Insulin%20Committee%20Print.pdf"
+    }
+   ],
+   "checked": "2026-12-21"
+  }
+ ]
+}

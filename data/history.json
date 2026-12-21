@@ -1,0 +1,177 @@
+{
+ "events": [
+  {
+   "year": "1921",
+   "what": "In John Macleod's lab at the University of Toronto, Frederick Banting and research assistant Charles Best extracted insulin from dogs; James Collip then worked on purifying the extract for human testing.",
+   "sources": [
+    {
+     "label": "Nobel Prize Outreach: The miracle discovery that reversed the diabetes death sentence",
+     "url": "https://nobelprize.org/the-miracle-discovery-that-reversed-the-diabetes-death-sentence"
+    }
+   ]
+  },
+  {
+   "year": "1922",
+   "what": "January 11, 1922: Leonard Thompson, 14, received the first insulin injection in Toronto. The first attempt didn't work; later doses brought improvement and he went home a few months later.",
+   "sources": [
+    {
+     "label": "Nobel Prize Outreach",
+     "url": "https://nobelprize.org/the-miracle-discovery-that-reversed-the-diabetes-death-sentence"
+    }
+   ]
+  },
+  {
+   "year": "1922",
+   "what": "April 12, 1922: the research group proposed patenting the process and turning it over to the University. Their stated reason: \"The patent would not be used for any other purpose than to prevent the taking out of a patent by other persons.\" On May 20, 1922 an indenture gave Eli Lilly exclusive rights to make insulin in the United States and Central and South America, with Connaught and Lilly sharing knowledge.",
+   "sources": [
+    {
+     "label": "University of Toronto Libraries, Insulin 100 exhibit: The Manufacture of Insulin",
+     "url": "https://fisherdigitus.library.utoronto.ca/exhibits/show/insulin100/manufacture-of-insulin"
+    }
+   ]
+  },
+  {
+   "year": "1923",
+   "what": "January 1, 1923: Banting, Best and Collip assigned the insulin patent to the University of Toronto's Board of Governors for one dollar. Banting is quoted by the University: \"Insulin does not belong to me, it belongs to the world.\"",
+   "sources": [
+    {
+     "label": "University of Toronto Libraries, Insulin 100 exhibit",
+     "url": "https://fisherdigitus.library.utoronto.ca/exhibits/show/insulin100/manufacture-of-insulin"
+    },
+    {
+     "label": "Assignment to the Governors of the University of Toronto (archival document)",
+     "url": "https://fisherdigitus.library.utoronto.ca/document/7143"
+    },
+    {
+     "label": "University of Toronto Insulin 100",
+     "url": "https://insulin100.utoronto.ca/?p=1360"
+    }
+   ]
+  },
+  {
+   "year": "1923",
+   "what": "October 1923: first commercial insulin shipped; Banting and Macleod awarded the Nobel Prize in Physiology or Medicine and shared prize money with Best and Collip.",
+   "sources": [
+    {
+     "label": "Nobel Prize Outreach",
+     "url": "https://nobelprize.org/the-miracle-discovery-that-reversed-the-diabetes-death-sentence"
+    }
+   ]
+  },
+  {
+   "year": "1982",
+   "what": "FDA approved Humulin (Eli Lilly), human insulin made by recombinant DNA, replacing reliance on insulin from animal pancreases.",
+   "sources": [
+    {
+     "label": "PMC (NIH): history of recombinant human insulin",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8152450"
+    },
+    {
+     "label": "Endocrine Reviews (Oxford Academic)",
+     "url": "https://academic.oup.com/edrv/article/42/3/374/6042201"
+    }
+   ]
+  },
+  {
+   "year": "1996",
+   "what": "Humalog (insulin lispro), Lilly's analog insulin, came to market at a list price of about $21 per vial.",
+   "sources": [
+    {
+     "label": "KFF Health News, Mar 2019",
+     "url": "https://kffhealthnews.org/news/how-much-difference-will-eli-lillys-half-price-insulin-make/"
+    }
+   ]
+  },
+  {
+   "year": "2009-2017",
+   "what": "Humalog wholesale (list) price per vial rose from $92.70 in 2009 to $274.70 in 2017, per IBM Watson Health data.",
+   "sources": [
+    {
+     "label": "KFF Health News, Mar 2019",
+     "url": "https://kffhealthnews.org/news/how-much-difference-will-eli-lillys-half-price-insulin-make/"
+    }
+   ]
+  },
+  {
+   "year": "2019",
+   "what": "Lilly launched a half-price authorized generic of Humalog (insulin lispro) at a list price of $137.35 per vial.",
+   "sources": [
+    {
+     "label": "KFF Health News, Mar 2019",
+     "url": "https://kffhealthnews.org/news/how-much-difference-will-eli-lillys-half-price-insulin-make/"
+    }
+   ]
+  },
+  {
+   "year": "2021",
+   "what": "Senate Finance Committee (Grassley-Wyden) bipartisan investigation found insulin list prices had \"doubled or in some cases tripled in just the past decade\" while rebates to PBMs rose to 60% or more for the largest accounts. House Oversight found Lilly, Novo and Sanofi raised prices \"in lockstep\" (shadow pricing) on Humalog, Lantus and NovoLog.",
+   "sources": [
+    {
+     "label": "U.S. Senate Finance Committee, Jan 14, 2021",
+     "url": "https://www.finance.senate.gov/chairmans-news/grassley-wyden-release-insulin-investigation-uncovering-business-practices-between-drug-companies-and-pbms-that-keep-prices-high"
+    },
+    {
+     "label": "Senate Finance Committee report (PDF)",
+     "url": "https://www.finance.senate.gov/imo/media/doc/Grassley-Wyden%20Insulin%20Report%20(FINAL%201).pdf"
+    },
+    {
+     "label": "House Oversight Committee staff report, Dec 10, 2021",
+     "url": "https://oversightdemocrats.house.gov/news/press-releases/chairwoman-maloney-releases-comprehensive-staff-report-culminating-the-committee"
+    }
+   ]
+  },
+  {
+   "year": "2022",
+   "what": "Inflation Reduction Act capped Medicare enrollees' insulin cost at $35 a month per prescription.",
+   "sources": [
+    {
+     "label": "ABC News / AP, 2024",
+     "url": "https://abc7news.com/post/insulin-price-cap-health-insurance-sanofi/14260237/"
+    }
+   ]
+  },
+  {
+   "year": "2023",
+   "what": "Lilly cut Humalog and Humulin list prices 70% (Humalog to $66/vial) and started an automatic $35 monthly cap for commercially insured patients (March 2023); Novo Nordisk cut NovoLog, Novolin and Levemir up to 75% (NovoLog $72/vial) effective Jan 1, 2024; Sanofi cut Lantus 78% ($64 vial, $96 pens) effective Jan 1, 2024, with a $35 cap for commercially insured patients.",
+   "sources": [
+    {
+     "label": "ABC News / AP, 2024",
+     "url": "https://abc7news.com/post/insulin-price-cap-health-insurance-sanofi/14260237/"
+    }
+   ]
+  }
+ ],
+ "rationing": [
+  {
+   "finding": "Yale study (JAMA Internal Medicine, published Dec 3, 2018; print 2019): one in four patients with type 1 or 2 diabetes at the Yale Diabetes Center reported using less insulin than prescribed because of cost. Co-first authors Darby Herkert and Pavithra Vijayakumar; senior author Kasia Lipska.",
+   "sources": [
+    {
+     "label": "Yale News, Dec 3, 2018",
+     "url": "https://news.yale.edu/2018/12/03/one-four-patients-say-theyve-skimped-insulin-because-high-cost"
+    },
+    {
+     "label": "PMC full text",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6583414"
+    }
+   ]
+  },
+  {
+   "finding": "Annals of Internal Medicine, Oct 2022 (Gaffney et al., doi 10.7326/M22-2477): about 1.3 million U.S. adults with diabetes (16.5% of insulin users) rationed insulin in the past year due to cost; delaying purchases was most common (14.5%); about 14% with type 1 took less than needed vs 9.5% with type 2; rationing was 29% among uninsured, nearly 19% private insurance, 13.5% Medicare, over 11% Medicaid.",
+   "sources": [
+    {
+     "label": "STAT News, Oct 18, 2022",
+     "url": "https://www.statnews.com/pharmalot/2022/10/18/insulin-diabetes-lilly-novo-sanofi/"
+    },
+    {
+     "label": "Annals of Internal Medicine (doi)",
+     "url": "https://doi.org/10.7326/M22-2477"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  "Senate Finance report exhibits PDF likely has WAC history: https://www.finance.senate.gov/download/insulin-examining-the-factors-driving-the-rise-cost-of-a-century-old-drug-exhibits-1-6-s-prt-116-51&download=1",
+  "FDA approval years for Humalog (1996 market entry confirmed via KFF), NovoLog and Lantus not confirmed against an FDA source.",
+  "The 'belongs to the world' quote is widely attributed to Banting by the University of Toronto, but its original documentary source was not found; fact-checks exist (e.g. Yahoo/Lead Stories). The archival 1922 letter quote on preventing others from patenting is the documented reason."
+ ]
+}

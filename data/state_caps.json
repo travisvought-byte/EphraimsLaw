@@ -1,0 +1,435 @@
+{
+ "states": [
+  {
+   "state": "Alabama",
+   "cap": "$100 per 30-day supply",
+   "covers": "State-regulated commercial health plans (fully insured). Does not reach self-funded employer (ERISA) plans. Some states also cover state employee plans;",
+   "law": "HB 249 (2021)",
+   "emergency_supply": "",
+   "sources": [
+    {
+     "label": "American Diabetes Association state copay cap list (secondary, not official)",
+     "url": "https://diabetes.org/tools-resources/affordable-insulin/state-insulin-copay-caps"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "state": "California",
+   "cap": "$35 per 30-day supply",
+   "covers": "State-regulated commercial health plans (fully insured). Does not reach self-funded employer (ERISA) plans. Some states also cover state employee plans;",
+   "effective": "Large group: in effect; small group: 2027-01-01 (per ADA; confirm)",
+   "law": "SB 40 (2025-26 session)",
+   "emergency_supply": "ADA: in effect now for large-group plans; small-group plans from Jan 1, 2027",
+   "sources": [
+    {
+     "label": "American Diabetes Association state copay cap list (secondary, not official)",
+     "url": "https://diabetes.org/tools-resources/affordable-insulin/state-insulin-copay-caps"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "state": "Colorado",
+   "cap": "$100 per 30-day supply (all insulin combined)",
+   "covers": "State-regulated commercial health plans (fully insured). Does not reach self-funded employer (ERISA) plans. Some states also cover state employee plans;",
+   "law": "HB19-1216 (2019)",
+   "emergency_supply": "",
+   "sources": [
+    {
+     "label": "American Diabetes Association state copay cap list (secondary, not official)",
+     "url": "https://diabetes.org/tools-resources/affordable-insulin/state-insulin-copay-caps"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "state": "Connecticut",
+   "cap": "$25 per 30-day supply of insulin/other diabetes drugs; $100 for devices/supplies",
+   "covers": "State-regulated commercial health plans (fully insured). Does not reach self-funded employer (ERISA) plans. Some states also cover state employee plans;",
+   "law": "Public Act 20-4 (HB 6003, 2020 special session)",
+   "emergency_supply": "",
+   "sources": [
+    {
+     "label": "American Diabetes Association state copay cap list (secondary, not official)",
+     "url": "https://diabetes.org/tools-resources/affordable-insulin/state-insulin-copay-caps"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "state": "Delaware",
+   "cap": "$100 per 30-day supply (combined); $0 insulin pumps; $35/month other equipment",
+   "covers": "State-regulated commercial health plans (fully insured). Does not reach self-funded employer (ERISA) plans. Some states also cover state employee plans;",
+   "law": "Delaware session law",
+   "emergency_supply": "",
+   "sources": [
+    {
+     "label": "American Diabetes Association state copay cap list (secondary, not official)",
+     "url": "https://diabetes.org/tools-resources/affordable-insulin/state-insulin-copay-caps"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "state": "District of Columbia",
+   "cap": "$30 per 30-day supply of insulin; $100 for covered devices",
+   "covers": "State-regulated commercial health plans (fully insured). Does not reach self-funded employer (ERISA) plans. Some states also cover state employee plans;",
+   "law": "D.C. Law 23-252",
+   "emergency_supply": "",
+   "sources": [
+    {
+     "label": "American Diabetes Association state copay cap list (secondary, not official)",
+     "url": "https://diabetes.org/tools-resources/affordable-insulin/state-insulin-copay-caps"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "state": "Illinois",
+   "cap": "$35 per 30-day supply (combined)",
+   "covers": "State-regulated commercial health plans (fully insured). Does not reach self-funded employer (ERISA) plans. Some states also cover state employee plans;",
+   "law": "Public Act 103-0429",
+   "emergency_supply": "",
+   "sources": [
+    {
+     "label": "American Diabetes Association state copay cap list (secondary, not official)",
+     "url": "https://diabetes.org/tools-resources/affordable-insulin/state-insulin-copay-caps"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "state": "Kentucky",
+   "cap": "$30 per 30-day supply",
+   "covers": "State-regulated commercial health plans (fully insured). Does not reach self-funded employer (ERISA) plans. Some states also cover state employee plans;",
+   "law": "2021 Ky. Acts",
+   "emergency_supply": "",
+   "sources": [
+    {
+     "label": "American Diabetes Association state copay cap list (secondary, not official)",
+     "url": "https://diabetes.org/tools-resources/affordable-insulin/state-insulin-copay-caps"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "state": "Louisiana",
+   "cap": "$75 per 30-day supply",
+   "covers": "State-regulated commercial health plans (fully insured). Does not reach self-funded employer (ERISA) plans. Some states also cover state employee plans;",
+   "law": "Louisiana enrolled act",
+   "emergency_supply": "",
+   "sources": [
+    {
+     "label": "American Diabetes Association state copay cap list (secondary, not official)",
+     "url": "https://diabetes.org/tools-resources/affordable-insulin/state-insulin-copay-caps"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "state": "Maine",
+   "cap": "$35 per 30-day supply",
+   "covers": "State-regulated commercial health plans (fully insured). Does not reach self-funded employer (ERISA) plans. Some states also cover state employee plans;",
+   "law": "HP 1493",
+   "emergency_supply": "",
+   "sources": [
+    {
+     "label": "American Diabetes Association state copay cap list (secondary, not official)",
+     "url": "https://diabetes.org/tools-resources/affordable-insulin/state-insulin-copay-caps"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "state": "Maryland",
+   "cap": "$30 per 30-day supply",
+   "covers": "State-regulated commercial health plans (fully insured). Does not reach self-funded employer (ERISA) plans. Some states also cover state employee plans;",
+   "law": "HB 1397 (2022), Chapter 405",
+   "emergency_supply": "",
+   "sources": [
+    {
+     "label": "American Diabetes Association state copay cap list (secondary, not official)",
+     "url": "https://diabetes.org/tools-resources/affordable-insulin/state-insulin-copay-caps"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "state": "Massachusetts",
+   "cap": "$25 per 30-day supply",
+   "covers": "State-regulated commercial health plans (fully insured). Does not reach self-funded employer (ERISA) plans. Some states also cover state employee plans;",
+   "law": "Acts of 2024, Chapter 342",
+   "emergency_supply": "",
+   "sources": [
+    {
+     "label": "American Diabetes Association state copay cap list (secondary, not official)",
+     "url": "https://diabetes.org/tools-resources/affordable-insulin/state-insulin-copay-caps"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "state": "Minnesota",
+   "cap": "$25/month for diabetes drugs (incl. insulin); $50/month for supplies (state-regulated plans)",
+   "covers": "State-regulated commercial health plans (fully insured). Does not reach self-funded employer (ERISA) plans. Some states also cover state employee plans;",
+   "law": "Laws 2023, Chapter 57 (copay cap); Alec Smith Insulin Affordability Act, Laws 2020, Ch. 73 (HF 3100), Minn. Stat. 151.74",
+   "emergency_supply": "Alec Smith Insulin Affordability Act (2020): urgent-need program, one 30-day emergency supply per 12 months for no more than $35 at a pharmacy; continuing-need manufacturer program up to a year, max $50 per 90-day supply (per ADA summary; confirm figures in Minn. Stat. 151.74)",
+   "sources": [
+    {
+     "label": "Minn. Stat. 151.74 (Office of the Revisor of Statutes, official)",
+     "url": "https://www.revisor.mn.gov/statutes/?id=151.74"
+    },
+    {
+     "label": "Laws 2020, Chapter 73 (official session law)",
+     "url": "https://www.revisor.mn.gov/laws/2020/0/73"
+    },
+    {
+     "label": "American Diabetes Association state copay cap list (secondary, not official)",
+     "url": "https://diabetes.org/tools-resources/affordable-insulin/state-insulin-copay-caps"
+    }
+   ],
+   "official_source_status": "verified",
+   "checked": "2026-12-21"
+  },
+  {
+   "state": "Montana",
+   "cap": "$35 per 30-day supply",
+   "covers": "State-regulated commercial health plans (fully insured). Does not reach self-funded employer (ERISA) plans. Some states also cover state employee plans;",
+   "law": "Montana Code",
+   "emergency_supply": "",
+   "sources": [
+    {
+     "label": "American Diabetes Association state copay cap list (secondary, not official)",
+     "url": "https://diabetes.org/tools-resources/affordable-insulin/state-insulin-copay-caps"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "state": "Nebraska",
+   "cap": "$35 per 30-day supply",
+   "covers": "State-regulated commercial health plans (fully insured). Does not reach self-funded employer (ERISA) plans. Some states also cover state employee plans;",
+   "law": "LB 92",
+   "emergency_supply": "",
+   "sources": [
+    {
+     "label": "American Diabetes Association state copay cap list (secondary, not official)",
+     "url": "https://diabetes.org/tools-resources/affordable-insulin/state-insulin-copay-caps"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "state": "Nevada",
+   "cap": "$35 per 30-day supply",
+   "covers": "State-regulated commercial health plans (fully insured). Does not reach self-funded employer (ERISA) plans. Some states also cover state employee plans;",
+   "law": "2025 session bill",
+   "emergency_supply": "New 2025 law",
+   "sources": [
+    {
+     "label": "American Diabetes Association state copay cap list (secondary, not official)",
+     "url": "https://diabetes.org/tools-resources/affordable-insulin/state-insulin-copay-caps"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "state": "New Hampshire",
+   "cap": "$30 per 30-day supply",
+   "covers": "State-regulated commercial health plans (fully insured). Does not reach self-funded employer (ERISA) plans. Some states also cover state employee plans;",
+   "law": "2020 bill",
+   "emergency_supply": "",
+   "sources": [
+    {
+     "label": "American Diabetes Association state copay cap list (secondary, not official)",
+     "url": "https://diabetes.org/tools-resources/affordable-insulin/state-insulin-copay-caps"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "state": "New Jersey",
+   "cap": "$35 per 30-day supply",
+   "covers": "State-regulated commercial health plans (fully insured). Does not reach self-funded employer (ERISA) plans. Some states also cover state employee plans;",
+   "law": "P.L. 2023, c. 105",
+   "emergency_supply": "",
+   "sources": [
+    {
+     "label": "American Diabetes Association state copay cap list (secondary, not official)",
+     "url": "https://diabetes.org/tools-resources/affordable-insulin/state-insulin-copay-caps"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "state": "New Mexico",
+   "cap": "$25 per 30-day supply",
+   "covers": "State-regulated commercial health plans (fully insured). Does not reach self-funded employer (ERISA) plans. Some states also cover state employee plans;",
+   "law": "HB 292 (2020)",
+   "emergency_supply": "",
+   "sources": [
+    {
+     "label": "American Diabetes Association state copay cap list (secondary, not official)",
+     "url": "https://diabetes.org/tools-resources/affordable-insulin/state-insulin-copay-caps"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "state": "New York",
+   "cap": "$0 cost-sharing for insulin (state-regulated plans, per NY DFS guidance)",
+   "covers": "State-regulated commercial health plans (fully insured). Does not reach self-funded employer (ERISA) plans. Some states also cover state employee plans;",
+   "law": "",
+   "emergency_supply": "",
+   "sources": [
+    {
+     "label": "American Diabetes Association state copay cap list (secondary, not official)",
+     "url": "https://diabetes.org/tools-resources/affordable-insulin/state-insulin-copay-caps"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "state": "North Dakota",
+   "cap": "$25 per 30-day supply of insulin and certain basic supplies",
+   "covers": "State-regulated commercial health plans (fully insured). Does not reach self-funded employer (ERISA) plans. Some states also cover state employee plans;",
+   "law": "",
+   "emergency_supply": "New 2025 law",
+   "sources": [
+    {
+     "label": "American Diabetes Association state copay cap list (secondary, not official)",
+     "url": "https://diabetes.org/tools-resources/affordable-insulin/state-insulin-copay-caps"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "state": "Oklahoma",
+   "cap": "$30 per 30-day supply; $90 per 90-day supply",
+   "covers": "State-regulated commercial health plans (fully insured). Does not reach self-funded employer (ERISA) plans. Some states also cover state employee plans;",
+   "law": "HB 1019",
+   "emergency_supply": "",
+   "sources": [
+    {
+     "label": "American Diabetes Association state copay cap list (secondary, not official)",
+     "url": "https://diabetes.org/tools-resources/affordable-insulin/state-insulin-copay-caps"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "state": "Oregon",
+   "cap": "$35 per 30-day supply; $105 per 90-day supply",
+   "covers": "State-regulated commercial health plans (fully insured). Does not reach self-funded employer (ERISA) plans. Some states also cover state employee plans;",
+   "law": "SB 1508 (2024)",
+   "emergency_supply": "",
+   "sources": [
+    {
+     "label": "American Diabetes Association state copay cap list (secondary, not official)",
+     "url": "https://diabetes.org/tools-resources/affordable-insulin/state-insulin-copay-caps"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "state": "Rhode Island",
+   "cap": "$40 per 30-day supply",
+   "covers": "State-regulated commercial health plans (fully insured). Does not reach self-funded employer (ERISA) plans. Some states also cover state employee plans;",
+   "law": "S 0170 Sub B (2021)",
+   "emergency_supply": "",
+   "sources": [
+    {
+     "label": "American Diabetes Association state copay cap list (secondary, not official)",
+     "url": "https://diabetes.org/tools-resources/affordable-insulin/state-insulin-copay-caps"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "state": "Texas",
+   "cap": "$25 per 30-day supply",
+   "covers": "State-regulated commercial health plans (fully insured). Does not reach self-funded employer (ERISA) plans. Some states also cover state employee plans;",
+   "law": "SB 827 (87th Legislature, 2021)",
+   "emergency_supply": "",
+   "sources": [
+    {
+     "label": "American Diabetes Association state copay cap list (secondary, not official)",
+     "url": "https://diabetes.org/tools-resources/affordable-insulin/state-insulin-copay-caps"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "state": "Utah",
+   "cap": "$30 per 30-day supply",
+   "covers": "State-regulated commercial health plans (fully insured). Does not reach self-funded employer (ERISA) plans. Some states also cover state employee plans;",
+   "law": "",
+   "emergency_supply": "",
+   "sources": [
+    {
+     "label": "American Diabetes Association state copay cap list (secondary, not official)",
+     "url": "https://diabetes.org/tools-resources/affordable-insulin/state-insulin-copay-caps"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "state": "Vermont",
+   "cap": "$100 per 30-day supply (combined)",
+   "covers": "State-regulated commercial health plans (fully insured). Does not reach self-funded employer (ERISA) plans. Some states also cover state employee plans;",
+   "law": "8 V.S.A. 4089i",
+   "emergency_supply": "",
+   "sources": [
+    {
+     "label": "American Diabetes Association state copay cap list (secondary, not official)",
+     "url": "https://diabetes.org/tools-resources/affordable-insulin/state-insulin-copay-caps"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "state": "Virginia",
+   "cap": "$35 per 30-day supply (combined); $35/month other equipment",
+   "covers": "State-regulated commercial health plans (fully insured). Does not reach self-funded employer (ERISA) plans. Some states also cover state employee plans;",
+   "law": "2021 Acts, Chapter 881 (and later expansion; ADA press release on a newer Virginia law to review)",
+   "emergency_supply": "",
+   "sources": [
+    {
+     "label": "American Diabetes Association state copay cap list (secondary, not official)",
+     "url": "https://diabetes.org/tools-resources/affordable-insulin/state-insulin-copay-caps"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "state": "Washington",
+   "cap": "$35 per 30-day supply",
+   "covers": "State-regulated commercial health plans (fully insured). Does not reach self-funded employer (ERISA) plans. Some states also cover state employee plans;",
+   "law": "SB 5546 (2021-22)",
+   "emergency_supply": "",
+   "sources": [
+    {
+     "label": "American Diabetes Association state copay cap list (secondary, not official)",
+     "url": "https://diabetes.org/tools-resources/affordable-insulin/state-insulin-copay-caps"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "state": "West Virginia",
+   "cap": "$35 per 30-day supply (combined); $100 for specified equipment/supplies",
+   "covers": "State-regulated commercial health plans (fully insured). Does not reach self-funded employer (ERISA) plans. Some states also cover state employee plans;",
+   "law": "SB 577 (2023)",
+   "emergency_supply": "",
+   "sources": [
+    {
+     "label": "American Diabetes Association state copay cap list (secondary, not official)",
+     "url": "https://diabetes.org/tools-resources/affordable-insulin/state-insulin-copay-caps"
+    }
+   ],
+   "checked": "2026-12-21"
+  }
+ ],
+ "notes": "Built in a 6-minute pass. Cap amounts, coverage and bill references come from the American Diabetes Association state copay cap page (map image dated Oct 21, 2025; fetched 2026-12-21), an advocacy source, NOT an official one. Only Minnesota has official legislature URLs so far. Not on the ADA list and not checked: Alaska, Arizona, Arkansas, Florida, Georgia, Hawaii, Idaho, Indiana, Iowa, Kansas, Michigan, Mississippi, Missouri, North Carolina, Ohio, Pennsylvania, South Carolina, South Dakota, Tennessee, Wisconsin, Wyoming. Some of these may have 2025-2026 laws or bills. Ohio is the priority to check. Emergency supply: Minnesota's Alec Smith Insulin Affordability Act (2020) is confirmed. Secondary trackers to cross-check: NCSL https://www.ncsl.org/research/health/diabetes-health-coverage-state-laws-and-programs.aspx and KFF https://www.kff.org/private-insurance/issue-brief/exploring-insulin-cost-sharing-caps-for-patients-with-private-coverage/"
+}

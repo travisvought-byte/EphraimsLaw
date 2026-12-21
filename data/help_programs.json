@@ -1,0 +1,191 @@
+{
+ "programs": [
+  {
+   "name": "Lilly Insulin Value Program ($35 Insulin Savings Card)",
+   "run_by": "Eli Lilly and Company",
+   "who_qualifies": "People with commercial insurance or no insurance. Excludes people in federal government insurance programs (Medicare, Medicaid, etc.); terms apply.",
+   "cost": "$35 per month for Lilly insulins at retail pharmacies.",
+   "how": "Download the Insulin Savings Card from the site, print it or show it on a phone at the pharmacy.",
+   "phone": "",
+   "url": "https://insulinaffordability.lilly.com/",
+   "sources": [
+    {
+     "label": "Lilly $35/month insulin page",
+     "url": "https://insulinaffordability.lilly.com/"
+    },
+    {
+     "label": "Lilly insulin affordability resources",
+     "url": "https://www.lilly.com/resources/insulin-affordability"
+    }
+   ],
+   "checked": "2026-12-21",
+   "notes": "Phone not shown on page. Lilly Cares (free insulin) not confirmed on the page fetched; Lilly also lists state patient affordability programs for Colorado, Maine and Minnesota."
+  },
+  {
+   "name": "Novo Nordisk MyInsulinRx",
+   "run_by": "Novo Nordisk (NovoCare)",
+   "who_qualifies": "People with commercial insurance or no insurance; eligibility restrictions apply.",
+   "cost": "As little as $35 per month for any combination of covered Novo Nordisk insulins (monthly supply).",
+   "how": "Enroll through NovoCare.",
+   "phone": "",
+   "url": "https://www.novocare.com/diabetes/help-with-costs/help-with-insulin-costs.html",
+   "sources": [
+    {
+     "label": "NovoCare: Find help with insulin costs",
+     "url": "https://www.novocare.com/diabetes/help-with-costs/help-with-insulin-costs.html"
+    },
+    {
+     "label": "MyInsulinRx terms",
+     "url": "https://www.novocare.com/eligibility/myinsulinrx.html"
+    }
+   ],
+   "checked": "2026-12-21",
+   "notes": "Phone not shown on the page fetched. Older My$99Insulin program no longer appears on this page."
+  },
+  {
+   "name": "Novo Nordisk Patient Assistance Program (PAP)",
+   "run_by": "Novo Nordisk (NovoCare)",
+   "who_qualifies": "Uninsured people or people with Medicare who meet program eligibility (income limit not stated on the page fetched).",
+   "cost": "Free, no registration or monthly fees.",
+   "how": "Apply through NovoCare.",
+   "phone": "",
+   "url": "https://www.novocare.com/diabetes/help-with-costs/help-with-insulin-costs.html",
+   "sources": [
+    {
+     "label": "NovoCare: Find help with insulin costs",
+     "url": "https://www.novocare.com/diabetes/help-with-costs/help-with-insulin-costs.html"
+    }
+   ],
+   "checked": "2026-12-21",
+   "notes": "Income limit needs confirming on the PAP application."
+  },
+  {
+   "name": "Novo Nordisk Immediate Supply",
+   "run_by": "Novo Nordisk (NovoCare)",
+   "who_qualifies": "People at risk of rationing insulin.",
+   "cost": "Free, one time: up to 3 vials or 2 packs of pens.",
+   "how": "Through NovoCare.",
+   "phone": "",
+   "url": "https://www.novocare.com/diabetes/help-with-costs/help-with-insulin-costs.html",
+   "sources": [
+    {
+     "label": "NovoCare: Find help with insulin costs",
+     "url": "https://www.novocare.com/diabetes/help-with-costs/help-with-insulin-costs.html"
+    }
+   ],
+   "checked": "2026-12-21",
+   "notes": "NovoCare also lists human insulin as low as $25/vial for uninsured patients through national pharmacy programs, with a prescription."
+  },
+  {
+   "name": "Sanofi Insulins Valyou Savings Program",
+   "run_by": "Sanofi",
+   "who_qualifies": "Uninsured, or insured but paying cash. Sanofi says it opened to all Americans regardless of insurance status on Jan 1, 2026. Claims cannot go to Medicare, Medicaid or TRICARE.",
+   "cost": "$35 per 30-day supply; all Sanofi insulin prescriptions must be filled at the same time each month. Covers Admelog, Apidra, Lantus, Merilog, Toujeo.",
+   "how": "Call or enroll via Sanofi.",
+   "phone": "(833) 813-0190, Mon-Fri 9am-7pm ET",
+   "url": "https://www.sanofipatientconnection.com/",
+   "sources": [
+    {
+     "label": "Sanofi Patient Affordability Resource (filed with Oregon DFR, 1/2026)",
+     "url": "https://dfr.oregon.gov/pdab/Documents/Letters/Sanofi-Patient-Affordability-Resource-Lantus.pdf"
+    }
+   ],
+   "checked": "2026-12-21",
+   "notes": "CHANGED: expanded to all Americans Jan 1, 2026. Source is a Sanofi document hosted by Oregon; sanofi.us page not fetched."
+  },
+  {
+   "name": "Sanofi Insulins Co-pay Savings Program",
+   "run_by": "Sanofi",
+   "who_qualifies": "Commercially insured (ACA marketplace plans may qualify; FEHB allowed). Not Medicare, Medicaid, VA, DOD, TRICARE.",
+   "cost": "No more than $35 per 30-day supply, up to 10 packs per fill.",
+   "how": "Call Sanofi or enroll online.",
+   "phone": "(866) 255-8661, Mon-Fri 9am-7pm ET",
+   "url": "https://www.sanofipatientconnection.com/",
+   "sources": [
+    {
+     "label": "Sanofi Patient Affordability Resource (filed with Oregon DFR, 1/2026)",
+     "url": "https://dfr.oregon.gov/pdab/Documents/Letters/Sanofi-Patient-Affordability-Resource-Lantus.pdf"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "name": "Sanofi Patient Connection",
+   "run_by": "Sanofi",
+   "who_qualifies": "Low- and middle-income patients who meet eligibility (income limits not stated in source).",
+   "cost": "Free medicine.",
+   "how": "Apply at sanofipatientconnection.com.",
+   "phone": "1-888-847-4877 (listed for live support; not confirmed as Patient Connection line)",
+   "url": "https://www.sanofipatientconnection.com/",
+   "sources": [
+    {
+     "label": "Sanofi Patient Affordability Resource (filed with Oregon DFR, 1/2026)",
+     "url": "https://dfr.oregon.gov/pdab/Documents/Letters/Sanofi-Patient-Affordability-Resource-Lantus.pdf"
+    }
+   ],
+   "checked": "2026-12-21",
+   "notes": "Phone and income limits need confirming on sanofipatientconnection.com."
+  },
+  {
+   "name": "Civica insulin glargine-aglr (CalRx in California)",
+   "run_by": "Civica Rx (nonprofit drugmaker); CalRx brand with State of California",
+   "who_qualifies": "Anyone with a prescription; sold at pharmacies nationwide, no copay program sign-up. In California sold as CalRx to all Californians regardless of insurance.",
+   "cost": "Recommended max consumer price $55 for a box of five 3 mL pens (Civica sells to pharmacies at $45). Pens only; vials not yet available.",
+   "how": "Ask the pharmacist to substitute it for Lantus; an existing Lantus prescription works in California per CalRx.",
+   "phone": "",
+   "url": "https://civicarx.org/civica-to-launch-long-acting-insulin-glargine-in-the-us-in-january-2026/",
+   "sources": [
+    {
+     "label": "Civica launch announcement",
+     "url": "https://civicarx.org/civica-to-launch-long-acting-insulin-glargine-in-the-us-in-january-2026/"
+    },
+    {
+     "label": "CalRx Biosimilar Insulin Initiative",
+     "url": "https://calrx.ca.gov/biosimilar-insulin-initiative"
+    }
+   ],
+   "checked": "2026-12-21",
+   "notes": "NEW: launched Jan 1, 2026. Civica lispro and aspart still in development; no dates given."
+  },
+  {
+   "name": "Medicare $35 insulin cap",
+   "run_by": "Medicare (CMS), federal law",
+   "who_qualifies": "Everyone on Medicare who takes insulin covered by Part D, or Part B if using a DME-covered pump.",
+   "cost": "No more than $35 per one-month supply of each covered insulin; about $105 for 3 months; no deductible for insulin. Part D also covers injection supplies.",
+   "how": "Automatic through Part D or Part B coverage.",
+   "phone": "1-800-MEDICARE (via medicare.gov/talk-to-someone)",
+   "url": "https://www.medicare.gov/coverage/insulin",
+   "sources": [
+    {
+     "label": "Medicare.gov: Insulin",
+     "url": "https://www.medicare.gov/coverage/insulin"
+    }
+   ],
+   "checked": "2026-12-21",
+   "notes": "Phone is Medicare's standard line; page links to talk-to-someone rather than listing it."
+  },
+  {
+   "name": "GetInsulin.org",
+   "run_by": "Beyond Type 1",
+   "who_qualifies": "People with diabetes in the US, any insulin brand; English and Spanish.",
+   "cost": "Not stated (free-to-use tool per its design; confirm).",
+   "how": "Answer questions on location, insurance, income and prescription to get a custom plan. Urgent path for under 7 days of insulin; continuing-need path for ongoing cost.",
+   "phone": "",
+   "url": "https://getinsulin.org/",
+   "sources": [
+    {
+     "label": "Beyond Type 1: Get Insulin",
+     "url": "https://beyondtype1.org/get-insulin/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "notes": "getinsulin.org now redirects to beyondtype1.org/get-insulin/. Supported by Lilly, Sanofi and MannKind."
+  }
+ ],
+ "not_researched": [
+  "State insulin copay caps and emergency insulin programs (e.g. Minnesota Alec Smith program)",
+  "Insulin for Life USA",
+  "T1International resources",
+  "Lilly Cares Foundation free-insulin eligibility"
+ ]
+}
