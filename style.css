@@ -30,3 +30,7 @@ tr[data-vote="nay"] .v,tr[data-vote="no"] .v{color:var(--accent);font-weight:700
 footer{background:#eee9dd;padding:20px 16px;font-size:.92rem}footer h2{font-size:1.1rem;margin-top:.8em}
 .sisters{columns:2;padding-left:18px}
 @media(max-width:600px){h1{font-size:1.6rem}.sisters{columns:1}}
+.state ul{columns:2;padding-left:18px}.former{font-size:.8rem;background:#eee;padding:0 6px;border-radius:8px}
+.contact{list-style:none;padding:0}.contact li{margin:.3em 0}
+input[type=search]{font-size:1rem;padding:8px;width:100%;max-width:420px;border:2px solid var(--ink);border-radius:4px}
+@media(max-width:600px){.state ul{columns:1}}

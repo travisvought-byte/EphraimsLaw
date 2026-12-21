@@ -7,7 +7,7 @@ E = html.escape
 
 NAV = [('index', 'Home'), ('insulin', 'The insulin fight'), ('votes', 'Who voted how'),
        ('money', 'Money trail'), ('prices', 'Drug prices'), ('cases', 'Investigations'),
-       ('help', 'Get insulin now'), ('history', 'History'), ('act', 'Take action')]
+       ('records', 'Permanent records'), ('help', 'Get insulin now'), ('history', 'History'), ('act', 'Take action')]
 
 SISTERS = [('https://travisvought.com', 'travisvought.com', 'all of our guides'),
            ('https://guide.vethomeguard.org', 'Veteran guide', 'veterans and families'),
@@ -73,9 +73,63 @@ def cards(items, fields):
     return '<div class="cards">' + ''.join(out) + '</div>' if out else ''
 
 
+
+STATES = {'AL':'Alabama','AK':'Alaska','AZ':'Arizona','AR':'Arkansas','CA':'California','CO':'Colorado','CT':'Connecticut','DE':'Delaware','FL':'Florida','GA':'Georgia','HI':'Hawaii','ID':'Idaho','IL':'Illinois','IN':'Indiana','IA':'Iowa','KS':'Kansas','KY':'Kentucky','LA':'Louisiana','ME':'Maine','MD':'Maryland','MA':'Massachusetts','MI':'Michigan','MN':'Minnesota','MS':'Mississippi','MO':'Missouri','MT':'Montana','NE':'Nebraska','NV':'Nevada','NH':'New Hampshire','NJ':'New Jersey','NM':'New Mexico','NY':'New York','NC':'North Carolina','ND':'North Dakota','OH':'Ohio','OK':'Oklahoma','OR':'Oregon','PA':'Pennsylvania','RI':'Rhode Island','SC':'South Carolina','SD':'South Dakota','TN':'Tennessee','TX':'Texas','UT':'Utah','VT':'Vermont','VA':'Virginia','WA':'Washington','WV':'West Virginia','WI':'Wisconsin','WY':'Wyoming','AS':'American Samoa','DC':'District of Columbia','GU':'Guam','MP':'Northern Mariana Islands','PR':'Puerto Rico','VI':'U.S. Virgin Islands'}
+PARTY = {'Republican':'R','Democrat':'D','Independent':'I'}
+
+
+def who(p):
+    pt = PARTY.get(p['party'], p['party'][:1])
+    seat = 'Sen.' if p['chamber'] == 'Senate' else 'Rep.'
+    return f"{seat} {p['name']} ({pt}-{p['state']})"
+
+
+def person_page(p):
+    acts = ''.join(f'<li><time>{E(a["date"])}</time><h3>{E(a["chamber"])}</h3><p>{E(a["what"])}</p>{srcs(a["sources"])}</li>' for a in p['actions'])
+    if p['in_office']:
+        tel = re.sub(r'[^0-9]', '', p['phone'])
+        contact = '<h2>📣 Tell them what you think</h2><ul class="contact">'
+        if p['phone']: contact += f'<li>📞 Call: <a href="tel:{tel}">{E(p["phone"])}</a></li>'
+        if p['contact_form']: contact += f'<li>✉️ <a href="{E(p["contact_form"])}">Write through their official contact form</a></li>'
+        if p['url']: contact += f'<li>🌐 <a href="{E(p["url"])}">Official website</a></li>'
+        if p['office']: contact += f'<li>🏛️ {E(p["office"])}</li>'
+        contact += '</ul>'
+        contact += ('<div class="callout"><p><strong>What to say:</strong> "I\'m calling about insulin. On ' + E(p['actions'][0]['date']) +
+                    ', ' + E(p['name']) + ' ' + ('voted against' if 'vote' in p['actions'][0]['what'].lower()[:12] else 'acted against') +
+                    ' capping what patients pay for insulin. People ration a drug that costs a few dollars to make. I want ' + E(p['name']) +
+                    ' to support a $35 cap for everyone." If you live in their state or district, say so; that counts most.</p></div>')
+    else:
+        contact = '<p class="empty">No longer in office. This record stays.</p>'
+    body = (f'<p><a href="../records.html">← All permanent records</a></p><h1>{E(who(p))}</h1>'
+            f'<p class="lead">{E(STATES.get(p["state"], p["state"]))} · {E(p["chamber"])} · {"In office" if p["in_office"] else "Former member"}</p>'
+            '<p>Ephraim\'s Law holds that access to insulin and life-saving medication is a human right. This is the public record of what this member did against it.</p>'
+            f'<h2>The record</h2><ol class="timeline">{acts}</ol>{contact}')
+    return shell('records', who(p), body, prefix='../')
+
+
+def records():
+    d = data('records.json', {})
+    ppl = d.get('people', [])
+    os.makedirs(os.path.join(ROOT, 'records'), exist_ok=True)
+    for p in ppl:
+        open(os.path.join(ROOT, 'records', p['bioguide'] + '.html'), 'w').write(person_page(p))
+    groups = {}
+    for p in ppl:
+        groups.setdefault(p['state'], []).append(p)
+    out = '<label for="q">Find your state or a name</label> <input id="q" type="search" autocomplete="off">'
+    out += '<p><span id="count">' + str(len(ppl)) + '</span> people on record.</p>'
+    for st in sorted(groups, key=lambda s: STATES.get(s, s)):
+        items = ''.join(f'<li data-q="{E((p["name"]+" "+STATES.get(p["state"],"")+" "+p["state"]).lower())}"><a href="records/{p["bioguide"]}.html">{E(who(p))}</a>'
+                        + ('' if p['in_office'] else ' <span class="former">former</span>') + f' · {len(p["actions"])} action{"s" if len(p["actions"])>1 else ""}</li>' for p in groups[st])
+        out += f'<section class="state"><h2>{E(STATES.get(st, st))}</h2><ul>{items}</ul></section>'
+    out += """<script>(function(){var q=document.getElementById('q'),c=document.getElementById('count');q.addEventListener('input',function(){var v=q.value.toLowerCase().trim(),n=0;document.querySelectorAll('.state').forEach(function(s){var any=0;s.querySelectorAll('li').forEach(function(li){var m=!v||li.dataset.q.indexOf(v)>-1;li.hidden=!m;if(m){any++;n++}});s.hidden=!any});c.textContent=n;});})();</script>"""
+    return out
+
+
 def expand(body):
     reps = {
         '{{timeline}}': timeline,
+        '{{records}}': records,
         '{{house2022}}': lambda: rollcall('house_2022_rollcall', 'House vote on the Affordable Insulin Now Act, March 31, 2022'),
         '{{senate2022}}': lambda: rollcall('senate_2022_vote314', 'Senate Vote 314 on a $35 insulin cap for private insurance, August 7, 2022'),
         '{{programs}}': lambda: cards(data('help_programs.json', {}).get('programs', []),
@@ -100,16 +154,16 @@ def expand(body):
     return body
 
 
-def shell(name, title, body):
-    nav = ''.join(f'<li><a href="{n}.html"' + (' aria-current="page"' if n == name else '') + f'>{E(t)}</a></li>' for n, t in NAV)
+def shell(name, title, body, prefix=''):
+    nav = ''.join(f'<li><a href="{prefix}{n}.html"' + (' aria-current="page"' if n == name else '') + f'>{E(t)}</a></li>' for n, t in NAV)
     sis = ''.join(f'<li><a href="{u}">{E(t)}</a>: {E(d)}</li>' for u, t, d in SISTERS)
     return f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{E(title)} · Ephraim's Law</title>
 <meta name="description" content="Ephraim's Law: insulin and drug prices in America, who blocked the fixes, and how to get insulin now. Every fact sourced.">
-<link rel="stylesheet" href="style.css">{GC}</head>
+<link rel="stylesheet" href="{prefix}style.css">{GC}</head>
 <body><a class="skip" href="#main">Skip to content</a>
-<header><a class="brand" href="index.html"><span aria-hidden="true">⚖️</span> Ephraim's Law</a>
+<header><a class="brand" href="{prefix}index.html"><span aria-hidden="true">⚖️</span> Ephraim's Law</a>
 <nav aria-label="Main"><ul>{nav}</ul></nav></header>
 <main id="main">{body}</main>
 <footer><p>Ephraim's Law is built and kept by Travis Vought in Marengo, Ohio, the Heart of America. Every claim links to its source. Corrections: <a href="mailto:travis@vethomeguard.org">travis@vethomeguard.org</a>.</p>
